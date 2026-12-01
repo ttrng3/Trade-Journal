@@ -12,6 +12,39 @@ premium of the lots it closes.
 
 ## Evidence
 
+- **2026-11-30: four instances, 34 contracts, -$991.00 on the legs, and all four beat holding to settlement.**
+  QQQ 11-30 659C was dumped twice, **11** contracts at **0.94** against a **1.03** floor (**-8.7%**,
+  **-$415.00**) and **eight** at **0.74** against **0.80** (**-7.5%**, **-$123.00**); SPY 11-30 733C twice,
+  **seven** at **0.91** against **1.08** (**-15.7%**, **-$237.00**) and **eight** at **0.59** against **0.71**
+  (**-16.9%**, **-$216.00**). See [[days/2026-11-30]]. (Verified: raw/2026-11-30.json)
+
+  **These four strikes are the only two that lost money on the session, and the page's test picks both out of
+  ten.** The other **eight** strikes were green and the same-day book was **-$249.00**; without the two dumped
+  strikes it is **+$637.00**. That is the cleanest separation this page has produced: the mechanical test, run
+  over a session it had never seen, selected exactly the losing set and nothing else.
+  (Verified: raw/2026-11-30.json)
+
+  **The 2026-11-23 tendency is restored after the single exception of 2026-11-27.** Both dumped strikes settled
+  worthless — QQQ closed **658.03** against **659** and SPY **732.12** against **733** — so every one of the
+  four dumps beat holding to expiry, by **$1,034.00**, **$592.00**, **$637.00** and **$472.00**, **+$2,735.00**
+  together. The 2026-11-27 reading asked that same-day dumps beating holding be stated as a tendency with a
+  measured exception rather than a rule; on this session the tendency holds four times out of four and the
+  exception count stays at one. The error remains in the adds, not in being out.
+  (Verified: raw/2026-11-30.json, bars present)
+
+  **Speed is not the marker on this session, but the re-ladder is.** The gaps between last add and dump are
+  **153s**, **487s**, **101s** and **103s**; three sit under two minutes and the fourth is near the
+  eighteen-instance median of **472** seconds recorded on 2026-11-23, so the pair-level speed finding of
+  2026-11-25 neither holds nor breaks here. What both strikes do show is a dump followed immediately by a fresh
+  ladder on the same strike: QQQ re-laddered **eight** deep in **22 seconds** after its first dump and was
+  dumped again **eight minutes** later, and SPY re-laddered twice. The whole QQQ episode ran **13 minutes
+  51 seconds** from first add to second dump for **-$538.00**. That shape — dump, re-enter lower, dump again —
+  is worth a count of its own if it recurs. (Verified: raw/2026-11-30.json)
+
+  **Every dumped leg is also a deep ladder, for the first time unanimously.** All four legs reached **seven**
+  or more open before the dump (**11**, **8**, **7**, **8**), so on this session the depth test and the dump
+  test select the same strikes. See [[mistakes/deep-ladder]]. (Verified: raw/2026-11-30.json)
+
 - **2026-11-27: two instances, 22 contracts, -$980.00, and the first session where the two disagree about
   whether the dump was the error.** Both are full-position one-fill exits below their own floor, both same-day
   expiry, both NVDA. The **150C** took **12** contracts at **0.4800** at 09:47:02 against a **0.75** floor
@@ -175,6 +208,27 @@ premium of the lots it closes.
   the floor of the ladder is what this page measures. See [[days/2026-11-12]]. (Verified: raw/2026-11-12.json)
 
 ## Count so far
+
+**Added 2026-11-30, counting 2026-11-30.** The count goes to **30** occurrences over **214** contracts,
+**-$10,949.00** on the dumped legs, **30 of 30** red. The four new instances add **34** contracts and
+**-$991.00**, and the streak on the leg itself is still unbroken after twenty sessions of looking for a green one.
+(Verified: raw/2026-11-30.json; cumulative carried from the 2026-11-27 reading)
+
+**Scored count: 28 of 30 scored, 2 open.** All four new instances were scorable on arrival because the session
+has bars, and all four beat holding — the first unanimous pro-dump session since 2026-11-23. The two instances
+left open by 2026-11-25 are still open and nothing this session produces can price them.
+(Verified: raw/2026-11-30.json, raw/2026-11-25.json sources.bars = missing)
+
+By tenor all four new instances expire the day they were traded, taking the page to **18** same-day, **5** at
+1 DTE, **6** at 5 DTE and **1** at 56 DTE. The per-session distribution reads **2**, **1**, **0**, **7**, **8**,
+**4**, **2**, **2**, **4**. (Verified: raw/2026-11-30.json)
+
+**The 2026-11-20 discrepancy recorded on 2026-11-27 is still unsettled.** The recount over
+2026-11-10…2026-11-27 returned one instance fewer than the carried count, on 2026-11-20. This session adds to
+the carried figure as the page's convention requires and does not resolve it; the cumulative above therefore
+still inherits that one-instance uncertainty. A session with the time for it should recount the 2026-11-20 block
+from `raw/` and restate the cumulative once.
+(Verified: carried from the 2026-11-27 reading; not recomputed this session)
 
 **Added 2026-11-27, counting 2026-11-27.** The count goes to **26** occurrences over **180** contracts,
 **-$9,958.00** on the dumped legs, **26 of 26** red. The two new instances add **22** contracts and

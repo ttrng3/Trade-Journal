@@ -14,6 +14,26 @@ more than the exit does.
 
 ## Evidence
 
+- **2026-11-30: four deep strikes, -$547.00, against four shallow ones at +$1,169.00 — the third straight
+  session the cut splits the book.** Three strikes reached **11** open (QQQ 11-30 659C, TSLA 11-30 412.5C,
+  TSLA 12-02 420C) and one reached **8** (SPY 11-30 733C); the shallow four peaked at **4**, **4**, **4** and
+  **2**. The shallow band was **four of four** green, the deep band **two of four**, and both losing strikes on
+  the session are deep. See [[days/2026-11-30]]. (Verified: raw/2026-11-30.json)
+
+  **The session is this page's cleanest statement that depth loses large rather than often.** The deep band was
+  half green by count — TSLA 11-30 412.5C made **+$270.00** and TSLA 12-02 420C **+$69.00** — and still lost
+  **-$547.00**, because the two red ones lost **-$538.00** and **-$348.00**. The shallow band made more money
+  on **24** contracts than the deep band lost on **66**, so the loss per contract runs **+$48.71** shallow
+  against **-$8.29** deep. (Verified: raw/2026-11-30.json)
+
+  **Depth did not decide the exit, and the comparison is inside the deep band.** TSLA 11-30 412.5C went
+  **eleven** deep, the same as the QQQ loser, and was unwound in **ten** separate fills none of which was below
+  its own floor, for **+$270.00**; QQQ 11-30 659C went **eleven** deep and was ended in one fill **8.7%** under
+  its floor, for **-$538.00**. On this session every deep strike that was sold in pieces was green and every
+  deep strike ended in a single dump was red. That is a two-by-two on one session, not a finding, but it is the
+  first time the two tests separate this cleanly inside one band.
+  See [[mistakes/dump-below-the-ladder]]. (Verified: raw/2026-11-30.json)
+
 - **2026-11-27: both tails clean for a second consecutive session, and the deep side is same-day again.** The
   two same-day strikes that went **ten** and **twelve** deep both lost, **-$1,022.00** (NVDA 11-27 150C **12**
   contracts **-$612.00**, NVDA 11-27 148C **13** contracts over a **10**-deep ladder **-$410.00**). The two
@@ -43,6 +63,32 @@ more than the exit does.
   (Verified: raw/2026-11-25.json)
 
 ## Count so far
+
+**Added 2026-11-30, computed over every compiled raw day.** Across **38** sessions and **129** strikes bought and
+sold in equal size:
+
+- **Five or fewer: 82 strikes, 63 green (76.8%), +$5,365.00**, averaging **+$65.43** a strike.
+- **Six exactly: 15 strikes, 6 green (40.0%), -$343.00**, averaging **-$22.87** — untouched this session.
+- **Seven or more: 32 strikes, 16 green (50.0%), -$4,124.00**, averaging **-$128.87**.
+
+Everything **six or deeper** is **47** strikes and **-$4,467.00**. The four strikes added to the deep band split
+two green and two red, so the green rate at seven or more holds at exactly **50.0%** while the average result
+worsens by **$1.12** a strike. The shape still loses large rather than often, and this session is the sharpest
+instance of it: half the deep band green and the band still **-$547.00**.
+(Verified: computed over raw/2026-10-07…raw/2026-11-30)
+
+**Crossed with tenor, every corner moved for the first time in three sessions.** Deep and same-day is **33**
+strikes, **36.4%** green, **-$4,876.00**; deep and later-dated **14** strikes, **71.4%** green, **+$409.00**;
+shallow and same-day **53** strikes, **71.7%** green, **+$2,003.00**; shallow and later-dated **29** strikes,
+**86.2%** green, **+$3,362.00**. The later-dated bands moved because this session's later-dated strikes closed
+flat instead of carrying contracts out, which is what froze them on 2026-11-27.
+(Verified: computed over raw/2026-10-07…raw/2026-11-30)
+
+The deep same-day corner at **-$4,876.00** is now **$2,003.00** worse than the entire compiled same-day book of
+equal-size strikes, which stands at **-$2,873.00**; the decomposition is still exact, **-$4,876.00** plus
+**+$2,003.00**. Depth on expiry day remains the one corner that carries the loss, and it got worse this session
+while the same-day book as a whole improved.
+(Verified: computed over raw/2026-10-07…raw/2026-11-30)
 
 **Added 2026-11-27, computed over every compiled raw day.** Across **37** sessions and **121** strikes bought and
 sold in equal size:

@@ -6,6 +6,30 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Evidence
 
+- **2026-11-30: six strikes, 67 contracts, four green, -$249.00 — and the whole loss is two dumped ladders.**
+  TSLA 11-30 412.5C **+$270.00**, TSLA 11-30 410C **+$204.00**, NVDA 11-30 148C **+$129.00** and SPY 11-30 730C
+  **+$34.00** against QQQ 11-30 659C **-$538.00** and SPY 11-30 733C **-$348.00**. Remove the two strikes that
+  were ended in a one-fill dump below their own floor and the same-day book is **+$637.00**.
+  See [[days/2026-11-30]] and [[mistakes/dump-below-the-ladder]]. (Verified: raw/2026-11-30.json)
+
+  **Four of six green on a losing session is the page's usual shape, and the depth cut explains it exactly
+  again.** The **four** same-day strikes at five or fewer deep made **+$367.00**, four of four green; the
+  **two** at seven or more lost **-$616.00**. Every red strike on the session is deep and every shallow one is
+  green. See [[mistakes/deep-ladder]]. (Verified: raw/2026-11-30.json)
+
+  **Against 2026-11-27 the tenor reading reverses on the settlement test while holding on the cash test.** The
+  same-day book lost for the second session running and the later-dated book was again the only profit, but
+  where 2026-11-27 settled all four same-day strikes in the money and left **+$4,232.00** on the table, this
+  session's exits were right on net by **+$2,764.00**. The cash loss and the settlement gain point opposite ways
+  on the same book, which is the case for reading this page's number as a cost of execution rather than a cost
+  of tenor. See [[what-ifs/exit-before-the-close]]. (Verified: raw/2026-11-30.json)
+
+  **TSLA 11-30 412.5C is the page's best counter-example to its own depth finding.** Eleven deep, the same as
+  the session's worst strike, sold in **ten** fills from **1.93** to **2.23** for **+$270.00**, and it settled
+  **1.00** in the money with **$2,247.00** already taken. A deep same-day ladder is survivable when it is
+  unwound in pieces; on this session that is the only thing separating the deep green from the deep red.
+  (Verified: raw/2026-11-30.json)
+
 - **2026-11-27: four strikes, 37 contracts, two green, -$395.00, and NVDA replaces the usual names.** The two
   deep ladders lost **-$1,022.00** (150C **-$612.00** at **twelve** deep, 148C **-$410.00** at **ten**) and the
   two shallow strikes made **+$627.00** (146C **+$374.00** at **five**, SPY 723C **+$253.00** at **two**). The
@@ -259,6 +283,27 @@ decided by entry timing and by how many times a losing strike is re-entered.
   offer no comparison yet. (Verified: raw/2026-10-07.json)
 
 ## Count so far
+
+**Added 2026-11-30, counting 2026-11-30.** Same-day strikes bought and sold in equal size stand at **86 strikes,
+635 contracts, 50 green, -$2,873.00**, seen on **22** of **38** compiled days. The new session returned
+**-$249.00** (6 strikes, 67 contracts, 4 green) and the green rate goes **57.5% → 58.1%**, its twelfth reading:
+52.0%, 58.3%, 60.5%, 63.4%, 66.7%, 58.5%, 55.7%, 58.2%, 58.6%, 57.9%, 57.5%, **58.1%**. Twelve readings sit
+inside **14.7** points and the last seven inside **2.9**, so the series is as steady as it has been.
+(Verified: computed over raw/2026-10-07…raw/2026-11-30)
+
+**The depth decomposition still accounts for the headline exactly, and the shallow book carried the session.**
+Same-day strikes that went six or deeper are **33** strikes, **36.4%** green, **-$4,876.00**; those at five or
+fewer are **53** strikes, **71.7%** green, **+$2,003.00**. The shallow same-day book improved by **$367.00** on
+a session the book lost money, for the second session running, and has now been profitable across **38**
+sessions. The loss is not expiry day, it is depth on expiry day.
+See [[mistakes/deep-ladder]]. (Verified: computed over raw/2026-10-07…raw/2026-11-30)
+
+**The 2026-11-27 comparison that framed this page's loss as small now cuts the other way.** That session's
+foregone **+$4,232.00** was larger than this page's whole recorded loss. This session's exits instead beat
+holding by **+$2,764.00**, so across the two sessions the settlement test nets **+$1,468.00** against the book
+and the simple "expiry day removes the room to be wrong" reading does not survive both. What is common to the
+two is depth and one-fill exits, not tenor. See [[what-ifs/exit-before-the-close]].
+(Verified: raw/2026-11-27.json, raw/2026-11-30.json)
 
 **Added 2026-11-27, counting 2026-11-27.** Same-day strikes bought and sold in equal size stand at **80 strikes,
 568 contracts, 46 green, -$2,624.00**, seen on **21** of **37** compiled days. The new session returned

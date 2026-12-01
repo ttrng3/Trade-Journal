@@ -7,6 +7,38 @@ normally carries. Only the settlement price shows the cost.
 
 ## Evidence
 
+- **2026-11-30: six same-day strikes, three right, three wrong, +$2,764.00 in favour of exiting.** TSLA closed
+  **413.50**, SPY **732.12**, NVDA **152.45** and QQQ **658.03**. QQQ 11-30 659C settled worthless against
+  **$1,626.00** taken and SPY 11-30 733C worthless against **$1,565.00**, saving both in full; TSLA 11-30
+  412.5C settled **1.00** in the money, worth **$1,100.00** against **$2,247.00** taken, saving **$1,147.00**.
+  Against that, NVDA 11-30 148C settled **4.45** in against **$816.00** on five contracts, giving up
+  **$1,409.00**; TSLA 11-30 410C settled **3.50** in against **$580.00**, giving up **$120.00**; SPY 11-30 730C
+  settled **2.12** in against **$2,287.00**, giving up **$45.00**. See [[days/2026-11-30]].
+  (Verified: raw/2026-11-30.json)
+
+  **The settlement-margin cut is confirmed on a session where the in-the-money line would have failed.** Four
+  of the six settled in the money and only three of the six exits were wrong, because TSLA 412.5C settled past
+  its strike by **1.00** while **$2,247.00** had already been taken on **11** contracts. Sorted by margin
+  against premium the six separate without a single crossing: **-$1,409.00**, **-$120.00**, **-$45.00**, then
+  **+$1,147.00**, **+$1,565.00**, **+$1,626.00**. The cut this page has stated since 2026-10-26 now holds on
+  every strike of the last two sessions, **ten** in a row.
+  (Verified: computed over raw/2026-11-27…raw/2026-11-30)
+
+  **This is the page's classic shape in reverse, and it is worth naming.** The page exists for exits the
+  post-exit candles endorse and the settlement contradicts. Here the candles mostly contradicted the exit too —
+  of the **47** exits on the session the next thirty minutes went the trade's way on **23** and against on
+  **24** — and yet the settlement endorsed the exits on net. Three of the four underlyings closed at or near
+  the session high (NVDA **152.45** against a **153.47** high at 15:55, SPY **732.12** against **735.74**,
+  QQQ **658.03** against **661.76**) and the close still stood above the exit on **46** of **47**; what saved
+  the book is that the two biggest positions were in strikes the close never reached.
+  (Verified: raw/2026-11-30.json, bars present)
+
+  **The 2026-11-27 session and this one together are the page's strongest argument that the exit timing is not
+  the problem.** Both sessions sold into a rising tape and both left the book flat hours before the close —
+  **12:59:55** then, **13:42:54** here, against bars running to 15:59 both times. One cost **-$4,232.00** and
+  one saved **+$2,764.00**. The variable that flipped is strike selection relative to the close, not the hour
+  of the exit. (Verified: raw/2026-11-27.json, raw/2026-11-30.json)
+
 - **2026-11-27: four same-day strikes, all four settled in the money, three wrong, -$4,232.00.** NVDA closed
   **150.04** and SPY **731.00**. NVDA 11-27 146C took **$1,895.00** and settled **4.04** in the money, giving
   up **+$2,145.00**; NVDA 11-27 148C took **$1,054.00** and settled **2.04** in, giving up **+$1,598.00**;
@@ -255,6 +287,27 @@ normally carries. Only the settlement price shows the cost.
   **$378.00**. One rule, two opposite outcomes, one day. (Verified: raw/2026-10-16.json)
 
 ## Count so far
+
+**Added 2026-11-30, counting 2026-11-30.** The ledger goes to **87 same-day strikes** with a settlement price,
+seen on **21** compiled days. Exiting beat holding on **65** and cost money on **22**, so the count series falls
+for the second reading running: 57.1%, 66.7%, 71.8%, 73.2%, 75.0%, 72.0%, 75.9%, 77.6%, 78.9%, 78.4%, 79.2%,
+76.5%, **74.7%**, thirteen readings inside **22.1** points. The net is **+$22,681.00**, moved **+$2,764.00** by
+six strikes. The count remains the stable series and the net remains noise.
+(Verified: computed over raw/2026-10-07…raw/2026-11-30)
+
+**Twenty-two misses, and the in-the-money property still holds without exception.** Of the 87 strikes, **34**
+settled in the money and **53** worthless: right on **53 of 53** worthless by construction and **12 of 34**,
+**35.3%**, on the rest, down from 11 of 30 and 36.7%. All **22** misses sit in the in-the-money tail, which is
+**39.1%** of the ledger — a property that has now held on every reading this page has made. The two new
+worthless strikes are the first added to that column since 2026-11-24.
+(Verified: computed over raw/2026-10-07…raw/2026-11-30)
+
+Split by side, calls go to **+$26,377.00** over **74** strikes and puts are unchanged at **-$3,696.00** over
+**13**. All six new strikes are calls, so the call book takes the whole of the gain and the call miss count
+rises from **13** to **16**. Puts are **14.9%** of the strikes and **27.3%** of the misses, continuing away from
+the **37.5%** ratio held until 2026-11-27, and this time it moved because the calls were right rather than
+because they were wrong. **27** of the **38** compiled sessions have produced no put at all.
+(Verified: computed over raw/2026-10-07…raw/2026-11-30)
 
 **Added 2026-11-27, counting 2026-11-27.** The ledger goes to **81 same-day strikes** with a settlement price,
 seen on **20** compiled days. Exiting beat holding on **62** and cost money on **19**, so the count series falls

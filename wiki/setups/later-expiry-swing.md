@@ -6,6 +6,30 @@ for a while, so the result turns on the move rather than on entry timing within 
 
 ## Evidence
 
+- **2026-11-30: two later-dated strikes closed inside the session for +$871.00, and they are the whole session's
+  profit.** TSLA 12-04 420C made **+$802.00** on **six** contracts and TSLA 12-02 420C **+$69.00** on
+  **seventeen**. The same-day book lost **-$249.00**, so for the second compiled session running every dollar
+  of profit is later-dated. See [[days/2026-11-30]]. (Verified: raw/2026-11-30.json)
+
+  **TSLA 12-04 420C is the cleanest instance of this setup compiled.** Six bought 09:53:18–11:50:00 down a
+  shallow ladder from **4.96** to **4.20**, sold in **five** fills 10:04:47–13:42:54 at **6.10**, **4.80**,
+  **4.95**, **5.80** and **7.50** — never more than **four** open, nothing sold below its own floor, and the
+  last fill is the highest premium Ty took on any contract all day. The strike was still **6.50** out of the
+  money at the **413.50** close with four days left, so none of the **+$802.00** depended on direction being
+  resolved. (Verified: raw/2026-11-30.json, bars present)
+
+  **TSLA 12-02 420C is the counter-case and it is about depth, not tenor.** Seventeen contracts, **eleven**
+  deep, **ten** sell fills over **2 hours 34 minutes**, and **+$69.00** to show for it — the flattest result of
+  the session for the most work, on the same underlying and the same strike price as the day's best trade, two
+  days nearer expiry. Later-dated protects the ladder; it does not pay for one.
+  See [[mistakes/deep-ladder]]. (Verified: raw/2026-11-30.json)
+
+  **The carry from 2026-11-27 closed at a small loss, and the carry streak's first negative leg in this
+  measure's recent run is a later-dated one.** The **three** NVDA 12-04 160C contracts carried in at **$767.00**
+  of basis were closed by the session's first three sells at **2.46**, **2.44** and **2.43** for **$733.00**,
+  a carry leg of **-$34.00**. The strike's whole life in raw/, 2026-11-25 to 2026-11-30, netted **+$722.00** on
+  **28** contracts. (Verified: computed over raw/2026-11-25…raw/2026-11-30)
+
 - **2026-11-25: five strikes, 21 contracts, five green, +$873.00, the widest clean sweep this measure has
   recorded.** NVDA 12-04 160C **+$270.00** over seven contracts in two cycles, AAPL 12-04 360C **+$240.00**,
   AAPL 12-18 370C **+$170.00**, TSLA 12-04 400C **+$105.00** and TSLA 11-30 380C **+$88.00**. No position was
@@ -206,6 +230,32 @@ for a while, so the result turns on the move rather than on entry timing within 
   (Verified: computed over raw/2026-10-07…2026-10-09)
 
 ## Count so far
+
+**Added 2026-11-30, counting 2026-11-30.** The intraday later-dated book goes to **43 strikes, 298 contracts,
+35 green, +$3,771.00**, the pause of the last two sessions ended. The two new strikes add **23** contracts and
+**+$871.00**, both green, and the green rate stands at **81.4%**.
+(Verified: computed over raw/2026-10-07…raw/2026-11-30)
+
+**Carry legs go to +$12,953.83 over 116 contracts and 43 legs across 19 closing sessions, 7 of them positive.**
+The new leg is the **three** NVDA 12-04 160C contracts carried in from 2026-11-27 at **$767.00** of basis and
+closed for **$733.00**, **-$34.00**. It is the first carry leg since 2026-11-24, as the 2026-11-27 reading said
+the next session would supply, and it is negative, so the positive-session count stays at **7** while the
+closing-session count rises to **19**.
+(Verified: raw/2026-11-30.json; carry cumulative carried from the 2026-11-27 reading)
+
+**The tenor spread is at a new record of $6,644.00 and this time both sides moved.** Later-dated intraday
+**+$3,771.00** against same-day **-$2,873.00**, past the **$5,524.00** of 2026-11-27. The 2026-11-27 reading
+warned that a spread widening only because the other side falls is not evidence for this setup; here the
+later-dated side added **+$871.00** of its own while the same-day side lost **-$249.00**, so **77.7%** of the
+widening is this setup earning it. That is the stronger of the two readings.
+(Verified: computed over raw/2026-10-07…raw/2026-11-30)
+
+**The book carries out 6 contracts and $1,243.00 of basis, all in one 46-day strike.** NVDA 01-15 190C was
+bought four times 10:09:39–13:36:38 at **2.02**, **2.02**, **1.96** and **1.87** for **$787.00** and never sold,
+on top of the **two** contracts carried in from 2026-11-27 at **$456.00**. The carry is up from **5** contracts
+and **$1,223.00** going in, and for the first time it sits entirely in one strike, **37.55** out of the money at
+the **152.45** close. The next session supplies the carry leg.
+(Verified: computed over raw/2026-11-27…raw/2026-11-30)
 
 **Added 2026-11-27, counting 2026-11-27.** The intraday later-dated book is **unchanged at 41 strikes, 275
 contracts, 33 green, +$2,900.00**, and the reason is the point. Both later-dated strikes traded this session
