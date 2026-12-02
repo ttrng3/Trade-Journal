@@ -6,6 +6,15 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Evidence
 
+- **2026-12-01: four strikes, 40 contracts, four green, +$2,404.00 — the page's largest session either way, and
+  its first with no losing strike since 2026-10-26.** SPXW 12-01 7420C **+$1,355.00**, SPY 12-01 735C
+  **+$459.00**, SPXW 12-01 7430C **+$450.00** and SPXW 12-01 7425C **+$140.00**. Nothing was dumped.
+  **The three SPX strikes were never in the money.** On the SPY × 10 proxy the session high **7402.4** at 15:49
+  sat **17.6** under **7420**, the nearest of the three, and the close **7391.3** left all three worthless — yet
+  they realized **+$1,945.00** between them. The result came from premium bought back cheaper, not from the
+  underlying reaching the strike, which is the first session where this page's profit has that shape.
+  See [[days/2026-12-01]]. (Verified: raw/2026-12-01.json, bars present)
+
 - **2026-11-30: six strikes, 67 contracts, four green, -$249.00 — and the whole loss is two dumped ladders.**
   TSLA 11-30 412.5C **+$270.00**, TSLA 11-30 410C **+$204.00**, NVDA 11-30 148C **+$129.00** and SPY 11-30 730C
   **+$34.00** against QQQ 11-30 659C **-$538.00** and SPY 11-30 733C **-$348.00**. Remove the two strikes that
@@ -283,6 +292,27 @@ decided by entry timing and by how many times a losing strike is re-entered.
   offer no comparison yet. (Verified: raw/2026-10-07.json)
 
 ## Count so far
+
+**Added 2026-12-01, counting 2026-12-01.** Same-day strikes bought and sold in equal size stand at **90 strikes,
+675 contracts, 54 green, -$469.00**, seen on **23** of **39** compiled days. The new session returned
+**+$2,404.00** (4 strikes, 40 contracts, 4 green) and the green rate goes **58.1% → 60.0%**, its thirteenth
+reading: 52.0%, 58.3%, 60.5%, 63.4%, 66.7%, 58.5%, 55.7%, 58.2%, 58.6%, 57.9%, 57.5%, 58.1%, **60.0%**. Thirteen
+readings sit inside **14.7** points and the last eight inside **4.3**. One session has removed **83.7%** of the
+loss this page has recorded over 39 sessions, which is the plainest statement yet that the net is noise and the
+green rate is the series. (Verified: computed over raw/2026-10-07…raw/2026-12-01)
+
+**The depth decomposition still holds in the totals and took its first counter-session.** Same-day strikes that
+went six or deeper are **35** strikes, **40.0%** green, **-$3,071.00**; those at five or fewer are **55**
+strikes, **72.7%** green, **+$2,602.00**. The two SPX ladders that went **eight** deep both made money,
+**+$1,805.00** between them, which lifts the deep same-day green rate **36.4% → 40.0%** and takes **$1,805.00**
+off its loss in one session. The standing reading — the loss is not expiry day, it is depth on expiry day —
+survives, but it is now a tendency with a measured exception rather than a clean split.
+See [[mistakes/deep-ladder]]. (Verified: computed over raw/2026-10-07…raw/2026-12-01)
+
+**The settlement test ran the other way from 2026-11-27 for the second session running.** Exiting beat holding by
+**+$8,639.00** here against **+$2,764.00** on 2026-11-30, so the two sessions since 2026-11-27 net
+**+$11,403.00** in favour of exiting against that session's foregone **+$4,232.00** — **+$7,171.00** across the
+three. Three of the four strikes settled worthless. See [[what-ifs/exit-before-the-close]]. (Verified: raw/2026-12-01.json)
 
 **Added 2026-11-30, counting 2026-11-30.** Same-day strikes bought and sold in equal size stand at **86 strikes,
 635 contracts, 50 green, -$2,873.00**, seen on **22** of **38** compiled days. The new session returned

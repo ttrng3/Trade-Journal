@@ -7,6 +7,24 @@ the rule would have caught, session by session, so the review has evidence rathe
 (Verified: work/261024-personal-rules/spec.md)
 
 ## Evidence
+- **2026-12-01, the first SPX session since 2026-11-20: 18 flagged entries, 18 unflagged, and the rule would
+  have cut off the better half.** **Three** SPX strikes were worked, all calls, all same-day. SPXW 7420C took
+  **15** of its **23** entries at or after 12:00 (12:22:23 through 14:15:21) and **eight** before; SPXW 7430C
+  took **three** of **12** after (12:07:35, 12:14:46, 12:20:21) and **nine** before; SPXW 7425C took its single
+  entry at 10:35:30.
+  **Matched contract by contract, the two buckets are indistinguishable.** Walking each strike's fills in time
+  order and attributing every sold contract to the entry that opened it, the **18** contracts entered at or after
+  12:00 returned **+$990.00**, **+$55.00** a contract, and the **18** entered before 12:00 returned
+  **+$955.00**, **+$53.06** a contract — a gap of **$1.94** a contract on an even split of the book. This is the
+  P&L-by-time-bucket measurement the trial was set up to produce, and on this session it finds nothing to
+  separate the buckets.
+  **The session falls outside the trial window.** The trial ran 23 Oct to 6 Nov with the review set for Sat
+  7 Nov, and the 2026-11-07 run left no wiki commit, so no ruling is recorded anywhere in this repo. SPX has been
+  traded on **three** sessions since the window closed — 2026-11-11, 2026-11-20 and this one — and this is the
+  first of the three to be measured by bucket. The rule's status is unresolved and the flagged half of this
+  session was its more profitable half. See [[days/2026-12-01]].
+  (Verified: raw/2026-12-01.json; computed over raw/2026-12-01.json)
+
 - **2026-11-02, the trial's second compiled session: one of four SPX strikes is flagged, and every SPX strike
   lost.** The flagged strike is SPXW 7645C, whose **7** entries all fall between **12:17:30** and **12:30:37** —
   bought down a ladder from 2.35 to **1.10** for **$1,170.00**, all seven closed 12:27:55–12:33:49 at 0.95–1.35
@@ -39,6 +57,27 @@ the rule would have caught, session by session, so the review has evidence rathe
   (Verified: work/261024-personal-rules/spec.md; raw/2026-10-22.json, raw/2026-10-23.json)
 
 ## Count so far
+**Added 2026-12-01.** The trial table below is unchanged: the trial window closed **6 Nov** and this session is
+after it, so it is not added to those rows. Counted separately, outside the trial:
+
+| Session | Flagged (entry ≥ 12:00) | Unflagged (entry < 12:00) |
+| --- | --- | --- |
+| 2026-12-01 | 18 entries, 2 strikes, **+$990.00** (**+$55.00**/contract) | 18 entries, 3 strikes, **+$955.00** (**+$53.06**/contract) |
+
+Attribution here is per contract, not per strike, because both flagged strikes also hold unflagged entries and
+cannot be assigned to one bucket the way 2026-10-23's and 2026-11-02's single-bucket strikes could. That is a
+better measurement than the table above and it is the one the review wanted; a session with the time for it
+should recompute 2026-10-23 and 2026-11-02 the same way before any verdict is drawn, because the existing rows
+assign a whole strike's result to the bucket its entries happened to fall in.
+(Verified: computed over raw/2026-12-01.json)
+
+**No review outcome is recorded.** The trial window closed 6 Nov with the review set for Sat 7 Nov; the
+2026-11-07 run left no wiki commit (see [[days/2026-11-05]]), and nothing in `wiki/` or `work/` records a
+decision to extend, drop or keep the rule. SPX has since been traded on 2026-11-11, 2026-11-20 and 2026-12-01.
+Until Ty rules, this page is collecting evidence against no live rule, and the first bucket-matched session it
+has produced is **+$1.94** a contract in favour of the flagged half.
+(Verified: raw/2026-11-11.json, raw/2026-11-20.json, raw/2026-12-01.json; work/261024-personal-rules/spec.md)
+
 Two sessions of the trial compiled, 2026-10-23 and 2026-11-02, the only two since 23 Oct on which SPX was traded.
 Counted once each:
 

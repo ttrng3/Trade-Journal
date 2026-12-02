@@ -7,6 +7,19 @@ is left after a scalp was not finished.
 
 ## Evidence
 
+- **2026-12-01: no 0–1 DTE carry, and a 3 DTE carry opened at the bell.** The session closed its inherited book
+  — **six** NVDA 01-15 190C contracts, **45** days out — into the morning gap and carried **three** NVDA 12-04
+  160C contracts out at **$915.00** of basis, **three** days to expiry. Nothing of same-day or one-day tenor was
+  left open, so this page's own bucket takes no new event for the second session running.
+  **Two** of the three contracts were bought at **3.00** at 15:58:55 and 15:58:56, seconds before the close, so
+  the carry was opened deliberately rather than left over from a scalp. That makes it the third session with
+  closing-minutes buys held overnight, and the first at a tenor this page does not cover: 2026-10-22 bought
+  **seven** TSLA 10-23 387.5C in the last four minutes and 2026-10-29 **one** SPY 10-30 770C at 16:01:36, both
+  **1** DTE and both inside this page's bucket, against **3** DTE here. The distinction the page draws — the hold
+  is the point, or the hold is what is left — reads as deliberate on all three, which is an argument against
+  treating late buys as unfinished scalps. See [[days/2026-12-01]] and
+  [[setups/later-expiry-swing]]. (Verified: raw/2026-12-01.json)
+
 - **2026-11-24: no carry event, and the book went flat.** Twelve strikes were traded and all twelve closed, so
   nothing of any tenor was carried out — the first flat close since **2026-11-17** and the end of four consecutive
   sessions that carried risk. The session did hold **30** contracts of one-day-out NVDA calls at once (**11-25**
@@ -141,6 +154,20 @@ is left after a scalp was not finished.
   (Verified: computed over data/fills/2026-10.json)
 
 ## Count so far
+**Added 2026-12-01.** The 0–1 DTE bucket is unmoved: **7** carry events in October over **22** contracts, green
+on **3**, net **-$984.00**. December opens a **2–4** day event — **three** NVDA 12-04 160C contracts, **$915.00**
+of basis — which is open at the time of writing and so scores nothing; that bucket stands at **6** closed
+events, **11** contracts, **1** green, **-$794.00** until it closes.
+(Verified: raw/2026-12-01.json; October figures carried from the 2026-11-24 reading)
+
+**The 5+ day bucket takes its first event since October and it is positive.** The **six** NVDA 01-15 190C
+contracts closed here at **+$343.00** were bought **49** and **46** days before expiry, taking that bucket to
+**11** events and **25** contracts. Recomputed from `raw/` alone the carry book across all tenors has now closed
+**11** sessions, **5** of them positive, so the running claim that overnight holding has cost money across every
+tenor needs its October basis restated against `raw/` before it is repeated: the two countings do not agree, and
+this page has never recomputed its October figures from the raw days.
+(Verified: raw/2026-12-01.json; computed over raw/2026-10-07…raw/2026-12-01)
+
 **7** carry events in October over **22** contracts, green on **3**, for a net of **-$984.00**. The split is the
 point: the three winners are **+$131.00**, **+$112.00** and **+$34.00** — **+$277.00** over **8** contracts — and
 the four losers are **-$645.00**, **-$371.00**, **-$234.00** and **-$11.00**, **-$1,261.00** over **14**. No

@@ -12,6 +12,17 @@ premium of the lots it closes.
 
 ## Evidence
 
+- **2026-12-01: the test fires nothing, and nothing lost money.** **Ten** strikes and **69** sell fills produced
+  no dump. The session's only full-position single fill — **seven** NVDA 12-02 160C at **1.36** at 14:18:24 —
+  closed lots whose cheapest buy was **1.31**, clearing the floor by **3.8%**, so the test passes it. That fill
+  still lost **$79.00** against its own basis while the strike stayed green **+$126.00** on its earlier legs,
+  which is the distinction this page draws: a full-position exit is not the error, a full-position exit *below
+  the ladder* is. This is the sixth zero-dump session of the **24** with fills, and the first since 2026-10-26 in
+  which no dump occurred and no strike lost money — on a book of **ten** strikes against that session's
+  **three**. The 2026-11-30 reading said the test selected exactly the losing set; here it selected the empty set
+  and the losing set was empty too. See [[days/2026-12-01]] and [[mistakes/deep-ladder]].
+  (Verified: raw/2026-12-01.json; computed over raw/2026-10-07…raw/2026-12-01)
+
 - **2026-11-30: four instances, 34 contracts, -$991.00 on the legs, and all four beat holding to settlement.**
   QQQ 11-30 659C was dumped twice, **11** contracts at **0.94** against a **1.03** floor (**-8.7%**,
   **-$415.00**) and **eight** at **0.74** against **0.80** (**-7.5%**, **-$123.00**); SPY 11-30 733C twice,
@@ -208,6 +219,30 @@ premium of the lots it closes.
   the floor of the ladder is what this page measures. See [[days/2026-11-12]]. (Verified: raw/2026-11-12.json)
 
 ## Count so far
+
+**Added 2026-12-01, counting 2026-12-01.** No instance, so the cumulative is unmoved at **30** occurrences over
+**214** contracts, **-$10,949.00** on the dumped legs, **30 of 30** red. The per-session distribution gains a
+**0**: **2**, **1**, **0**, **7**, **8**, **4**, **2**, **2**, **4**, **0**.
+(Verified: raw/2026-12-01.json; cumulative carried from the 2026-11-30 reading)
+
+**The 2026-11-20 discrepancy is now resolved, and it is two offsetting errors rather than one.** This session had
+the time the 2026-11-27 reading asked for, so the whole window was recounted from `raw/` with the page's own
+mechanical test — a sell taking at least half the open position at a premium below the minimum buy premium of the
+lots it closes. Over 2026-11-10…2026-11-30 the recount finds **30** instances, the same total the page carries,
+but distributed **2**, **1**, **0**, **7**, **7**, **0**, **4**, **2**, **2**, **5** across 2026-11-10,
+2026-11-11, 2026-11-12, 2026-11-13, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-27 and 2026-11-30.
+Two cells differ from the carried figures and they cancel: **2026-11-20 holds 7, not 8**, confirming the
+2026-11-27 recount, and **2026-11-30 holds 5, not 4**. The missing 2026-11-30 instance is SPY 11-30 730C,
+**four** contracts sold at **1.95** at 11:39:32 against a **2.10** floor, **-7.1%**, **-$120.00** — a strike the
+day page recorded as **+$34.00** overall and never flagged, because its dump sat inside a green strike.
+(Verified: computed over raw/2026-11-10…raw/2026-11-30)
+
+On the recount basis the window holds **30** instances over **217** contracts for **-$10,427.00**, against the
+carried **214** contracts and **-$10,949.00**: **three** contracts and **$522.00** apart, with the instance count
+identical and **30 of 30** still red. The next session to touch this page should adopt the recount figures and
+stop carrying the 2026-11-25-era cumulative, since the occurrence count agrees and only the contract and dollar
+totals drift. **A green dumped leg has still never been recorded**, across both countings.
+(Verified: computed over raw/2026-11-10…raw/2026-11-30)
 
 **Added 2026-11-30, counting 2026-11-30.** The count goes to **30** occurrences over **214** contracts,
 **-$10,949.00** on the dumped legs, **30 of 30** red. The four new instances add **34** contracts and

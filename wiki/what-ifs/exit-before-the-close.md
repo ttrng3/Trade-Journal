@@ -7,6 +7,16 @@ normally carries. Only the settlement price shows the cost.
 
 ## Evidence
 
+- **2026-12-01: four same-day strikes, three right, one wrong, +$8,639.00 in favour of exiting — the ledger's
+  third-largest session, behind 2026-11-02's +$10,499.00 and 2026-10-22's +$9,035.00.** SPY closed **739.13**, which is **7391.3** on the page's SPY × 10 proxy for SPX. The
+  three SPX calls settled worthless against **$9,150.00** taken — SPXW 7420C **$6,220.00**, SPXW 7430C
+  **$2,550.00** and SPXW 7425C **$380.00** — so exiting saved all three in full. SPY 12-01 735C settled **4.13**
+  in the money, worth **$1,652.00** against **$1,141.00** taken on **four** contracts, giving up **$511.00**.
+  **The three saves were never in doubt and the proxy proves it:** the session high **7402.4** at 15:49 left
+  even the nearest strike **17.6** away, so those strikes had no intrinsic value at any minute of the session.
+  The one miss is again in the in-the-money tail. See [[days/2026-12-01]].
+  (Verified: raw/2026-12-01.json, bars present)
+
 - **2026-11-30: six same-day strikes, three right, three wrong, +$2,764.00 in favour of exiting.** TSLA closed
   **413.50**, SPY **732.12**, NVDA **152.45** and QQQ **658.03**. QQQ 11-30 659C settled worthless against
   **$1,626.00** taken and SPY 11-30 733C worthless against **$1,565.00**, saving both in full; TSLA 11-30
@@ -287,6 +297,26 @@ normally carries. Only the settlement price shows the cost.
   **$378.00**. One rule, two opposite outcomes, one day. (Verified: raw/2026-10-16.json)
 
 ## Count so far
+
+**Added 2026-12-01, counting 2026-12-01.** The ledger goes to **91 same-day strikes** with a settlement price,
+seen on **22** compiled days. Exiting beat holding on **68** and cost money on **23**, so the count series is
+flat for the first time: 57.1%, 66.7%, 71.8%, 73.2%, 75.0%, 72.0%, 75.9%, 77.6%, 78.9%, 78.4%, 79.2%, 76.5%,
+74.7%, **74.7%**, fourteen readings inside **22.1** points. The net is **+$31,320.00**, moved **+$8,639.00** by
+four strikes — the third-largest single-session move the net has taken — and that move changed the count rate by
+**0.01** of a point. That is the sharpest demonstration the page has of its own standing reading: the count is the series and
+the net is noise. (Verified: computed over raw/2026-10-07…raw/2026-12-01)
+
+**Twenty-three misses, and the in-the-money property still holds without exception.** Of the 91 strikes, **35**
+settled in the money and **56** worthless: right on **56 of 56** worthless by construction and **12 of 35**,
+**34.3%**, on the rest, down from 12 of 34 and 35.3%. All **23** misses sit in the in-the-money tail, which is
+**38.5%** of the ledger. The three new worthless strikes are the largest block added to that column since
+2026-11-20. (Verified: computed over raw/2026-10-07…raw/2026-12-01)
+
+Split by side, calls go to **+$35,016.00** over **78** strikes and puts are unchanged at **-$3,696.00** over
+**13**. All four new strikes are calls, so the call book takes the whole of the gain and the call miss count
+rises from **16** to **17**. Puts are **14.3%** of the strikes and **26.1%** of the misses, continuing the drift
+away from the **37.5%** ratio held until 2026-11-27. No put has reached this ledger since 2026-11-24.
+(Verified: computed over raw/2026-10-07…raw/2026-12-01)
 
 **Added 2026-11-30, counting 2026-11-30.** The ledger goes to **87 same-day strikes** with a settlement price,
 seen on **21** compiled days. Exiting beat holding on **65** and cost money on **22**, so the count series falls

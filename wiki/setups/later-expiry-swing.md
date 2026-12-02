@@ -6,6 +6,17 @@ for a while, so the result turns on the move rather than on entry timing within 
 
 ## Evidence
 
+- **2026-12-01: four later-dated strikes closed inside the session for +$846.00, all four green, and the carried
+  book was liquidated into the gap for +$343.00.** TSLA 12-04 425C **+$385.00**, SPY 12-02 740C **+$194.00**,
+  TSLA 12-02 425C **+$141.00** and NVDA 12-02 160C **+$126.00**; the **six** NVDA 01-15 190C contracts carried in
+  from 2026-11-27 and 2026-11-30 at **$1,243.00** of basis went for **$1,586.00**. A further **+$43.00** came
+  from NVDA 12-04 160C, which was closed only in part and carried **three** contracts and **$915.00** out.
+  **The later-dated book made +$1,232.00 of the session's +$3,636.00 — 33.9%.** That ends two sessions in which
+  it was the whole of the profit, and it ends them by the same-day book earning rather than by this one failing:
+  this setup's **+$846.00** intraday is its fifth-best session of the **19** on which it traded, and within
+  **$27.00** of 2026-11-30's **+$871.00**.
+  See [[days/2026-12-01]] and [[what-ifs/open-bell-liquidation]]. (Verified: raw/2026-12-01.json)
+
 - **2026-11-30: two later-dated strikes closed inside the session for +$871.00, and they are the whole session's
   profit.** TSLA 12-04 420C made **+$802.00** on **six** contracts and TSLA 12-02 420C **+$69.00** on
   **seventeen**. The same-day book lost **-$249.00**, so for the second compiled session running every dollar
@@ -230,6 +241,28 @@ for a while, so the result turns on the move rather than on entry timing within 
   (Verified: computed over raw/2026-10-07…2026-10-09)
 
 ## Count so far
+
+**Added 2026-12-01, counting 2026-12-01.** The intraday later-dated book goes to **47 strikes, 329 contracts,
+39 green, +$4,617.00**. The four new strikes add **31** contracts and **+$846.00**, all four green, and the green
+rate goes **81.4% → 83.0%**, its highest reading.
+(Verified: computed over raw/2026-10-07…raw/2026-12-01)
+
+**Carry legs go to +$13,296.83 over 122 contracts and 44 legs across 20 closing sessions, 8 of them positive.**
+The new leg is the **six** NVDA 01-15 190C contracts carried in at **$1,243.00** of basis and closed for
+**$1,586.00**, **+$343.00**, with all six lot closes positive: **+$32.00**, **+$34.00**, **+$78.00**,
+**+$80.00**, **+$55.00** and **+$64.00**. Recomputed from `raw/` alone, it is the first positive carry close
+since 2026-11-24 and it reverses the negative leg of 2026-11-30.
+(Verified: raw/2026-12-01.json; carry cumulative carried from the 2026-11-30 reading, this leg computed over
+raw/2026-11-27…raw/2026-12-01)
+
+**The tenor spread narrows for the first time, to $5,086.00.** Later-dated intraday **+$4,617.00** against
+same-day **-$469.00**, in from the record **$6,644.00** of 2026-11-30. It narrowed because the same-day side
+gained **+$2,404.00** while this setup gained **+$846.00** — the first time the gap has closed from the other
+side. The 2026-11-30 reading argued a spread that widens only because the other side falls is not evidence for
+this setup; the same test applied here says a spread that narrows because the other side rises is not evidence
+against it either, but it does retire the spread as this page's headline. What survives is the green rate,
+**83.0%** against **60.0%**. See [[setups/zero-dte-scalp]].
+(Verified: computed over raw/2026-10-07…raw/2026-12-01)
 
 **Added 2026-11-30, counting 2026-11-30.** The intraday later-dated book goes to **43 strikes, 298 contracts,
 35 green, +$3,771.00**, the pause of the last two sessions ended. The two new strikes add **23** contracts and

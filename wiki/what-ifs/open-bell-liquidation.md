@@ -11,6 +11,18 @@ would have returned at that strike's own best fill of the session.
 
 ## Evidence
 
+- **2026-12-01: the page's second scorable session, and the spread is a seventh of the first one's.** NVDA gapped
+  **+4.585** overnight, from a **152.45** close to a **157.035** open, and the whole carried book — **six** NVDA
+  01-15 190C contracts, **$1,243.00** of basis — was sold in **five** fills 09:31:39–10:48:46 at **2.62**,
+  **2.60**, **2.80**, **2.82** and **2.51** (×2) for **$1,586.00**. At the strike's own best fill of the session,
+  **2.82**, the six would have returned **$1,692.00**: **$106.00** more, **6.3%**.
+  **The best fill landed in the same minute as the underlying's session high.** NVDA printed **159.98** at 09:58
+  and the **2.82** went at 09:58:31, so on this session the exit found the top rather than missing it. The cost
+  sits entirely in the last **two** contracts, sold at **2.51** at 10:48:46 after the high was given back. The
+  widest-to-narrowest fill range is **1.12×**, against **1.85×** and **1.41×** on 2026-11-23 — a far tighter
+  morning. See [[days/2026-12-01]] and [[setups/later-expiry-swing]].
+  (Verified: raw/2026-12-01.json, bars present)
+
 - **2026-11-24: the carried book was one contract, and the measure cannot be taken.** AAPL 12-04 360C, carried
   out of 2026-11-23 at **1.95**, was sold at **09:38:16** at **2.35** for a **+$40.00** carry leg. One contract in
   one fill has no first-fill-versus-best-fill spread, and the session did not gap: AAPL opened into **350.33** at
@@ -39,6 +51,20 @@ would have returned at that strike's own best fill of the session.
   (Verified: raw/2026-11-23.json)
 
 ## Count so far
+
+**Added 2026-12-01, counting 2026-12-01.** **Two** scorable sessions now. The measure goes to **6** strikes,
+**24** contracts, **20** fills, proceeds **$19,697.00** against **$23,398.00** at each strike's own best fill, a
+difference of **$3,701.00**, **15.8%** — down from **19.8%** on one session. The new session contributes
+**1** strike, **6** contracts, **5** fills, **$1,586.00** against **$1,692.00**, **6.3%**.
+(Verified: raw/2026-12-01.json; cumulative with the 2026-11-23 reading)
+
+**The magnitude finding weakens on its second session.** The first session's fill ranges were at least **1.40×**
+on all five strikes; this one's single strike ran **1.12×**, and its shortfall is **6.3%** against that session's
+**19.8%**. Two sessions is not a series, but the one number the page claimed to have — a magnitude of roughly a
+fifth — does not survive the second observation unchanged, and the sessions differ in a way worth recording: the
+2026-11-23 book was liquidated inside twenty minutes, this one over **77** minutes, with the best price taken at
+minute **27**. Proposal 1 below still needs more gap sessions, and should now be read as needing them to
+establish whether the spread is large at all. (Verified: computed over raw/2026-11-23.json, raw/2026-12-01.json)
 
 **Added 2026-11-24.** Still **one** scorable session. 2026-11-24 carried **1** contract into the session and is
 recorded above but not scored: a single fill has no spread to measure, and the session did not gap. The

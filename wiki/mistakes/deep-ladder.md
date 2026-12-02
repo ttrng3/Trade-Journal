@@ -14,6 +14,18 @@ more than the exit does.
 
 ## Evidence
 
+- **2026-12-01: three deep strikes, three green, +$1,931.00 — the band's largest result on record and its first
+  all-green session since 2026-11-12.** NVDA 12-02 160C went **nine** deep for **+$126.00**; SPXW 12-01 7420C
+  and SPXW 12-01 7430C went **eight** each for **+$1,355.00** and **+$450.00**. The **five** shallow strikes made
+  **+$1,319.00**, so the deep band beat the shallow one — the **eighth** session on which that has happened and
+  by far the widest margin, past 2026-11-12's **+$559.00**.
+  **What separates this session from the deep losses is the exit, not the depth.** Every deep strike was taken
+  off in pieces: the SPX ladders in **eight** and **twelve** fills, NVDA 12-02 160C in **eleven**. The one
+  full-position single fill of the day cleared its own floor by **3.8%** and so is not a dump. The two pages
+  have now produced a session where depth was high, no dump occurred, and nothing lost money — the combination
+  the 2026-11-30 reading predicted but had not seen.
+  See [[days/2026-12-01]] and [[mistakes/dump-below-the-ladder]]. (Verified: raw/2026-12-01.json)
+
 - **2026-11-30: four deep strikes, -$547.00, against four shallow ones at +$1,169.00 — the third straight
   session the cut splits the book.** Three strikes reached **11** open (QQQ 11-30 659C, TSLA 11-30 412.5C,
   TSLA 12-02 420C) and one reached **8** (SPY 11-30 733C); the shallow four peaked at **4**, **4**, **4** and
@@ -63,6 +75,29 @@ more than the exit does.
   (Verified: raw/2026-11-25.json)
 
 ## Count so far
+
+**Added 2026-12-01, computed over every compiled raw day.** Across **39** sessions and **137** strikes bought and
+sold in equal size:
+
+- **Five or fewer: 87 strikes, 68 green (78.2%), +$6,684.00**, averaging **+$76.83** a strike.
+- **Six exactly: 15 strikes, 6 green (40.0%), -$343.00**, averaging **-$22.87** — untouched for a second session.
+- **Seven or more: 35 strikes, 19 green (54.3%), -$2,193.00**, averaging **-$62.66**.
+
+Everything **six or deeper** is **50** strikes and **-$2,536.00**, improved by **$1,931.00** in a single session,
+the largest one-session move this page has recorded in either direction. All three new strikes are seven or
+deeper and all three are green, so that band's green rate goes **50.0% → 54.3%** and its average improves by
+**$66.21** a strike. The shape still loses large rather than often — **-$2,536.00** over **50** strikes against
+**+$6,684.00** over **87** — but one session has now shown it can win large as well, which the page had not
+recorded before. (Verified: computed over raw/2026-10-07…raw/2026-12-01)
+
+**Crossed with tenor, three corners are green and the fourth improved.** Deep and same-day is **35** strikes,
+**40.0%** green, **-$3,071.00**; deep and later-dated **15** strikes, **73.3%** green, **+$535.00**; shallow and
+same-day **55** strikes, **72.7%** green, **+$2,602.00**; shallow and later-dated **32** strikes, **87.5%**
+green, **+$4,082.00**. Deep-and-same-day remains the only losing corner on the page, and it took its first
+gaining session since 2026-10-30, ending **six** consecutive losing ones — 2026-11-02 **-$847.00**, 2026-11-11
+**-$938.00**, 2026-11-13 **-$905.00**, 2026-11-25 **-$1,057.00**, 2026-11-27 **-$1,022.00** and 2026-11-30
+**-$616.00** — with the two SPX ladders adding **+$1,805.00**.
+(Verified: computed over raw/2026-10-07…raw/2026-12-01)
 
 **Added 2026-11-30, computed over every compiled raw day.** Across **38** sessions and **129** strikes bought and
 sold in equal size:
