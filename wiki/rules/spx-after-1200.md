@@ -7,6 +7,20 @@ the rule would have caught, session by session, so the review has evidence rathe
 (Verified: work/261024-personal-rules/spec.md)
 
 ## Evidence
+- **2026-12-03: 4 entries, all unflagged, +$130.00 — the rule would have changed nothing.** SPXW 12-03 7410C was
+  the session's only SPX strike: **four** entries 10:14:08–10:14:53 at **3.10**, **2.90**, **2.80** and **2.70**,
+  all four exited 10:15:39–10:16:21 for **+$130.00**. Nothing was entered at or after 12:00 — the whole session
+  ended at 10:42:16. See [[days/2026-12-03]]. (Verified: raw/2026-12-03.json)
+
+- **2026-12-02: 21 entries, all unflagged, -$1,390.00 — the worst SPX session recorded, and every entry was one
+  the rule permits.** Two strikes: SPXW 12-02 7450C took **18** entries 10:05:15–10:29:46 for **-$1,545.00**, and
+  SPXW 12-02 7430C **three** entries 10:25:32–10:29:46 for **+$155.00**. **The rule has nothing to say about
+  this session**, which is the point worth recording: all **21** entries were before noon, inside the window the
+  rule protects, and the loss is the largest the SPX book has taken. The damage was depth and exit price —
+  **ten** contracts open at the worst of it, and both exits below their own floor — not the time of day.
+  A morning-only restriction would not have prevented it. See [[days/2026-12-02]],
+  [[mistakes/deep-ladder]] and [[mistakes/dump-below-the-ladder]]. (Verified: raw/2026-12-02.json, bars present)
+
 - **2026-12-01, the first SPX session since 2026-11-20: 18 flagged entries, 18 unflagged, and the rule would
   have cut off the better half.** **Three** SPX strikes were worked, all calls, all same-day. SPXW 7420C took
   **15** of its **23** entries at or after 12:00 (12:22:23 through 14:15:21) and **eight** before; SPXW 7430C
@@ -57,12 +71,25 @@ the rule would have caught, session by session, so the review has evidence rathe
   (Verified: work/261024-personal-rules/spec.md; raw/2026-10-22.json, raw/2026-10-23.json)
 
 ## Count so far
-**Added 2026-12-01.** The trial table below is unchanged: the trial window closed **6 Nov** and this session is
-after it, so it is not added to those rows. Counted separately, outside the trial:
+**Added 2026-12-03, counting 2026-12-02 and 2026-12-03.** The trial table further below is unchanged: the trial
+window closed **6 Nov** and these sessions are after it. Counted separately, outside the trial:
 
 | Session | Flagged (entry ≥ 12:00) | Unflagged (entry < 12:00) |
 | --- | --- | --- |
 | 2026-12-01 | 18 entries, 2 strikes, **+$990.00** (**+$55.00**/contract) | 18 entries, 3 strikes, **+$955.00** (**+$53.06**/contract) |
+| 2026-12-02 | none | 21 entries, 2 strikes, **-$1,390.00** (**-$66.19**/contract) |
+| 2026-12-03 | none | 4 entries, 1 strike, **+$130.00** (**+$32.50**/contract) |
+
+**Post-trial totals: 18 flagged entries for +$990.00, 43 unflagged for -$305.00.** The flagged bucket is still
+the only positive one, on a single session, and the unflagged bucket has gone negative because of 2026-12-02
+alone. **This is the opposite of the evidence the rule was written on**, and it now rests on **one** flagged
+session against **three** unflagged ones. The rule has never been reviewed (see below), and on the post-trial
+evidence a morning-only restriction would have left the SPX book's largest loss untouched: all **21** entries of
+2026-12-02 were pre-noon. (Verified: computed over raw/2026-12-01…raw/2026-12-03)
+
+**2026-12-02 is the worst SPX session recorded, -$1,390.00 over two strikes**, against 2026-11-02's
+**-$1,020.00**; 2026-12-01's **+$1,945.00** remains the best. The SPX book across all **nine** sessions that
+traded it is **-$1,370.00**. (Verified: computed over raw/2026-10-07…raw/2026-12-03)
 
 Attribution here is per contract, not per strike, because both flagged strikes also hold unflagged entries and
 cannot be assigned to one bucket the way 2026-10-23's and 2026-11-02's single-bucket strikes could. That is a

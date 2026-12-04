@@ -12,6 +12,33 @@ premium of the lots it closes.
 
 ## Evidence
 
+- **2026-12-03: the test fires nothing, on a session where every strike made money.** **Five** strikes and
+  **11** sell fills produced no dump: each sell priced between **11.1%** and **51.2%** above the cheapest
+  contract it closed, and the deepest position of the day was **four**. Entries and exits ran close to
+  one-for-one — **13** buys to **11** sells — and the session realized **+$636.00**, **five** of five green.
+  Taken with the session before it, this is the cleanest paired comparison the page has: 2026-12-02 ran
+  **2.72** buys per sell with **four** dumps and lost **-$1,571.00**; this one ran **1.18** with none and made
+  money. See [[days/2026-12-03]]. (Verified: computed over raw/2026-12-02…raw/2026-12-03)
+
+- **2026-12-02: four instances, 29 contracts, -$2,129.00 on the dumped legs, and they are the entire session
+  loss.** The session realized **-$1,571.00**; the **21** sell fills that are not dumps are **+$558.00**
+  together, so the four dumped exits account for the loss and more. Three strikes were hit:
+  - **SPXW 12-02 7450C, twice.** **Ten** at **1.50** at 10:18:56 against a **1.80** floor (**-16.7%**,
+    **-$1,225.00**), then **eight** at **0.85** at 10:55:53 against a **0.95** floor (**-10.5%**,
+    **-$320.00**). An **18**-contract ladder bought down from **3.90** to **0.95** in 18 separate fills and
+    taken off in two.
+  - **SPY 12-02 739C.** **Seven** at **0.9414** at 10:24:31 against a **1.44** floor, **-34.6%**,
+    **-$440.00** — the deepest shortfall against its own floor since 2026-10-23. The whole ladder was bought
+    inside eighty-nine seconds and fully exited eight minutes nineteen seconds after the first buy.
+  - **NVDA 12-02 150C.** **Four** at **1.19** at 10:24:46 against a **1.46** floor, **-18.5%**, **-$144.00**.
+
+  **Three of the four beat holding to settlement and one did not**, which is the distinction this page exists to
+  draw. SPXW 7450C and SPY 739C both settled worthless, so those three fills saved **$2,839.00** of proceeds
+  against holding; NVDA 150C settled **1.83** in the money and that dump cost **$256.00**. Being out was right
+  in three cases out of four — the price paid to get out was wrong in all four.
+  See [[days/2026-12-02]] and [[what-ifs/exit-before-the-close]].
+  (Verified: raw/2026-12-02.json, bars present)
+
 - **2026-12-01: the test fires nothing, and nothing lost money.** **Ten** strikes and **69** sell fills produced
   no dump. The session's only full-position single fill — **seven** NVDA 12-02 160C at **1.36** at 14:18:24 —
   closed lots whose cheapest buy was **1.31**, clearing the floor by **3.8%**, so the test passes it. That fill
@@ -219,6 +246,43 @@ premium of the lots it closes.
   the floor of the ladder is what this page measures. See [[days/2026-11-12]]. (Verified: raw/2026-11-12.json)
 
 ## Count so far
+
+**Added 2026-12-03, counting 2026-12-02 and 2026-12-03, and the carried cumulative is retired.** The 2026-12-01
+reading asked the next session to adopt the recount basis and stop carrying the 2026-11-25-era figures. This
+session recomputed the page's test over **every** compiled raw day, not just the November window, and the
+recount basis reproduces exactly: over 2026-11-10…2026-11-30 it finds **30** instances, **217** contracts and
+**-$10,427.00**, matching the 2026-11-30 recount to the dollar, with the same per-session distribution
+**2**, **1**, **0**, **7**, **7**, **0**, **4**, **2**, **2**, **5**.
+
+**The source of the old -$10,949.00 figure is now identified: unmatched sells.** Ten sell fills in the journal
+close more contracts than the raw days record buying — nine in October, before `raw/` begins, and two on
+2026-11-20 — because the position was opened outside the window. Scoring a dumped leg over only the contracts
+whose basis is known gives **-$10,427.00** for the window; counting the unmatched contracts as pure proceeds
+gives **-$9,707.00**, a **$720.00** swing concentrated in one fill (NVDA 01-15 190C, **nine** sold at **0.90**
+on 2026-11-20 with **one** contract matched). The matched-only basis is the correct one and is used below.
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**Full history, on the matched-only basis: 92 instances over 481 contracts, -$21,298.00, and 92 of 92 red.**
+Seen on **20** of the **26** sessions with fills; **six** sessions produced none — 2026-10-21, 2026-10-26,
+2026-11-12, 2026-11-23, 2026-12-01 and 2026-12-03. **A green dumped leg has still never been recorded**, and on
+the matched-only basis the three apparent exceptions the previous counting carried disappear: all three were
+artifacts of unmatched contracts, not green legs.
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**2026-12-02 adds four instances, 29 contracts and -$2,129.00, every one same-day expiry.** By tenor the full
+history is **71** same-day, **12** at 1 DTE, **1** at 2 DTE, **6** at 5 DTE, **1** at 9 DTE and **1** at
+56 DTE: **77.2%** of every dump on the page expires the day it was dumped.
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**Scored against holding, the four new instances split three to one.** SPXW 7450C's two fills and SPY 739C
+settled worthless, so those **25** contracts saved **$2,839.00** by being sold at any price; NVDA 150C settled
+**1.83** in the money and its dump cost **$256.00**. That is the page's standing shape again — the dump is an
+execution error that usually sits inside a correct decision to be flat — and 2026-12-02 is the clearest case of
+it yet, because the session's entire **-$1,571.00** is in these four fills while the decision to be out was
+right three times in four. (Verified: raw/2026-12-02.json, bars present)
+
+**Superseded below.** The readings that follow were written against the carried cumulative and its per-session
+distribution; where they disagree with the figures above, the figures above are the computed ones.
 
 **Added 2026-12-01, counting 2026-12-01.** No instance, so the cumulative is unmoved at **30** occurrences over
 **214** contracts, **-$10,949.00** on the dumped legs, **30 of 30** red. The per-session distribution gains a

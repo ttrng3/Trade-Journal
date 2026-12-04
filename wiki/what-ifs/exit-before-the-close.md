@@ -7,6 +7,28 @@ normally carries. Only the settlement price shows the cost.
 
 ## Evidence
 
+- **2026-12-03: two same-day strikes, one right, one wrong, +$854.00 in favour of exiting.** SPXW 12-03 7410C
+  settled worthless **19.4** below the strike on the proxy close **7390.6**, saving the whole **$1,280.00**
+  taken; SPY 12-03 735C settled **4.06** in the money and was worth **$812.00** against **$386.00** taken, a
+  **$426.00** miss. An even count with a positive net is the page's shape in miniature. The SPY miss also failed
+  on the candles — SPY went **735.88 → 738.93** in the thirty minutes after the 10:39:55 exit — so it is one of
+  the rarer cases where the post-exit window and the settlement price agree with each other.
+  See [[days/2026-12-03]]. (Verified: raw/2026-12-03.json, bars present)
+
+- **2026-12-02: five same-day strikes, four right, one wrong, +$3,654.00 in favour of exiting, and three of the
+  four right ones were dumped below their own floor.** SPXW 12-02 7450C settled worthless **61.8** out of the
+  money and saved **$2,180.00**; SPXW 12-02 7430C worthless **41.8** out, saving **$900.00**; SPY 12-02 739C
+  worthless by **0.18** — the third-narrowest margin in the ledger — saving **$659.00**. SPY 12-02 737C settled
+  **1.82** in the money but had been sold above intrinsic, so exiting still gained **$171.00**. The one miss is
+  NVDA 12-02 150C: settled **1.83** in the money, worth **$732.00** against **$476.00** taken, a **$256.00**
+  miss, and the candles disagreed with that exit too (**149.66 → 151.31**).
+  **This session separates the two questions the page keeps conflating.** Three exits that this ledger scores as
+  correct were, as executions, the worst of the month: SPXW 7450C's two fills and SPY 739C went out **16.7%**,
+  **10.5%** and **34.6%** below the cheapest contract they closed, and together they cost **-$1,985.00** against
+  their own basis while saving **$2,839.00** against holding. Being flat was right; the price was not.
+  See [[days/2026-12-02]] and [[mistakes/dump-below-the-ladder]].
+  (Verified: raw/2026-12-02.json, bars present)
+
 - **2026-12-01: four same-day strikes, three right, one wrong, +$8,639.00 in favour of exiting — the ledger's
   third-largest session, behind 2026-11-02's +$10,499.00 and 2026-10-22's +$9,035.00.** SPY closed **739.13**, which is **7391.3** on the page's SPY × 10 proxy for SPX. The
   three SPX calls settled worthless against **$9,150.00** taken — SPXW 7420C **$6,220.00**, SPXW 7430C
@@ -297,6 +319,33 @@ normally carries. Only the settlement price shows the cost.
   **$378.00**. One rule, two opposite outcomes, one day. (Verified: raw/2026-10-16.json)
 
 ## Count so far
+
+**Added 2026-12-03, counting 2026-12-02 and 2026-12-03.** The ledger goes to **98 same-day strikes** with a
+settlement price, seen on **24** compiled days. Exiting beat holding on **73** and cost money on **25**, so the
+count series reads 57.1%, 66.7%, 71.8%, 73.2%, 75.0%, 72.0%, 75.9%, 77.6%, 78.9%, 78.4%, 79.2%, 76.5%, 74.7%,
+74.7%, **74.5%** — fifteen readings inside **22.1** points and the last four inside **0.5**. The net is
+**+$35,828.00**, moved **+$4,508.00** by the seven new strikes, and that move changed the count rate by
+**0.2** of a point. The page's standing reading survives a third consecutive test: the count is the series and
+the net is noise. (Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**Twenty-five misses, and the in-the-money property still holds without exception.** Of the **98** strikes,
+**38** settled in the money and **60** worthless: right on **60 of 60** worthless by construction and **13 of
+38**, **34.2%**, on the rest, against 12 of 35 and 34.3% at the previous reading. All **25** misses sit in the
+in-the-money tail, which is **38.8%** of the ledger. The two new misses — NVDA 12-02 150C and SPY 12-03 735C —
+are both in-the-money calls, as every miss on the page has been.
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+Split by side, calls go to **+$39,524.00** over **85** strikes and puts are unchanged at **-$3,696.00** over
+**13**. All seven new strikes are calls; no put has been traded on expiry day since the ledger last moved.
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**A distinction worth carrying forward.** 2026-12-02 scored **four** of **five** exits as correct while three of
+those exits were dumps below their own ladder, costing **-$1,985.00** against basis. This ledger measures only
+whether being out beat holding to settlement; it is silent on the price paid to get out. Read it beside
+[[mistakes/dump-below-the-ladder]] rather than on its own.
+(Verified: raw/2026-12-02.json, bars present)
+
+**Superseded below.** The reading that follows was computed through 2026-12-01.
 
 **Added 2026-12-01, counting 2026-12-01.** The ledger goes to **91 same-day strikes** with a settlement price,
 seen on **22** compiled days. Exiting beat holding on **68** and cost money on **23**, so the count series is

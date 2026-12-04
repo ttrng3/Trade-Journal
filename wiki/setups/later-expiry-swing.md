@@ -6,6 +6,25 @@ for a while, so the result turns on the move rather than on entry timing within 
 
 ## Evidence
 
+- **2026-12-03: three later-dated strikes closed inside the session for +$468.00, all three green, and nothing
+  carried either way.** TSLA 12-04 425C **+$390.00** on **three** contracts in seventeen minutes, SPY 12-04 740C
+  **+$55.00** on **three** across two episodes, NVDA 12-18 170C **+$23.00** on a single contract held forty-one
+  minutes. Later-dated was **73.6%** of the session's **+$636.00** on **54.2%** of its fills — **13** of **24**.
+  Nothing went deeper
+  than **two**, and the TSLA strike finished **0.35** out of the money on expiry eve — within a dollar of the
+  money for the third session running. See [[days/2026-12-03]].
+  (Verified: raw/2026-12-03.json, bars present)
+
+- **2026-12-02: four later-dated strikes closed inside the session for +$669.00, three green, and they were the
+  only thing holding the session up.** TSLA 12-11 450C **+$297.00** on **five** contracts scaled out one at a
+  time, TSLA 12-04 430C **+$282.00** on **three**, TSLA 12-04 425C **+$165.00** on **three**, NVDA 12-18 170C
+  **-$75.00** on **seven** at **7** deep. The whole same-day book lost **-$1,779.00** the same morning. **The
+  three TSLA strikes were the session's only scaled exits**: eleven sell fills for eleven contracts, every one
+  above its own floor, against four block exits elsewhere that took 29 contracts at a loss.
+  Counting the carried NVDA 12-04 160C position, which is not a round trip, the later-dated side of the session
+  is **+$208.00** across five strikes. See [[days/2026-12-02]] and [[mistakes/dump-below-the-ladder]].
+  (Verified: raw/2026-12-02.json, bars present)
+
 - **2026-12-01: four later-dated strikes closed inside the session for +$846.00, all four green, and the carried
   book was liquidated into the gap for +$343.00.** TSLA 12-04 425C **+$385.00**, SPY 12-02 740C **+$194.00**,
   TSLA 12-02 425C **+$141.00** and NVDA 12-02 160C **+$126.00**; the **six** NVDA 01-15 190C contracts carried in
@@ -241,6 +260,31 @@ for a while, so the result turns on the move rather than on entry timing within 
   (Verified: computed over raw/2026-10-07…2026-10-09)
 
 ## Count so far
+
+**Added 2026-12-03, counting 2026-12-02 and 2026-12-03.** The intraday later-dated book goes to **54 strikes,
+354 contracts, 45 green, +$5,754.00**. The **seven** new strikes add **25** contracts and **+$1,137.00**, **six**
+of seven green, and the green rate goes **83.0% → 83.3%**, its highest reading. This page has now gained on
+**three** consecutive sessions while [[setups/zero-dte-scalp]] lost on one of them heavily.
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**The tenor spread widens to a record $7,834.00.** Later-dated intraday **+$5,754.00** against same-day
+**-$2,080.00**, out from **$5,086.00** at 2026-12-01 and past the previous record **$6,644.00** of 2026-11-30.
+The narrowing that 2026-12-01 produced lasted exactly one session: 2026-12-02 moved the same-day side
+**-$1,779.00** and this side **+$669.00** on the same morning, which is the widest one-session divergence the
+pair has recorded. (Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**Carry legs: the 2026-12-01 carry closed red and the streak of positive closes ends at one.** The **three** NVDA
+12-04 160C contracts carried into 2026-12-02 at **$915.00** of basis returned **$435.00**, **-$480.00**. On the
+`raw/`-only recomputation the carry book has now closed **12** sessions, **5** of them positive. 2026-12-03
+carried nothing out, so no leg is open against 2026-12-04.
+(Verified: raw/2026-12-01.json, raw/2026-12-02.json, raw/2026-12-03.json; see [[mistakes/overnight-0-1-dte]])
+
+**Depth still favours this side of the book.** Later-dated strikes at six or deeper are **16** strikes, **68.8%**
+green, **+$460.00**; at five or fewer **38** strikes, **89.5%** green, **+$5,294.00**. Both corners remain
+positive, which is not true of either same-day corner's deep half.
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**Superseded below.** The reading that follows was computed through 2026-12-01.
 
 **Added 2026-12-01, counting 2026-12-01.** The intraday later-dated book goes to **47 strikes, 329 contracts,
 39 green, +$4,617.00**. The four new strikes add **31** contracts and **+$846.00**, all four green, and the green

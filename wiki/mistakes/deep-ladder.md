@@ -76,6 +76,39 @@ more than the exit does.
 
 ## Count so far
 
+**Added 2026-12-03, computed over every compiled raw day.** Across **41** sessions and **151** strikes bought and
+sold in equal size:
+
+- **Five or fewer: 98 strikes, 78 green (79.6%), +$8,270.00**, averaging **+$84.39** a strike.
+- **Six exactly: 15 strikes, 6 green (40.0%), -$343.00**, averaging **-$22.87** — untouched for a fourth session.
+- **Seven or more: 38 strikes, 19 green (50.0%), -$4,253.00**, averaging **-$111.92**.
+
+Everything **six or deeper** is **53** strikes and **-$4,596.00**. **The single session that had argued against
+this page has been more than undone by the one after it.** 2026-12-01 took the band to **-$2,536.00** with three
+deep strikes all green for **+$1,931.00**; 2026-12-02 added three more deep strikes, **none** green, for
+**-$2,060.00**, and the band is now worse than before that session. The seven-or-deeper green rate goes
+**54.3% → 50.0%** and its average loss per strike nearly doubles, **-$62.66 → -$111.92**. 2026-12-03 added
+nothing to the band: its deepest position was **four**, and all five of its strikes were green.
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**Crossed with tenor, deep-and-same-day is decisively the worst corner again.** Deep and same-day is **37**
+strikes, **37.8%** green, **-$5,056.00**; deep and later-dated **16** strikes, **68.8%** green, **+$460.00**;
+shallow and same-day **60** strikes, **73.3%** green, **+$2,976.00**; shallow and later-dated **38** strikes,
+**89.5%** green, **+$5,294.00**. The 2026-12-01 reading recorded deep-and-same-day's first gaining session since
+2026-10-30; 2026-12-02 ended that immediately, adding **-$1,985.00** through SPXW 12-02 7450C (**10** deep,
+**-$1,545.00**) and SPY 12-02 739C (**7** deep, **-$440.00**). It remains the only losing corner on the page and
+its loss is now the largest it has been. (Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**Two sessions, opposite behaviour, and the depth reading survives both.** Taken together 2026-12-01 and
+2026-12-02 contribute **17** round-trip strikes: **six** deep ones netting **-$129.00** — close to nothing
+across two of the most active sessions compiled — against **11** shallow ones netting **+$2,269.00**. Add
+2026-12-03's **five** shallow strikes at **+$636.00** and the three sessions give **16** shallow strikes for
+**+$2,905.00** and six deep for **-$129.00**. The shape the page has carried since October is unchanged:
+shallow is where the money is, and depth loses large rather than often.
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**Superseded below.** The reading that follows was computed through 2026-12-01.
+
 **Added 2026-12-01, computed over every compiled raw day.** Across **39** sessions and **137** strikes bought and
 sold in equal size:
 

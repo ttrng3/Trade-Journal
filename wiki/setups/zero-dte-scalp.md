@@ -6,6 +6,26 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Evidence
 
+- **2026-12-03: two strikes, six contracts, both green, +$168.00 — the page's second-lightest session, after
+  2026-10-21's two contracts.**
+  SPXW 12-03 7410C **+$130.00** on **four** contracts built and unwound inside two minutes thirteen seconds, and
+  SPY 12-03 735C **+$38.00** on **two** held one minute forty-five seconds. Neither went deeper than **four**.
+  The SPX call settled worthless **19.4** below the strike on the proxy close **7390.6**; SPY closed **739.06**,
+  so 735C settled **4.06** in the money and holding it would have returned **$426.00** more — the session's one
+  exit that cost money. Expiry day worked here because the positions were small and brief, which is the opposite
+  of the configuration this page keeps finding in its losses. See [[days/2026-12-03]].
+  (Verified: raw/2026-12-03.json, bars present)
+
+- **2026-12-02: five strikes, 36 contracts, two green, -$1,779.00 — the page's second-worst session, behind
+  2026-11-02's -$1,867.00, and all of it is two deep ladders.** SPXW 12-02 7450C **-$1,545.00** on **18** contracts at **10** deep and SPY 12-02 739C
+  **-$440.00** on **seven** at **7** deep take **-$1,985.00** between them; the other three same-day strikes —
+  SPY 737C **+$195.00**, SPXW 7430C **+$155.00** and NVDA 150C **-$144.00** — are **+$206.00** together and none
+  went deeper than **four**. **Three of the five were dumped below their own floor**, and the session's whole
+  loss sits in those four fills. On the proxy close **7388.2** the SPX strike was **61.8** out of the money and
+  settled worthless, so the ladder was wrong from the first add rather than mistimed on the exit.
+  See [[days/2026-12-02]], [[mistakes/deep-ladder]] and [[mistakes/dump-below-the-ladder]].
+  (Verified: raw/2026-12-02.json, bars present)
+
 - **2026-12-01: four strikes, 40 contracts, four green, +$2,404.00 — the page's largest session either way, and
   its first with no losing strike since 2026-10-26.** SPXW 12-01 7420C **+$1,355.00**, SPY 12-01 735C
   **+$459.00**, SPXW 12-01 7430C **+$450.00** and SPXW 12-01 7425C **+$140.00**. Nothing was dumped.
@@ -292,6 +312,26 @@ decided by entry timing and by how many times a losing strike is re-entered.
   offer no comparison yet. (Verified: raw/2026-10-07.json)
 
 ## Count so far
+
+**Added 2026-12-03, counting 2026-12-02 and 2026-12-03.** Same-day strikes bought and sold in equal size stand at
+**97 strikes, 717 contracts, 58 green, -$2,080.00**, seen on **25** of **41** compiled days. The two new sessions
+add **7** strikes and **42** contracts for **-$1,611.00** net, and the green rate is **59.8%**, its fourteenth
+reading: 52.0%, 58.3%, 60.5%, 63.4%, 66.7%, 58.5%, 55.7%, 58.2%, 58.6%, 57.9%, 57.5%, 58.1%, 60.0%, **59.8%**.
+Fourteen readings now sit inside **14.7** points and the last nine inside **4.3**. The net has given back
+**$1,611.00** of the **$2,404.00** that one session had removed, while the green rate moved **0.2** of a point:
+the previous reading called the net noise and the green rate the series, and these two sessions are the sharpest
+confirmation of that yet. (Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**The depth decomposition is restored and is now stronger than before the counter-session.** Same-day strikes
+that went six or deeper are **37** strikes, **37.8%** green, **-$5,056.00**; those at five or fewer are **60**
+strikes, **73.3%** green, **+$2,976.00**. 2026-12-02's two deep SPX and SPY ladders lost **-$1,985.00** between
+them and pulled the deep same-day green rate **40.0% → 37.8%**, undoing the 2026-12-01 exception and taking the
+corner to its largest loss recorded. **The standing reading holds in its original form: the loss is not expiry
+day, it is depth on expiry day.** Across **41** days the shallow same-day book is **+$2,976.00** over **60**
+strikes and the deep same-day book is **-$5,056.00** over **37**. See [[mistakes/deep-ladder]].
+(Verified: computed over raw/2026-10-07…raw/2026-12-03)
+
+**Superseded below.** The reading that follows was computed through 2026-12-01.
 
 **Added 2026-12-01, counting 2026-12-01.** Same-day strikes bought and sold in equal size stand at **90 strikes,
 675 contracts, 54 green, -$469.00**, seen on **23** of **39** compiled days. The new session returned

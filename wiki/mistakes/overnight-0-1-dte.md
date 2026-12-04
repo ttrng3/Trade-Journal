@@ -7,6 +7,20 @@ is left after a scalp was not finished.
 
 ## Evidence
 
+- **2026-12-03: nothing carried out, for the first time in four sessions.** All **five** strikes ended flat at
+  10:42:16 and no event opens against 2026-12-04. The session realized **+$636.00**.
+  See [[days/2026-12-03]]. (Verified: raw/2026-12-03.json)
+
+- **2026-12-02: the 3 DTE carry opened on 2026-12-01 closed for -$480.00, and the two 15:58 adds are most of
+  it.** The **three** NVDA 12-04 160C contracts came in at **$915.00** of basis and went out at **1.45** inside
+  the morning's **14**-contract sell, returning **$435.00**. NVDA had closed **156.635** on 2026-12-01 and
+  **151.83** here. The **two** contracts bought at **3.00** at 15:58:55 and 15:58:56 — the previous page flagged
+  them as a late add to a position about to be carried — account for **-$310.00**; the **3.15** contract from
+  13:41:37 for **-$170.00**. The strike's own trading inside 2026-12-02 made **+$19.00**, so the carry is the
+  whole of its **-$461.00**. A **2–4** day expiry gave no more protection than a 0–1 DTE carry would have:
+  **8.17** out of the money at the close with two days left. See [[days/2026-12-02]] and
+  [[mistakes/deep-ladder]]. (Verified: raw/2026-12-01.json, raw/2026-12-02.json, bars present)
+
 - **2026-12-01: no 0–1 DTE carry, and a 3 DTE carry opened at the bell.** The session closed its inherited book
   — **six** NVDA 01-15 190C contracts, **45** days out — into the morning gap and carried **three** NVDA 12-04
   160C contracts out at **$915.00** of basis, **three** days to expiry. Nothing of same-day or one-day tenor was
@@ -154,6 +168,26 @@ is left after a scalp was not finished.
   (Verified: computed over data/fills/2026-10.json)
 
 ## Count so far
+**Added 2026-12-03, counting 2026-12-02.** **The 2–4 day event the previous reading left open has closed, and it
+closed red.** The **three** NVDA 12-04 160C contracts carried out of 2026-12-01 at **$915.00** of basis
+(**3.15**, **3.00**, **3.00**) were closed on 2026-12-02 inside a **14**-contract sell at **1.45** at 10:11:41,
+returning **$435.00** for **-$480.00**. That takes the 2–4 day bucket to **7** closed events, **14** contracts,
+**1** green, **-$1,274.00**. The 0–1 DTE bucket is unmoved at **7** October events over **22** contracts, green
+on **3**, net **-$984.00**. (Verified: raw/2026-12-01.json, raw/2026-12-02.json)
+
+**Two of the three carried contracts were bought in the session's last two seconds.** The 2026-12-01 page
+recorded **two** NVDA 12-04 160C bought at **3.00** at 15:58:55 and 15:58:56, seconds before the close, and
+flagged them here. NVDA closed **156.635** that session and **151.83** the next: those two contracts alone
+account for **-$310.00** of the **-$480.00**, and the third, bought at **3.15** at 13:41:37, for the remaining
+**-$170.00**. The warning this page carried about late same-session adds to a carried position is the specific
+thing that cost the money. (Verified: raw/2026-12-01.json, raw/2026-12-02.json)
+
+**2026-12-03 opened no event.** The session ended flat on all five strikes, so nothing is carried into
+2026-12-04 and the buckets above are complete as at the close of 2026-12-03.
+(Verified: raw/2026-12-03.json)
+
+**Superseded below.** The reading that follows was written while the event above was still open.
+
 **Added 2026-12-01.** The 0–1 DTE bucket is unmoved: **7** carry events in October over **22** contracts, green
 on **3**, net **-$984.00**. December opens a **2–4** day event — **three** NVDA 12-04 160C contracts, **$915.00**
 of basis — which is open at the time of writing and so scores nothing; that bucket stands at **6** closed
