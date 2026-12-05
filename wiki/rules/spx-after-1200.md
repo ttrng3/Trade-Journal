@@ -7,6 +7,17 @@ the rule would have caught, session by session, so the review has evidence rathe
 (Verified: work/261024-personal-rules/spec.md)
 
 ## Evidence
+
+- **2026-12-04: 66 entries, all unflagged, -$3,475.00 — the worst SPX session recorded, and the rule would again
+  have changed nothing.** Four strikes, every entry before noon and the last at 11:28:03: SPXW 12-04 7420C
+  **20** entries 09:34:32–09:45:04 for **-$3,585.00**, SPXW 12-04 7400C **18** entries 09:47:29–10:05:57 for
+  **-$395.00**, SPXW 12-04 7390C **14** entries 10:21:58–10:58:34 for **-$300.00**, SPXW 12-04 7375C **14**
+  entries 10:09:26–11:20:00 for **+$805.00**. That is **-$52.65** a contract, against 2026-12-02's
+  **-$66.19**. **Two sessions running, the SPX book's record loss has been set entirely inside the window the
+  rule protects** — and this one is **2.50×** the previous record. The damage was depth and exit price again:
+  **20** contracts open at the worst of it and the whole position sold **25.0%** under its own floor.
+  See [[days/2026-12-04]], [[mistakes/deep-ladder]] and [[mistakes/dump-below-the-ladder]].
+  (Verified: computed over raw/2026-12-04.json)
 - **2026-12-03: 4 entries, all unflagged, +$130.00 — the rule would have changed nothing.** SPXW 12-03 7410C was
   the session's only SPX strike: **four** entries 10:14:08–10:14:53 at **3.10**, **2.90**, **2.80** and **2.70**,
   all four exited 10:15:39–10:16:21 for **+$130.00**. Nothing was entered at or after 12:00 — the whole session
@@ -71,6 +82,32 @@ the rule would have caught, session by session, so the review has evidence rathe
   (Verified: work/261024-personal-rules/spec.md; raw/2026-10-22.json, raw/2026-10-23.json)
 
 ## Count so far
+
+**Added 2026-12-04, counting 2026-12-04.** The trial window closed **6 Nov**, so this session is counted outside
+it, per-contract as the rows below:
+
+| Session | Flagged (entry ≥ 12:00) | Unflagged (entry < 12:00) |
+| --- | --- | --- |
+| 2026-12-04 | none (**Verified: raw/2026-12-04.json**) | 66 entries, 4 strikes, **-$3,475.00** (**-$52.65**/contract) (**Verified: raw/2026-12-04.json**) |
+
+**Post-trial totals: 18 flagged entries for +$990.00, 109 unflagged for -$3,780.00.** The flagged bucket is
+still the only positive one, on a single session, and the unflagged bucket is now **12.4×** worse than it was
+two sessions ago. **The post-trial evidence runs the opposite way to the rule it was written for**: one flagged
+session positive, four unflagged sessions holding the SPX book's two record losses, both set before noon.
+(Verified: computed over raw/2026-12-01…raw/2026-12-04)
+
+**2026-12-04 is the worst SPX session recorded, -$3,475.00 over four strikes**, past 2026-12-02's
+**-$1,390.00**; 2026-12-01's **+$1,945.00** remains the best. The SPX book across all **10** sessions that
+traded it is **-$4,845.00**, and **71.7%** of that loss is one morning.
+(Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**The review the page has asked for twice is now overdue by a larger margin.** The rule has never been
+reviewed; on the post-trial evidence a morning-only restriction leaves both record losses untouched, while the
+measurements that do separate them — depth at entry and exit price against the ladder's floor — sit on
+[[mistakes/deep-ladder]] and [[mistakes/dump-below-the-ladder]]. A time-of-day rule is not what this book's
+losses are made of. (Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**Superseded below.** The readings that follow were computed through 2026-12-03.
 **Added 2026-12-03, counting 2026-12-02 and 2026-12-03.** The trial table further below is unchanged: the trial
 window closed **6 Nov** and these sessions are after it. Counted separately, outside the trial:
 

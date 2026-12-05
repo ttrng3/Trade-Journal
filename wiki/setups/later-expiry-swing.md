@@ -6,6 +6,18 @@ for a while, so the result turns on the move rather than on entry timing within 
 
 ## Evidence
 
+- **2026-12-04: one strike closed for -$190.00, and the side's smallest footprint on the worst session
+  recorded.** TSLA 12-11 450C bought **eight** contracts 09:47:52–10:05:36 from **1.65** down to **1.08** and
+  sold all eight at **1.10** at 10:23:59 — **1.9%** *above* the floor of the lots it closed, so this is a basis
+  loss, not a dump. NVDA 12-18 148C closed **two** of four contracts for **+$25.00** and SPY 12-08 735C **one**
+  of twelve for **+$18.00**; both carry the rest. While the same-day book lost **-$8,620.00** this side gave up
+  **-$147.00** in total. (Verified: raw/2026-12-04.json)
+
+  **The afternoon moved entirely to this tenor and none of it was closed.** Every fill after 11:52:09 was a buy
+  of a 3–14 day expiry: **14** contracts, **$3,486.00**, carried into 2026-12-07. That is this page's largest
+  open leg and it was opened with no sale against it.
+  See [[mistakes/overnight-0-1-dte]] and [[days/2026-12-04]]. (Verified: computed over raw/2026-12-04.json)
+
 - **2026-12-03: three later-dated strikes closed inside the session for +$468.00, all three green, and nothing
   carried either way.** TSLA 12-04 425C **+$390.00** on **three** contracts in seventeen minutes, SPY 12-04 740C
   **+$55.00** on **three** across two episodes, NVDA 12-18 170C **+$23.00** on a single contract held forty-one
@@ -260,6 +272,30 @@ for a while, so the result turns on the move rather than on entry timing within 
   (Verified: computed over raw/2026-10-07…2026-10-09)
 
 ## Count so far
+
+**Added 2026-12-04, counting 2026-12-04.** The intraday later-dated book goes to **55 strikes, 362 contracts,
+45 green, +$5,564.00**. The one new strike adds **eight** contracts and **-$190.00**, and the green rate goes
+**83.3% → 81.8%**. The side has now lost on one of the last four sessions, by the smallest amount of any of
+them. (Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**The tenor spread doubles to a record $16,264.00.** Later-dated intraday **+$5,564.00** against same-day
+**-$10,700.00**, out from **$7,834.00** at 2026-12-03 — a one-session widening of **$8,430.00**, larger than the
+entire spread was two sessions ago. 2026-12-04 moved the same-day side **-$8,620.00** and this side
+**-$190.00** on the same morning. (Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**Carry legs: five opened, none closed, $4,749.00 of basis against 2026-12-07.** SPY 12-08 735C **11**
+contracts at **$2,406.00**, AMD 12-07 470C **two** at **$620.00**, TSLA 12-07 415C **two** at **$710.00**,
+NVDA 12-07 139C **one** at **$298.00**, NVDA 12-18 148C **two** at **$715.00**. On the `raw/`-only
+recomputation the carry book has closed **12** sessions, **5** of them positive; these five legs score when
+they close. (Verified: raw/2026-12-04.json; see [[mistakes/overnight-0-1-dte]])
+
+**Depth still favours this side of the book, and now only just in its deep half.** Later-dated strikes at six or
+deeper are **17** strikes, **64.7%** green, **+$270.00**; at five or fewer **38** strikes, **89.5%** green,
+**+$5,294.00**. The deep half gave up **-$190.00** of its **+$460.00** on one strike, so a second session like
+it would turn that corner negative for the first time.
+(Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**Superseded below.** The reading that follows was computed through 2026-12-03.
 
 **Added 2026-12-03, counting 2026-12-02 and 2026-12-03.** The intraday later-dated book goes to **54 strikes,
 354 contracts, 45 green, +$5,754.00**. The **seven** new strikes add **25** contracts and **+$1,137.00**, **six**

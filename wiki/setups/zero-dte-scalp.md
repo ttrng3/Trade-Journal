@@ -6,6 +6,20 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Evidence
 
+- **2026-12-04: nine same-day strikes, 137 contracts, two green, -$8,620.00 — 98.3% of the session's realized
+  loss, and the worst same-day session by 4.62×, past 2026-11-02's -$1,867.00.** The session realized **-$8,767.00**; the one later-dated
+  strike closed accounts for **-$190.00** and two partly-closed later strikes for **+$43.00**. The nine
+  same-day strikes were SPXW 7420C **-$3,585.00**, TSLA 420C **-$2,493.00**, TSLA 415C **-$1,704.00**, SPY 735C
+  **-$969.00**, SPXW 7400C **-$395.00**, SPXW 7390C **-$300.00**, TSLA 412.5C **-$284.00**, SPY 733C
+  **+$305.00** and SPXW 7375C **+$805.00**. (Verified: raw/2026-12-04.json)
+
+  **The decomposition this page carries is the whole explanation again, and at the largest size.** The two green
+  strikes are the two shallowest of the nine — SPXW 7375C peaked at **five** open, SPY 733C at **eight** — and
+  the seven red ones ran **six** to **20** deep. **Eight** of the nine went **six** or deeper for
+  **-$9,425.00**; the single shallow strike made **+$805.00**. **The loss is not expiry day, it is depth on
+  expiry day** holds exactly, on the session that could most easily have broken it.
+  See [[mistakes/deep-ladder]] and [[days/2026-12-04]]. (Verified: computed over raw/2026-12-04.json)
+
 - **2026-12-03: two strikes, six contracts, both green, +$168.00 — the page's second-lightest session, after
   2026-10-21's two contracts.**
   SPXW 12-03 7410C **+$130.00** on **four** contracts built and unwound inside two minutes thirteen seconds, and
@@ -312,6 +326,28 @@ decided by entry timing and by how many times a losing strike is re-entered.
   offer no comparison yet. (Verified: raw/2026-10-07.json)
 
 ## Count so far
+
+**Added 2026-12-04, counting 2026-12-04.** Same-day strikes bought and sold in equal size stand at **106
+strikes, 854 contracts, 60 green, -$10,700.00**, seen on **26** of **42** compiled days. The session adds
+**nine** strikes and **137** contracts for **-$8,620.00**, **two** of nine green, and the green rate goes
+**59.8% → 56.6%**, its fifteenth reading: 52.0%, 58.3%, 60.5%, 63.4%, 66.7%, 58.5%, 55.7%, 58.2%, 58.6%, 57.9%,
+57.5%, 58.1%, 60.0%, 59.8%, **56.6%**. (Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**The "net is noise, green rate is the series" reading does not survive this session as stated.** One day moved
+the net from **-$2,080.00** to **-$10,700.00** — **5.14×** its entire prior value — while the green rate fell
+**3.2** points, the second-largest fall in the series after the **8.2** of the sixth reading. The green rate is
+still the stable measurement; what the previous readings had wrong is treating the net as noise, because the net
+is where depth shows up and one session can carry **80.6%** of the page's cumulative loss. Both numbers should
+be carried, and the net should be read with the depth split below rather than on its own.
+(Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**The depth decomposition is the page's finding and it strengthened.** Same-day strikes that went six or deeper
+are **45** strikes, **33.3%** green, **-$14,481.00**; those at five or fewer are **61** strikes, **73.8%** green,
+**+$3,781.00**. The shallow same-day book gained **+$805.00** on the worst session recorded while the deep one
+lost **-$9,425.00**. Across **42** days shallow same-day is positive and deep same-day holds a loss larger than
+the page's whole net. See [[mistakes/deep-ladder]]. (Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**Superseded below.** The reading that follows was computed through 2026-12-03.
 
 **Added 2026-12-03, counting 2026-12-02 and 2026-12-03.** Same-day strikes bought and sold in equal size stand at
 **97 strikes, 717 contracts, 58 green, -$2,080.00**, seen on **25** of **41** compiled days. The two new sessions

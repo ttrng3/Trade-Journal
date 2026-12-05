@@ -12,6 +12,31 @@ premium of the lots it closes.
 
 ## Evidence
 
+- **2026-12-04: ten instances, 93 contracts, -$10,878.00 — 2.90× the worst session this page had, and more than
+  the session's entire loss.** The session realized **-$8,767.00**, so the dumped legs cost **$2,111.00** more
+  than the day did: everything not dumped made money together. The previous worst was 2026-11-13 at
+  **-$3,747.00** over **66** contracts. **Three** of the ten fills landed inside **32 seconds** —
+  - **SPXW 12-04 7420C.** **Twenty** at **1.80** at 09:47:12 against a **2.40** floor (**-25.0%**,
+    **-$3,585.00**). A twenty-contract ladder bought down from **5.40** in **20** separate fills over twelve
+    minutes forty seconds, ended in one. The worst single strike the journal holds.
+  - **TSLA 12-04 420C.** **Fifteen** at **1.728** at 09:47:39 against a **2.36** floor (**-26.8%**,
+    **-$2,493.00**). Second-worst strike recorded.
+  - **SPY 12-04 735C.** **Fourteen** at **1.15** at 09:47:44 against a **1.41** floor (**-18.4%**,
+    **-$969.00**).
+
+  Those three are **49** contracts and **-$7,047.00**, **80.4%** of the day's realized loss, thirteen minutes
+  into the session. The remaining seven ran to 11:16:58 and added **-$3,831.00**: TSLA 12-04 415C **12** at
+  **1.68** (**-33.1%** under floor, the deepest shortfall the page has recorded), SPXW 12-04 7400C **10** at
+  **1.30**, SPXW 12-04 7390C **six** at **0.95** and **three** at **1.65**, TSLA 12-04 412.5C **seven** at
+  **1.58** and **one** at **1.50**, SPXW 12-04 7375C **five** at **1.65**.
+  **Two of the ten sit inside strikes that still made money** — SPXW 7375C made **+$805.00** and would have
+  made more, SPXW 7400C lost only **-$395.00** after **eight** contracts were scaled out above their floor —
+  which is the page's distinction intact at its largest scale: the dump is the exit price, not the decision to
+  be out. **124** of the **148** contracts closed on the session went out in blocks of **five** or more.
+  Nothing is scored against holding: bars are missing for this session.
+  See [[days/2026-12-04]] and [[mistakes/deep-ladder]].
+  (Verified: computed over raw/2026-12-04.json; raw/2026-12-04.json, sources.bars = missing)
+
 - **2026-12-03: the test fires nothing, on a session where every strike made money.** **Five** strikes and
   **11** sell fills produced no dump: each sell priced between **11.1%** and **51.2%** above the cheapest
   contract it closed, and the deepest position of the day was **four**. Entries and exits ran close to
@@ -246,6 +271,38 @@ premium of the lots it closes.
   the floor of the ladder is what this page measures. See [[days/2026-11-12]]. (Verified: raw/2026-11-12.json)
 
 ## Count so far
+
+**Added 2026-12-04, counting 2026-12-04.** The session adds **10** instances over **93** contracts for
+**-$10,878.00** on the dumped legs — **2.90×** the previous worst session (2026-11-13, **-$3,747.00**) and more
+instances in one day than any session but 2026-11-02's **16** and 2026-10-22's **10**.
+(Verified: computed over raw/2026-12-04.json)
+
+**Full history: 103 instances over 576 contracts, -$32,216.00, and 103 of 103 red.** Seen on **21** of the
+**27** sessions with fills; the six with none are unchanged — 2026-10-21, 2026-10-26, 2026-11-12, 2026-11-23,
+2026-12-01 and 2026-12-03. **A green dumped leg has still never been recorded.** One session has taken
+**33.8%** of everything this page has ever counted.
+(Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**This recount differs from the carried total by one instance, two contracts and $40.00, and the difference is
+not yet located.** Recomputing the page's own test over raw/2026-10-07…raw/2026-12-03 — matched-only P&L, a sell
+taking at least half the open position at a premium below the minimum buy premium of the lots it closes — gives
+**93** instances, **483** contracts and **-$21,338.00**, where the 2026-12-03 reading carried **92**, **481**
+and **-$21,298.00**. The November window reproduces exactly: **30** instances, **-$10,427.00**, distribution
+**2**, **1**, **0**, **7**, **7**, **0**, **4**, **2**, **2**, **5**. So this is one borderline fill in October
+or early November, not a basis change, and the totals above are the computed ones. Contracts are counted by the
+sell fill's quantity; counting only matched contracts gives **561** for the same history. A session with time
+for it should find the fill. (Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**Every new instance is same-day expiry.** By tenor the full history is **81** same-day, **12** at 1 DTE,
+**1** at 2 DTE, **6** at 5 DTE, **2** at 9 DTE and **1** at 56 DTE: **78.6%** of every dump on the page expires
+the day it was dumped, up from **76.3%**. (Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**Nothing is scored against holding this time.** Bars are missing for 2026-12-04, so there are no settlement
+prices and the page's standing shape — the dump as an execution error usually sitting inside a correct decision
+to be flat — takes no new evidence. Only the execution side of the worst session on record can be measured.
+(Verified: raw/2026-12-04.json, sources.bars = missing)
+
+**Superseded below.** The readings that follow were computed through 2026-12-03.
 
 **Added 2026-12-03, counting 2026-12-02 and 2026-12-03, and the carried cumulative is retired.** The 2026-12-01
 reading asked the next session to adopt the recount basis and stop carrying the 2026-11-25-era figures. This

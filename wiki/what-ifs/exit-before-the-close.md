@@ -7,6 +7,14 @@ normally carries. Only the settlement price shows the cost.
 
 ## Evidence
 
+- **2026-12-04: not scored, bars missing.** The Mac collector did not upload `Raw Records/Bars/2026-12-04.json`,
+  so the session has no post-exit candles and no settlement prices. **29** exits over **148** contracts — the
+  worst session the journal holds, **-$8,767.00** realized — cannot be scored against holding, and this page
+  takes no evidence from it. The exits themselves are measured on
+  [[mistakes/dump-below-the-ladder]], which needs no bars. If the bars file arrives later it cannot be added:
+  `raw/2026-12-04.json` is written once. See [[days/2026-12-04]].
+  (Verified: raw/2026-12-04.json, sources.bars = missing)
+
 - **2026-12-03: two same-day strikes, one right, one wrong, +$854.00 in favour of exiting.** SPXW 12-03 7410C
   settled worthless **19.4** below the strike on the proxy close **7390.6**, saving the whole **$1,280.00**
   taken; SPY 12-03 735C settled **4.06** in the money and was worth **$812.00** against **$386.00** taken, a

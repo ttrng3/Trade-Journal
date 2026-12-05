@@ -14,6 +14,27 @@ more than the exit does.
 
 ## Evidence
 
+- **2026-12-04: nine deep strikes, one green, -$9,615.00 — the band's worst session by 3.40×, past
+  2026-11-13's -$2,830.00, and the deepest position the journal records.** SPXW 12-04 7420C reached **20** open, past 2026-11-13's **17**; TSLA 12-04
+  420C reached **15**, SPY 12-04 735C **14**, TSLA 12-04 415C **12**, SPXW 12-04 7400C **10**, TSLA 12-11 450C
+  and SPY 12-04 733C **eight** each, TSLA 12-04 412.5C **seven**, SPXW 12-04 7390C **six**. The one strike that
+  stayed shallow — SPXW 12-04 7375C at **five** deep — is the session's best result at **+$805.00**, and the one
+  green deep strike is SPY 733C at **+$305.00**. **Nine** deep against **one** shallow, **-$9,615.00** against
+  **+$805.00**. (Verified: raw/2026-12-04.json)
+
+  **Depth and the exit arrived together, which is what this session adds.** Every one of the four deepest
+  ladders ended in a single fill below its own floor; the two strikes taken off in pieces (SPXW 7375C in four
+  fills, SPY 733C in two) are the two that made money. The 2026-12-01 session had shown depth with no dump and
+  no loss; this one shows the opposite pair at the largest size recorded, and the band's cumulative is now
+  decisively negative again. See [[mistakes/dump-below-the-ladder]] and [[days/2026-12-04]].
+  (Verified: computed over raw/2026-12-04.json)
+
+  **The ladder was rebuilt under a position just abandoned.** TSLA 12-04 415C sold **12** contracts at **1.68**
+  at 10:02:28 and then bought **eight** more at **1.73** and below over the next three minutes, reaching
+  **eight** open again before the second exit at **1.65**. The strike lost **-$1,704.00** across the two
+  episodes. This is the first time the page can show the depth being re-established within minutes of a block
+  exit on the same strike. (Verified: raw/2026-12-04.json)
+
 - **2026-12-01: three deep strikes, three green, +$1,931.00 — the band's largest result on record and its first
   all-green session since 2026-11-12.** NVDA 12-02 160C went **nine** deep for **+$126.00**; SPXW 12-01 7420C
   and SPXW 12-01 7430C went **eight** each for **+$1,355.00** and **+$450.00**. The **five** shallow strikes made
@@ -75,6 +96,28 @@ more than the exit does.
   (Verified: raw/2026-11-25.json)
 
 ## Count so far
+
+**Added 2026-12-04, computed over every compiled raw day.** Across **42** sessions and **161** strikes bought and
+sold in equal size:
+
+- **Five or fewer: 99 strikes, 79 green (79.8%), +$9,075.00**, averaging **+$91.67** a strike.
+- **Six exactly: 16 strikes, 6 green (37.5%), -$643.00**, averaging **-$40.19**.
+- **Seven or more: 46 strikes, 20 green (43.5%), -$13,568.00**, averaging **-$294.96**.
+
+Everything **six or deeper** is **62** strikes and **-$14,211.00**, out from **-$4,596.00** one session ago.
+**One session has tripled the band's cumulative loss.** 2026-12-04 added **nine** deep strikes, **one** green,
+for **-$9,615.00**; the seven-or-deeper green rate goes **50.0% → 43.5%** and its average loss per strike
+**-$111.92 → -$294.96**. The shallow band took **one** strike and **+$805.00** on the same day and remains
+**+$9,075.00** over **99** strikes. (Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**Deep-and-same-day is now the whole of the page's loss and then some.** Deep and same-day is **45** strikes,
+**33.3%** green, **-$14,481.00**; deep and later-dated **17** strikes, **64.7%** green, **+$270.00**; shallow and
+same-day **61** strikes, **73.8%** green, **+$3,781.00**; shallow and later-dated **38** strikes, **89.5%**
+green, **+$5,294.00**. 2026-12-04 put **-$9,425.00** into the deep-and-same-day corner in one morning — more
+than that corner's entire loss before it (**-$5,056.00**) — while the other three corners stayed positive or
+unmoved. It remains the only losing corner on the page. (Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**Superseded below.** The reading that follows was computed through 2026-12-03.
 
 **Added 2026-12-03, computed over every compiled raw day.** Across **41** sessions and **151** strikes bought and
 sold in equal size:

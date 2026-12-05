@@ -7,6 +7,30 @@ is left after a scalp was not finished.
 
 ## Evidence
 
+- **2026-12-04: five events, 18 contracts, $4,749.00 of basis carried into the weekend — the largest carry the
+  journal records, and ten of the eighteen were bought after 15:30.** 2026-11-20 carried the same **18**
+  contracts but at **$3,180.00** of basis. By tenor from the carry date: **2–4 days**, four events over **16**
+  contracts — SPY 12-08 735C **11** contracts at **$2,406.00** (4 DTE), AMD 12-07 470C **two** at **$620.00**,
+  TSLA 12-07 415C **two** at **$710.00**, NVDA 12-07 139C **one** at **$298.00** (3 DTE each); **5+ days**, one
+  event, NVDA 12-18 148C **two** contracts at **$715.00** (14 DTE). No same-day or 1 DTE position was carried —
+  every 12-04 expiry was closed — so this page's own bucket takes no new event for the fourth session running.
+  All five events are open at the time of writing and score nothing yet.
+  (Verified: raw/2026-12-04.json)
+
+  **This is the fourth session with closing-minutes buys held overnight and by far the largest.** 2026-10-22
+  bought **seven** TSLA 10-23 387.5C in the last four minutes, 2026-10-29 **one** SPY 10-30 770C at 16:01:36,
+  2026-12-01 **two** NVDA 12-04 160C at 15:58:55–15:58:56 — that last one cost **-$310.00** of the
+  **-$480.00** the carry lost. Here it is **ten** contracts for **$2,490.00**: AMD, TSLA 12-07 and NVDA 12-07
+  entirely (**five** contracts, **three** underlyings, 15:53:02–15:59:30) plus **five** SPY 12-08 735C adds at
+  **1.76**, **1.76**, **1.80**, **1.70** and **1.60**, the last at 16:07:30.
+  (Verified: raw/2026-12-04.json, raw/2026-12-01.json)
+
+  **The session's last sale was at 11:52:09.** Everything after it — **13** fills, **14** contracts,
+  **$3,486.00** — was buying, over four hours fifteen minutes, with nothing sold against it. The carry is
+  therefore not what was left over from a scalp; it is a position opened across the afternoon and finished at
+  the bell. The specific thing this page has warned about twice is now the whole of the afternoon.
+  See [[days/2026-12-04]]. (Verified: computed over raw/2026-12-04.json)
+
 - **2026-12-03: nothing carried out, for the first time in four sessions.** All **five** strikes ended flat at
   10:42:16 and no event opens against 2026-12-04. The session realized **+$636.00**.
   See [[days/2026-12-03]]. (Verified: raw/2026-12-03.json)
@@ -168,6 +192,27 @@ is left after a scalp was not finished.
   (Verified: computed over data/fills/2026-10.json)
 
 ## Count so far
+
+**Added 2026-12-04, counting 2026-12-04.** **The 0–1 DTE bucket is unmoved at 7 October events over 22
+contracts, green on 3, net -$984.00** — a fourth consecutive session has carried nothing of same-day or one-day
+tenor. The **2–4** day bucket stays at **7** closed events, **14** contracts, **1** green, **-$1,274.00**, and
+opens **four** new events over **16** contracts at **$4,034.00** of basis; the **5+** day bucket opens **one**
+event, **two** contracts, **$715.00**. Nothing closed this session, so no bucket's result moves.
+(Verified: raw/2026-12-04.json)
+
+**The open book against 2026-12-07 is $4,749.00 over 18 contracts, the largest the journal records.** The
+previous largest was 2026-11-20's **18** contracts at **$3,180.00**. **Ten** of the **18** were bought after
+15:30 for **$2,490.00** and **14** of the **18** after 12:00; the session's last sale was at 11:52:09. Scoring
+waits on 2026-12-08's session, which is the first run that can see these closed.
+(Verified: computed over raw/2026-12-04.json)
+
+**Four contracts of November basis are still open in the ledger and are not part of this.** NVDA 11-18 180C
+(**two**), QQQ 11-18 695C (**one**) and SPCX 11-20 150C (**one**), **$640.00** in all, were bought on compiled
+days and never sold; their expiries have passed, so they are expired lots rather than a carry, and the carry
+figures above exclude them. They are named here so a later reading does not count them twice.
+(Verified: computed over raw/2026-10-07…raw/2026-12-04)
+
+**Superseded below.** The readings that follow were written through 2026-12-03.
 **Added 2026-12-03, counting 2026-12-02.** **The 2–4 day event the previous reading left open has closed, and it
 closed red.** The **three** NVDA 12-04 160C contracts carried out of 2026-12-01 at **$915.00** of basis
 (**3.15**, **3.00**, **3.00**) were closed on 2026-12-02 inside a **14**-contract sell at **1.45** at 10:11:41,
