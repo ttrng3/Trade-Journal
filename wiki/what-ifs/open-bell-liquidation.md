@@ -11,6 +11,41 @@ would have returned at that strike's own best fill of the session.
 
 ## Evidence
 
+- **2026-12-07: a whole carried book liquidated into the first four minutes, recorded here and not scorable by
+  this page's test.** **Sixteen** of the **18** contracts carried out of 2026-12-04 — **$4,749.00** of basis —
+  were sold between 09:30:55 and 09:34:13 for **$674.00**, and the last **two** at 10:56–10:57 for **$490.00**.
+  It is by far
+  the largest open-bell liquidation the journal holds, and **three** reasons keep it out of the measure:
+  (Verified: raw/2026-12-04.json, raw/2026-12-07.json)
+
+  **One: the session did not gap the position into profit, and whether it gapped at all cannot be computed.**
+  This page measures gap-up mornings where the exit is right in direction and only the price is in question.
+  Here the book was deeply underwater — SPY 12-08 735C went out **63.1%** below the floor of its own lots — and
+  the overnight move cannot be quantified from the journal, because `raw/2026-12-04.json` was written with
+  `sources.bars = missing` and carries no closing price to compare against the 12-07 open.
+  (Verified: raw/2026-12-04.json, sources.bars = missing)
+
+  **Two: there is no spread to measure.** The test compares each strike's proceeds against what the same
+  contracts would have fetched at that strike's own best fill of the session. Four of the five carried strikes
+  were closed in a single fill, or in two fills at the same price, so their best fill *is* the liquidation fill
+  and the difference is **$0.00**. Across all five the measure returns **$1,164.00** against **$1,184.00** —
+  **$20.00**, **1.7%** — and **all $20.00 of it is NVDA 12-18 148C**, whose three sells ran **2.40**, **2.50**
+  and **2.55**. A measure that resolves to one strike and twenty dollars is not a reading.
+  (Verified: computed over raw/2026-12-07.json)
+
+  **Three: three of the five strikes expired that day, far out of the money.** AMD 12-07 470C, TSLA 12-07 415C
+  and NVDA 12-07 139C were sold at **0.04**, **0.03** and **0.10** with their underlyings **45.39**, **52.58**
+  and **10.58** below the strikes. There was no better price available later in the session or at any other
+  moment; the question this page asks does not apply to them.
+  (Verified: raw/2026-12-07.json)
+
+  **What the session does contribute is a boundary for the page.** Every reading here so far has come from a
+  gap-up morning where holding a few minutes longer was a live option. This one shows the same behaviour — the
+  entire book out at the first opportunity — in a session where it was very nearly the only option, and the
+  cost sits in the overnight hold rather than in the exit. The decision belongs to
+  [[mistakes/overnight-0-1-dte]], which scores it at **-$3,585.00**. See [[days/2026-12-07]].
+  (Verified: raw/2026-12-07.json)
+
 - **2026-12-01: the page's second scorable session, and the spread is a seventh of the first one's.** NVDA gapped
   **+4.585** overnight, from a **152.45** close to a **157.035** open, and the whole carried book — **six** NVDA
   01-15 190C contracts, **$1,243.00** of basis — was sold in **five** fills 09:31:39–10:48:46 at **2.62**,
@@ -51,6 +86,24 @@ would have returned at that strike's own best fill of the session.
   (Verified: raw/2026-11-23.json)
 
 ## Count so far
+
+**Added 2026-12-07.** Still **two** scorable sessions. 2026-12-07 liquidated **18** carried contracts across
+**five** strikes into the first four minutes and is recorded above but **not scored**: the session was not a
+gap-up, four of the five strikes left in a single fill so there is no spread to measure, and the measure that
+does resolve returns **$20.00** on **$1,184.00** (**1.7%**), all of it in one strike. The measure therefore
+stands unchanged at **6** strikes, **24** contracts, **20** fills, **$19,697.00** against **$23,398.00**,
+**$3,701.00** and **15.8%**, and proposal 1 below still needs more gap sessions.
+(Verified: raw/2026-12-07.json; cumulative with the 2026-12-01 reading)
+
+**The page now has a stated exclusion, which it did not before.** Both sessions it has recorded without scoring
+(2026-11-24, 2026-12-07) were excluded for the same reason — no spread between fills — and the second was
+excluded despite being the biggest liquidation in the journal. **The test as written can only see
+books that were sold in pieces.** A book sold in one fill produces no measurement at all, which means the page
+systematically cannot score the behaviour it is most worried about. Recorded here as a limit of the test, for
+the Friday tune. (Verified: computed over raw/2026-11-23.json, raw/2026-11-24.json, raw/2026-12-01.json,
+raw/2026-12-07.json)
+
+**Superseded below.** The reading that follows was written through 2026-12-01.
 
 **Added 2026-12-01, counting 2026-12-01.** **Two** scorable sessions now. The measure goes to **6** strikes,
 **24** contracts, **20** fills, proceeds **$19,697.00** against **$23,398.00** at each strike's own best fill, a

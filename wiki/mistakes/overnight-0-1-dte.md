@@ -7,6 +7,50 @@ is left after a scalp was not finished.
 
 ## Evidence
 
+- **2026-12-07: the 2026-12-04 carry is closed and it cost -$3,585.00 — the largest carry loss the page holds,
+  by 5.56×, and 89.8% of the session that absorbed it.** The previous largest was 2026-10-22's book, closed the
+  next session for **-$645.00**. All **18** contracts came back: **$4,749.00** of basis returned **$1,164.00**. By event — SPY 12-08 735C **11** contracts, **-$1,756.00**; TSLA 12-07 415C **two**,
+  **-$704.00**; AMD 12-07 470C **two**, **-$612.00**; NVDA 12-18 148C **two**, **-$225.00**; NVDA 12-07 139C
+  **one**, **-$288.00**. The receiving session realized **-$3,993.00** in all, so everything it opened and
+  closed itself came to **-$408.00**: the carry is the session.
+  (Verified: raw/2026-12-04.json, raw/2026-12-07.json)
+
+  **The three same-day-expiry events are the clean result, and they are near-total losses.** AMD 12-07 470C,
+  TSLA 12-07 415C and NVDA 12-07 139C were **five** contracts bought in the last seven minutes of 2026-12-04
+  for **$1,628.00** and sold at **0.04**, **0.03** and **0.10** in the first four minutes of expiry day for
+  **$24.00** — **98.5%** of the basis gone, **-$1,604.00**. Every one was far out of the money at the open
+  (AMD **424.61** against **470**, TSLA **362.42** against **415**, NVDA **128.42** against **139**), so no exit
+  decision is available to blame: the position was lost while it was being held.
+  (Verified: raw/2026-12-04.json, raw/2026-12-07.json)
+
+  **The one-day event is the costliest and the only one with a real exit.** SPY 12-08 735C's **11** contracts,
+  **$2,406.00** of basis at **2.19** average, were sold in a single fill at **0.5909** fifty-five seconds into
+  the session, **63.1%** below the **1.60** floor of the lots it closed. SPY then rose to **725.64** inside half
+  an hour — still **9.36** under the strike. Holding would not have rescued it either, which is the point: by
+  the open the only question left was how much of **$2,406.00** came back.
+  (Verified: raw/2026-12-07.json)
+
+  **Scored by tenor, the bucket this page is named for finally takes an entry.** The **2–4** day bucket closes
+  **four** events over **16** contracts for **-$3,360.00**, and the **5+** bucket closes **one** event over
+  **two** contracts for **-$225.00**. Both were opened on 2026-12-04 after 15:50.
+  (Verified: raw/2026-12-04.json, raw/2026-12-07.json)
+
+- **2026-12-07 also carried out 24 contracts at $4,338.00 — the most contracts the journal records, and 20 of
+  them were bought after noon.** Past 2026-12-04's **18** at **$4,749.00**: **six** more contracts for
+  **$411.00** less basis. By tenor from the carry date: **2–4 days**, **seven** events over **17** contracts at
+  **$3,084.00** — NVDA 12-11 140C **five** at **$994.00**, SPY 12-11 735C **three** at **$510.00**, SPY 12-11
+  740C **three** at **$240.00**, SPY 12-10 730C **two** at **$548.00**, TSLA 12-11 400C **two** at **$241.00**,
+  NVDA 12-11 135C **one** at **$315.00**, TSLA 12-09 380C **one** at **$236.00**;
+  **5+ days**, one event, NVDA 12-18 148C **seven** contracts at **$1,254.00** (11 DTE). **Thirteen** of the
+  **24** were bought after the session's last sale at 12:50:44, for **$2,147.00**, and the final fill of the day
+  — SPY 12-11 740C at **0.75** at 14:45:10 — is a carried one.
+  (Verified: computed over raw/2026-12-07.json)
+
+  **No same-day or one-day position was carried for the fifth session running**, and the nearest expiry in the
+  book is **two** days out. That streak now covers the two largest carries the page has recorded, which is the
+  awkward part: the tenor rule this page proposed is being kept while the carry itself grows.
+  (Verified: raw/2026-12-07.json)
+
 - **2026-12-04: five events, 18 contracts, $4,749.00 of basis carried into the weekend — the largest carry the
   journal records, and ten of the eighteen were bought after 15:30.** 2026-11-20 carried the same **18**
   contracts but at **$3,180.00** of basis. By tenor from the carry date: **2–4 days**, four events over **16**
@@ -192,6 +236,36 @@ is left after a scalp was not finished.
   (Verified: computed over data/fills/2026-10.json)
 
 ## Count so far
+
+**Added 2026-12-07, counting 2026-12-07.** **The 2–4 day bucket has its worst reading and the page's open book
+is at a record.** The five events carried out of 2026-12-04 all closed: **2–4 days** goes to **11** closed
+events, **30** contracts, **1** green, **-$4,634.00** (from **7** events, **14** contracts, **-$1,274.00**), and
+**5+ days** opens its ledger at **1** closed event, **two** contracts, **0** green, **-$225.00**. The **0–1
+DTE** bucket is unmoved at **7** October events over **22** contracts, green on **3**, net **-$984.00** — a
+fifth consecutive session has carried nothing of same-day or one-day tenor.
+(Verified: raw/2026-12-04.json, raw/2026-12-07.json)
+
+**The open book against 2026-12-08 is $4,338.00 over 24 contracts — the largest contract count the journal
+records, on $411.00 less basis than 2026-12-04's 18.** **Eight** events: **seven** at **2–4** days over **17**
+contracts (**$3,084.00**) and **one** at **5+** days over **seven** (**$1,254.00**). **Twenty** of the **24**
+were bought at or after 12:00 (**$3,665.00**) and **13** after the last sale at 12:50:44 (**$2,147.00**); the
+only four bought before noon are NVDA 12-18 148C lots taken 09:32:19–09:38:13. Scoring waits on the next
+session that can see these closed. (Verified: computed over raw/2026-12-07.json)
+
+**What the first full scoring says about the page's proposal.** Every closed event of the two carries now on the
+books was opened after 15:50 or after the session's last sale, and the combined result is **-$4,634.00** over
+**30** contracts in the 2–4 day band against **-$984.00** over **22** in the 0–1 band the page was built around.
+The tenor split is no longer where the loss is: **the timing of the entry is**. A restriction written on days to
+expiry would have permitted all **18** of the 2026-12-04 contracts, and all **24** of 2026-12-07's.
+(Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**Four contracts of November basis are still open in the ledger and are not part of this.** NVDA 11-18 180C
+(**two**), QQQ 11-18 695C (**one**) and SPCX 11-20 150C (**one**), **$640.00** in all, were bought on compiled
+days and never sold; their expiries have passed, so they are expired lots rather than a carry, and the carry
+figures above exclude them, as they did at the previous reading.
+(Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**Superseded below.** The readings that follow were written through 2026-12-04, before the carry was scored.
 
 **Added 2026-12-04, counting 2026-12-04.** **The 0–1 DTE bucket is unmoved at 7 October events over 22
 contracts, green on 3, net -$984.00** — a fourth consecutive session has carried nothing of same-day or one-day

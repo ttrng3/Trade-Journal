@@ -7,6 +7,24 @@ normally carries. Only the settlement price shows the cost.
 
 ## Evidence
 
+- **2026-12-07: one same-day strike with a settlement price, and exiting took all of it.** TSLA 12-07 370C,
+  **three** contracts, sold at **1.70**, **1.88** and **1.71** 11:37:12–11:47:26 for **$529.00**. TSLA closed at
+  **368.07**, **1.93** below the strike, so the calls settled worthless and holding would have returned
+  **$0.00**: **exiting beat holding by the full $529.00**, the cleanest margin the page can record.
+  (Verified: raw/2026-12-07.json)
+
+  **The post-exit candles agreed with the exits before the settlement did.** TSLA fell after all three fills —
+  **-0.40%**, **-0.20%** and **-0.50%** over the following half hour — and its session peak after the first exit,
+  **368.98**, was still **1.02** under the strike. This is the ordinary case the page's count series is built
+  from: a worthless settlement, agreed with by the window, and no decision to second-guess.
+  (Verified: raw/2026-12-07.json)
+
+  **The session's other same-day contracts carry no reading.** AMD 12-07 470C, TSLA 12-07 415C and NVDA 12-07
+  139C expired that day and were sold for **$24.00** against **$1,628.00** of basis, but they were bought on
+  2026-12-04 and are not strikes bought and sold within one session, so the ledger does not take them. All three
+  settled worthless, so exiting beat holding on them too — by **$24.00**, which is the whole of what was left.
+  See [[mistakes/overnight-0-1-dte]]. (Verified: raw/2026-12-04.json, raw/2026-12-07.json)
+
 - **2026-12-04: not scored, bars missing.** The Mac collector did not upload `Raw Records/Bars/2026-12-04.json`,
   so the session has no post-exit candles and no settlement prices. **29** exits over **148** contracts — the
   worst session the journal holds, **-$8,767.00** realized — cannot be scored against holding, and this page
@@ -327,6 +345,28 @@ normally carries. Only the settlement price shows the cost.
   **$378.00**. One rule, two opposite outcomes, one day. (Verified: raw/2026-10-16.json)
 
 ## Count so far
+
+**Added 2026-12-07, counting 2026-12-07.** The ledger goes to **99 same-day strikes** with a settlement price,
+seen on **25** compiled days: the 2026-12-03 reading's **98** plus this session's one. Exiting beat holding on
+**74** and cost money on **25**, so the count series reads 57.1%, 66.7%, 71.8%, 73.2%, 75.0%, 72.0%, 75.9%,
+77.6%, 78.9%, 78.4%, 79.2%, 76.5%, 74.7%, 74.7%, 74.5%, **74.7%** — sixteen readings inside **22.1** points and
+the last five inside **0.5**. The net is **+$36,357.00**, moved **+$529.00** by the one new strike, which
+changed the count rate by **0.2** of a point. **The page's standing reading survives a fourth consecutive test:
+the count is the series and the net is noise.** (Verified: raw/2026-12-07.json; cumulative with the 2026-12-03
+reading)
+
+**Twenty-five misses, and the in-the-money property still holds without exception.** The new strike settled
+worthless, so the worthless tail goes to **61 of 61** right by construction and the in-the-money tail is
+unchanged at **13 of 38**, **34.2%**. No miss has ever sat outside that tail, and this session supplied no
+candidate for one. (Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**Two sessions in a row have given the page almost nothing, for opposite reasons.** 2026-12-04 had **29** exits
+over **148** contracts and no bars, so none of it could be scored; 2026-12-07 has bars and **31** exits but only
+**one** strike that is both same-day and bought-and-sold inside the session. The ledger has moved by one strike
+in two of the journal's three largest sessions by fill count.
+(Verified: raw/2026-12-04.json, raw/2026-12-07.json)
+
+**Superseded below.** The reading that follows was computed through 2026-12-03.
 
 **Added 2026-12-03, counting 2026-12-02 and 2026-12-03.** The ledger goes to **98 same-day strikes** with a
 settlement price, seen on **24** compiled days. Exiting beat holding on **73** and cost money on **25**, so the

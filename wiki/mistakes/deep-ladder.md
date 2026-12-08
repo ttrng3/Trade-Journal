@@ -14,6 +14,27 @@ more than the exit does.
 
 ## Evidence
 
+- **2026-12-07: two deep strikes, both red, -$639.00 — and the deep-and-later corner loses its gain.** The
+  session closed **five** strikes in equal size. The two that went **eight** open are SPY 12-08 729C
+  (**-$271.00**) and TSLA 12-09 390C (**-$368.00**); the three that stayed at **five** or fewer are TSLA 12-11
+  395C (**+$130.00**, five deep), AMD 12-11 480C (**+$126.00**, three) and TSLA 12-07 370C (**+$57.00**, three).
+  **Three shallow strikes, three green; two deep strikes, two red.** The split held for a fifth session running
+  with no exception in either direction. (Verified: raw/2026-12-07.json)
+
+  **Both deep strikes were later-dated, which is new and it costs the page its one positive corner.**
+  Deep-and-later had been **17** strikes, **64.7%** green, **+$270.00** — the only corner of the depth-by-tenor
+  split still in profit. The two additions take it to **19** strikes, **57.9%** green, **-$369.00**. Every corner
+  of the split that involves depth is now negative, and the claim this page has carried since 2026-12-03 — that
+  depth only costs money on expiry day — does not survive. **Depth with days left is not safe; it was
+  unmeasured.** (Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+  **What the exits looked like is consistent with the two previous sessions.** Both deep strikes ended in a
+  block fill under their own floor (**-19.2%** on TSLA 390C, **-10.3%** and **-8.2%** on the two SPY 729C
+  blocks); all three shallow strikes were scaled out in two to four fills, every one above its basis. The
+  session repeats the pairing 2026-12-04 showed at four times the size, in a session whose own trading lost only
+  **-$408.00**. See [[mistakes/dump-below-the-ladder]] and [[days/2026-12-07]].
+  (Verified: raw/2026-12-07.json)
+
 - **2026-12-04: nine deep strikes, one green, -$9,615.00 — the band's worst session by 3.40×, past
   2026-11-13's -$2,830.00, and the deepest position the journal records.** SPXW 12-04 7420C reached **20** open, past 2026-11-13's **17**; TSLA 12-04
   420C reached **15**, SPY 12-04 735C **14**, TSLA 12-04 415C **12**, SPXW 12-04 7400C **10**, TSLA 12-11 450C
@@ -96,6 +117,29 @@ more than the exit does.
   (Verified: raw/2026-11-25.json)
 
 ## Count so far
+
+**Added 2026-12-07, computed over every compiled raw day.** Across **43** compiled days and **166** strikes
+bought and sold in equal size:
+
+- **Five or fewer: 102 strikes, 82 green (80.4%), +$9,388.00**, averaging **+$92.04** a strike.
+- **Six exactly: 16 strikes, 6 green (37.5%), -$643.00**, averaging **-$40.19** — untouched for a fifth session.
+- **Seven or more: 48 strikes, 20 green (41.7%), -$14,207.00**, averaging **-$295.98**.
+
+Everything **six or deeper** is **64** strikes and **-$14,850.00**, from **-$14,211.00**. The session added
+**two** strikes at **eight** deep, both red, for **-$639.00**, and **three** shallow ones, all green, for
+**+$313.00**. The bands move very little; what moved is the tenor split below.
+(Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**The depth-by-tenor split has no positive corner left, and that is this reading's finding.** Deep and same-day
+is **45** strikes, **33.3%** green, **-$14,481.00** (unmoved — the session traded no deep same-day strike); deep
+and later-dated **19** strikes, **57.9%** green, **-$369.00**, from **17** strikes, **64.7%** and **+$270.00**;
+shallow and same-day **62** strikes, **74.2%** green, **+$3,838.00**; shallow and later-dated **40** strikes,
+**90.0%** green, **+$5,550.00**. **Deep-and-later was the corner this page used to argue that depth is only
+dangerous on expiry day. Two strikes took it negative.** The honest reading is now simpler and worse: every
+deep corner loses money and both shallow corners make it, with tenor deciding only how fast.
+(Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**Superseded below.** The reading that follows was computed through 2026-12-04.
 
 **Added 2026-12-04, computed over every compiled raw day.** Across **42** sessions and **161** strikes bought and
 sold in equal size:

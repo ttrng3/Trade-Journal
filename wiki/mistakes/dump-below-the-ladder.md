@@ -12,6 +12,41 @@ premium of the lots it closes.
 
 ## Evidence
 
+- **2026-12-07: thirteen instances, 55 contracts, -$4,595.00 — the page's second-worst session, and the first
+  where most of the damage was not the exit's.** Only 2026-12-04's **-$10,878.00** is larger. The split matters
+  more than the total: **six** instances over **16** contracts, **-$3,360.00**, are the carried book from
+  2026-12-04 going out in the first four minutes, where the loss was already in the basis and the dump test is
+  firing on positions this session never chose; **seven** instances over **39** contracts, **-$1,235.00**, are
+  ladders this session built and dumped. On the narrower figure this is the mildest of the last four sessions.
+  (Verified: computed over raw/2026-12-07.json)
+
+  **The carried instances, for the record.** SPY 12-08 735C **11** at **0.5909** at 09:30:55 against a **1.60**
+  floor (**-63.1%**, **-$1,756.00**) — the largest single-fill loss on the page outside 2026-12-04. Then the
+  three same-day expiries, each sold in two one-contract fills for pennies: TSLA 12-07 415C at **0.03**
+  (**-99.2%** and **-99.1%**, **-$704.00**), AMD 12-07 470C at **0.04** (**-98.8%** and **-98.6%**,
+  **-$612.00**), NVDA 12-07 139C at **0.10** (**-96.6%**, **-$288.00** on the carried lot). The percentages are
+  arithmetically true and analytically empty: a far-out-of-the-money call on its expiry morning has no price
+  above pennies to sell at. **This is the page's own test misfiring, and it is worth naming rather than
+  counting.** (Verified: raw/2026-12-07.json)
+
+  **The seven instances the session actually earned.** TSLA 12-09 390C **eight** at **0.80** at 10:02:40 against
+  **0.99** (**-19.2%**, **-$402.00**); SPY 12-11 735C **seven** at **2.37** at 10:47:03 against **2.49**
+  (**-4.8%**, **-$218.00**) and **five** at **1.87** at 12:34:00 against **2.12** (**-11.8%**, **-$200.00**);
+  SPY 12-08 729C **eight** at **0.96** at 11:14:02 against **1.07** (**-10.3%**, **-$182.00**) and **five** at
+  **0.78** at 11:36:06 against **0.85** (**-8.2%**, **-$68.00**); SPY 12-11 740C **five** at **0.91** at
+  12:50:44 against **1.07** (**-15.0%**, **-$137.00**); and NVDA 12-07 139C's one same-session contract at
+  **0.10** against **0.38** (**-73.7%**, **-$28.00**). **The depths are shallower than the page is used to** —
+  the largest is **eight** contracts, against 2026-12-04's **20** — and so are the shortfalls: five of the seven
+  are inside **15.0%** of their floor, where 2026-12-04's three worst ran **18.4%** to **26.8%**.
+  (Verified: raw/2026-12-07.json)
+
+  **One of the seven is faulted by the bars and the rest are not.** TSLA rose **1.70%** in the half hour after
+  the 390C block went out — the day's largest post-exit move and the one exit the candles say was early. After
+  the other six, the underlying fell or was flat. Across all **31** exits of the session the underlying fell
+  after **22**, so the session's exits were mostly well-timed even where the price sat under the ladder's floor:
+  **a dump below the floor is not the same thing as a dump at the wrong moment**, and this session separates
+  the two more cleanly than any the page holds. (Verified: raw/2026-12-07.json)
+
 - **2026-12-04: ten instances, 93 contracts, -$10,878.00 — 2.90× the worst session this page had, and more than
   the session's entire loss.** The session realized **-$8,767.00**, so the dumped legs cost **$2,111.00** more
   than the day did: everything not dumped made money together. The previous worst was 2026-11-13 at
@@ -271,6 +306,30 @@ premium of the lots it closes.
   the floor of the ladder is what this page measures. See [[days/2026-11-12]]. (Verified: raw/2026-11-12.json)
 
 ## Count so far
+
+**Added 2026-12-07, counting 2026-12-07.** The session adds **13** instances over **55** contracts for
+**-$4,595.00**, taking the page to **116** instances, **631** contracts and **-$36,811.00** across **43**
+compiled days, from **103**, **576** and **-$32,216.00**. It is the second-worst session recorded, behind
+2026-12-04 and past 2026-11-13's **-$3,747.00**. (Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**The page needs a carried-book exclusion, and this session is the argument for it.** **Six** of the thirteen
+instances are lots carried in from a previous session, **16** contracts and **-$3,360.00** — **73.1%** of the
+session's dump total — and three of those six are same-day expiries sold at **0.03**–**0.10**, where the
+"below every buy in it" test is satisfied by arithmetic no decision could have avoided. Counted that way the
+page's cumulative is **-$36,811.00**; counted on ladders built and dumped inside one session it is
+**-$33,451.00** over **110** instances and **615** contracts. **The second figure is the one that measures what
+the page is about.** Both are carried here because the distinction has never arisen before at this size, and the
+earlier readings do not separate them. (Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**The exit-timing finding, first available this session.** The page has always measured the fill price against
+the ladder's floor and never against what happened next. With bars present, **22** of the session's **31** exits
+were followed by the underlying falling over the next thirty minutes and **nine** by it rising, and only **one**
+of the **seven** same-session dumps — TSLA 12-09 390C, **-$402.00** — sits in the band the candles fault. Being
+under the floor and being early are different failures, and on this session they barely overlap.
+(Verified: raw/2026-12-07.json)
+
+**Superseded below.** The readings that follow were computed through 2026-12-04 and count carried lots with the
+rest.
 
 **Added 2026-12-04, counting 2026-12-04.** The session adds **10** instances over **93** contracts for
 **-$10,878.00** on the dumped legs — **2.90×** the previous worst session (2026-11-13, **-$3,747.00**) and more

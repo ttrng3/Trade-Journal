@@ -6,6 +6,26 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Evidence
 
+- **2026-12-07: one same-day strike, three contracts, green, +$57.00 — the second-lightest expiry-day book the
+  page records, after 2026-10-21's two contracts.** TSLA 12-07 370C was bought **three** times 11:30:28–11:34:30 and sold at
+  **1.70**, **1.88** and **1.71** 11:37:12–11:47:26, each fill above its basis, peak depth **three**. It is the
+  only same-day strike the session chose to open, in a session of **117** fills and **17** strikes.
+  (Verified: raw/2026-12-07.json)
+
+  **The session's same-day losses came from strikes it did not choose.** AMD 12-07 470C, TSLA 12-07 415C and
+  NVDA 12-07 139C expired that day and lost **-$1,604.00**, but all **five** of those contracts were bought on
+  2026-12-04 and held overnight, so they are not entries this page measures — they belong to
+  [[mistakes/overnight-0-1-dte]]. One extra NVDA 139C contract *was* bought in this session, at **0.38** at
+  09:30:05 with the underlying **10.58** below the strike, and sold at **0.10** for **-$28.00**: the single
+  worst entry-quality decision of the day and the page's smallest instance of it.
+  (Verified: raw/2026-12-04.json, raw/2026-12-07.json)
+
+  **Read against the previous session this is the page's cleanest counter-example.** 2026-12-04 put **137**
+  same-day contracts across **nine** strikes into **-$8,620.00**; this session put **three** into one strike for
+  **+$57.00**, stayed **three** deep, scaled out in three fills and took the whole **$529.00** of proceeds
+  against a worthless settlement. Same page, same underlying class, opposite result at **1/46th** the size.
+  (Verified: raw/2026-12-04.json, raw/2026-12-07.json)
+
 - **2026-12-04: nine same-day strikes, 137 contracts, two green, -$8,620.00 — 98.3% of the session's realized
   loss, and the worst same-day session by 4.62×, past 2026-11-02's -$1,867.00.** The session realized **-$8,767.00**; the one later-dated
   strike closed accounts for **-$190.00** and two partly-closed later strikes for **+$43.00**. The nine
@@ -326,6 +346,29 @@ decided by entry timing and by how many times a losing strike is re-entered.
   offer no comparison yet. (Verified: raw/2026-10-07.json)
 
 ## Count so far
+
+**Added 2026-12-07, counting 2026-12-07.** Same-day strikes bought and sold in equal size stand at **107
+strikes, 857 contracts, 61 green, -$10,643.00**, seen on **27** of **43** compiled days. The session adds
+**one** strike and **three** contracts for **+$57.00**, green, and the green rate goes **56.6% → 57.0%**, its
+sixteenth reading: 52.0%, 58.3%, 60.5%, 63.4%, 66.7%, 58.5%, 55.7%, 58.2%, 58.6%, 57.9%, 57.5%, 58.1%, 60.0%,
+59.8%, 56.6%, **57.0%**. (Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**The previous reading's correction holds on its first test.** 2026-12-04 moved the net **5.14×** while shifting
+the green rate **3.2** points, and the conclusion drawn was that both numbers must be carried because the net is
+where depth shows up. This session moves the net **$57.00** — **0.5%** — and the rate **0.4** of a point, which
+is what a one-strike session should do to both. The depth split remains the page's finding and is unmoved: deep
+same-day **45** strikes, **33.3%** green, **-$14,481.00**; shallow same-day **62** strikes, **74.2%** green,
+**+$3,838.00**, the session's one strike landing in the shallow band.
+(Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**Sixteen of 43 compiled days now have no same-day entry at all**, and two of the last three sessions sit at the
+extremes of the page's range — **137** contracts on 2026-12-04 and **three** here. The page has no evidence that
+the light sessions are chosen rather than incidental; what it can say is that **all four sessions with five or
+fewer same-day contracts are green** — 2026-10-16 **+$127.00**, 2026-10-21 **+$67.00**, 2026-11-12 **+$183.00**
+and this one **+$57.00**, **+$434.00** between them on **14** contracts.
+(Verified: computed over raw/2026-10-07…raw/2026-12-07)
+
+**Superseded below.** The reading that follows was computed through 2026-12-04.
 
 **Added 2026-12-04, counting 2026-12-04.** Same-day strikes bought and sold in equal size stand at **106
 strikes, 854 contracts, 60 green, -$10,700.00**, seen on **26** of **42** compiled days. The session adds
