@@ -6,6 +6,25 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Evidence
 
+- **2026-12-08: one same-day strike, four contracts, green, +$109.00 — the page's third-lightest expiry-day book
+  and its second in a row under five contracts.** SPY 12-08 723C was bought **four** times 10:03:26–10:15:26 at
+  **1.63**, **1.60**, **1.44** and **1.28** and sold **four** times 10:18:59–10:19:41 at **1.71**, **1.81** and
+  **1.76** (×2), every fill above every buy, peak depth **four**, the round trip closed in **sixteen minutes**.
+  It is the only same-day strike the session opened, in a session of **104** fills across **16** strikes.
+  (Verified: raw/2026-12-08.json)
+
+  **The light-session pattern now has five instances and all five are green.** Sessions with five or fewer
+  same-day contracts: 2026-10-16 **+$127.00**, 2026-10-21 **+$67.00**, 2026-11-12 **+$183.00**, 2026-12-07
+  **+$57.00** and this one **+$109.00** — **+$543.00** between them on **18** contracts, **+$30.17** a contract
+  against the page's overall **-$12.23**. **Two consecutive sessions have now landed in this band**, which has
+  not happened before, and the page still has no evidence that the lightness is chosen rather than incidental.
+  (Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+  **No settlement price, so the exit is not scored.** `raw/2026-12-08.json` was written with
+  `sources.bars = missing`, so there is no close to compare the **1.76** average exit against and
+  [[what-ifs/exit-before-the-close]] takes no evidence from this session. The strike is scored on its fills
+  alone. (Verified: raw/2026-12-08.json, sources.bars = missing)
+
 - **2026-12-07: one same-day strike, three contracts, green, +$57.00 — the second-lightest expiry-day book the
   page records, after 2026-10-21's two contracts.** TSLA 12-07 370C was bought **three** times 11:30:28–11:34:30 and sold at
   **1.70**, **1.88** and **1.71** 11:37:12–11:47:26, each fill above its basis, peak depth **three**. It is the
@@ -346,6 +365,26 @@ decided by entry timing and by how many times a losing strike is re-entered.
   offer no comparison yet. (Verified: raw/2026-10-07.json)
 
 ## Count so far
+
+**Added 2026-12-08, counting 2026-12-08.** Same-day strikes bought and sold in equal size stand at **108
+strikes, 861 contracts, 62 green, -$10,534.00**, seen on **28** of **44** compiled days. The session adds
+**one** strike and **four** contracts for **+$109.00**, green, and the green rate goes **57.0% → 57.4%**, its
+seventeenth reading: 52.0%, 58.3%, 60.5%, 63.4%, 66.7%, 58.5%, 55.7%, 58.2%, 58.6%, 57.9%, 57.5%, 58.1%, 60.0%,
+59.8%, 56.6%, 57.0%, **57.4%**. (Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**Two one-strike sessions running, and the net has now recovered $166.00 of the 2026-12-04 hole.** The net goes
+**-$10,643.00 → -$10,534.00**, its second consecutive improvement, against the **-$8,620.00** one session put
+into it. At this rate the 2026-12-04 session would take **79** sessions like this one to undo, which is the
+honest reading of a page where the net moves in one direction fast and the other slowly.
+(Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**The depth split remains the page's finding and the shallow half took the session.** Deep same-day is **45**
+strikes, **33.3%** green, **-$14,481.00** (unmoved for a second session); shallow same-day **63** strikes,
+**74.6%** green, **+$3,947.00**, from **62**, **74.2%** and **+$3,838.00**. **Sixteen of the 44 compiled days
+have no same-day entry at all.** See [[mistakes/deep-ladder]].
+(Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**Superseded below.** The reading that follows was computed through 2026-12-07.
 
 **Added 2026-12-07, counting 2026-12-07.** Same-day strikes bought and sold in equal size stand at **107
 strikes, 857 contracts, 61 green, -$10,643.00**, seen on **27** of **43** compiled days. The session adds

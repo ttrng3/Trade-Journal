@@ -11,6 +11,33 @@ would have returned at that strike's own best fill of the session.
 
 ## Evidence
 
+- **2026-12-08: a second whole carried book liquidated into the open, recorded here and again not scorable —
+  but this time the measure that does resolve says the exit was close to optimal.** **Sixteen** of the **24**
+  contracts carried out of 2026-12-07 — **$4,338.00** of basis across **eight** strikes — were sold between
+  09:34:04 and 09:49:06, and the remaining eight by 12:11:23, for **$3,794.80** in all. Against each strike's
+  own best fill of the session the book gave up **$40.00**, **1.0%**.
+  (Verified: computed over raw/2026-12-08.json)
+
+  **Why it is not scored: the same two reasons as 2026-12-07, and the first is now a pattern.** `raw/2026-12-08.json`
+  carries `sources.bars = missing`, so whether the session gapped at all cannot be computed from the journal and
+  the page's gap-up precondition cannot be checked. And **four** of the **eight** carried strikes left in a
+  single fill — NVDA 12-11 140C, NVDA 12-18 148C, TSLA 12-09 380C and TSLA 12-11 400C — so their best fill *is*
+  the liquidation fill and their spread is **$0.00** by construction. **Two of the last two liquidation
+  sessions have been unscorable for want of bars, which is a collector problem rather than a test problem.**
+  (Verified: raw/2026-12-08.json, sources.bars = missing)
+
+  **What the resolved part says, for the record.** The **$40.00** sits in four strikes: NVDA 12-11 135C
+  **$20.00** on one contract (sold at **2.95** at 12:11:23 against a **3.15** best fill at 12:42:01), SPY 12-11
+  735C **$12.00** on three, SPY 12-10 730C **$4.00** on two and SPY 12-11 740C **$4.00** on three. **The widest
+  of these is the one contract held longest, not the ones sold first** — the opposite of the shape this page was
+  built to catch, where the cost is in selling too early. On the fills available, the open-bell exits were the
+  session's best prices for those strikes. (Verified: computed over raw/2026-12-08.json)
+
+  **The boundary 2026-12-07 drew holds, and the cost again sits in the hold rather than the exit.**
+  [[mistakes/overnight-0-1-dte]] scores this book at **-$543.20** — **15.1%** of basis against that session's
+  **75.5%** — so the same behaviour produced a seventh of the loss on a later-dated book. See
+  [[days/2026-12-08]]. (Verified: raw/2026-12-07.json, raw/2026-12-08.json)
+
 - **2026-12-07: a whole carried book liquidated into the first four minutes, recorded here and not scorable by
   this page's test.** **Sixteen** of the **18** contracts carried out of 2026-12-04 — **$4,749.00** of basis —
   were sold between 09:30:55 and 09:34:13 for **$674.00**, and the last **two** at 10:56–10:57 for **$490.00**.
@@ -86,6 +113,30 @@ would have returned at that strike's own best fill of the session.
   (Verified: raw/2026-11-23.json)
 
 ## Count so far
+
+**Added 2026-12-08.** Still **two** scorable sessions. 2026-12-08 liquidated **24** carried contracts across
+**eight** strikes, **16** of them before 10:00, and is recorded above but **not scored**: bars are missing so the
+gap-up precondition cannot be checked, and four of the eight strikes left in a single fill. The measure that does
+resolve returns **$40.00** on **$3,794.80** (**1.0%**) across four strikes. The measure therefore stands
+unchanged at **6** strikes, **24** contracts, **20** fills, **$19,697.00** against **$23,398.00**, **$3,701.00**
+and **15.8%**. (Verified: raw/2026-12-08.json; cumulative with the 2026-12-01 reading)
+
+**Three consecutive recorded-but-unscored sessions, and the reasons have shifted.** 2026-11-24 and 2026-12-07
+were excluded for having no spread between fills; 2026-12-08 is excluded for that **and** for missing bars. The
+page's stated limit — that the test can only see books sold in pieces — now has a second limit beside it: **it
+can only see sessions whose bars reached Drive.** Both belong in the Friday tune, and the second is fixable by
+the collector rather than by the test. (Verified: computed over raw/2026-11-23.json, raw/2026-11-24.json,
+raw/2026-12-01.json, raw/2026-12-07.json, raw/2026-12-08.json)
+
+**What the three unscored sessions say taken together, as a weaker reading than the measure.** Across
+2026-11-24, 2026-12-07 and 2026-12-08 the carried books returned **$41.00**, **$20.00** and **$40.00** less than
+their own best fills of the session — on **one**, **18** and **24** contracts. **On every liquidation this page
+has recorded but could not score, the money left on the table was under $50.00.** That is not the measure and it does not answer the gap question, but
+it is the opposite of what the page was worried about, and it should be said plainly rather than left out
+because the test could not run. (Verified: computed over raw/2026-11-24.json, raw/2026-12-07.json,
+raw/2026-12-08.json)
+
+**Superseded below.** The reading that follows was written through 2026-12-07.
 
 **Added 2026-12-07.** Still **two** scorable sessions. 2026-12-07 liquidated **18** carried contracts across
 **five** strikes into the first four minutes and is recorded above but **not scored**: the session was not a

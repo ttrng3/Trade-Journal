@@ -7,6 +7,35 @@ is left after a scalp was not finished.
 
 ## Evidence
 
+- **2026-12-08: the 2026-12-07 carry closed for -$543.20 — 87.5% of basis returned, against 24.5% one session
+  earlier, and the page's first carry that came back nearly whole.** All **24** contracts and all **eight**
+  events closed: **$4,338.00** of basis returned **$3,794.80**. **Sixteen** of the **24** went before 10:00 and
+  the last at 12:11:23. By event — SPY 12-11 735C **three** contracts **+$123.00**, SPY 12-11 740C **three**
+  **+$65.00**, SPY 12-10 730C **two** **+$30.00**, NVDA 12-11 135C **one** **-$20.00**, TSLA 12-11 400C **two**
+  **-$150.20**, NVDA 12-18 148C **seven** **-$169.00**, TSLA 12-09 380C **one** **-$178.00**, NVDA 12-11 140C
+  **five** **-$244.00**. **Three of eight green, the page's best count on a closed carry.**
+  (Verified: raw/2026-12-07.json, raw/2026-12-08.json)
+
+  **The comparison with the 2026-12-04 carry is the reading, and the difference is tenor, not exit skill.** That
+  book was **18** contracts, **$4,749.00**, **-$3,585.00**, and **five** of its strikes carried **0–1** days to
+  expiry. This one was **24** contracts at **$4,338.00** with **nothing** nearer than two days, and it lost
+  **15.1%** of basis against **75.5%**. Both were liquidated into the first minutes of the session and both gave
+  up almost nothing against their own best fills — **$20.00** and **$40.00**. **What separated them was how much
+  time the contracts had left when the hold was taken, which is the cut this page was built on and the one the
+  previous reading had set aside.** (Verified: computed over raw/2026-12-04.json, raw/2026-12-07.json,
+  raw/2026-12-08.json; see [[what-ifs/open-bell-liquidation]])
+
+  **The new carry reverses the entry-timing pattern as well: 17 contracts, $3,686.00, and 15 of the 17 bought
+  before noon.** **Five** events — AMD 12-11 460C **one** (**$325.00**), NVDA 12-11 135C **three**
+  (**$806.00**), TSLA 12-11 380C **eight** (**$1,292.00**), NVDA 12-18 140C **two** (**$670.00**) and TSLA 12-31
+  420C **three** (**$593.00**). **Three** events at **2–4** days over **12** contracts (**$2,423.00**) and
+  **two** at **5+** days over **five** (**$1,263.00**); **no 0–1 DTE contract was carried for a sixth
+  consecutive session.** Only the **two** TSLA 12-11 380C contracts at 12:15:07 (**$250.00**) were bought at or
+  after noon, against **20** of **24** one session earlier, and **none** came after the session's last sale.
+  **The entry-timing restriction the previous reading argued for would have permitted this carry almost
+  entirely — and it is the one the page has no complaint about yet.** Scoring waits on the next session that can
+  see these closed. (Verified: computed over raw/2026-12-08.json)
+
 - **2026-12-07: the 2026-12-04 carry is closed and it cost -$3,585.00 — the largest carry loss the page holds,
   by 5.56×, and 89.8% of the session that absorbed it.** The previous largest was 2026-10-22's book, closed the
   next session for **-$645.00**. All **18** contracts came back: **$4,749.00** of basis returned **$1,164.00**. By event — SPY 12-08 735C **11** contracts, **-$1,756.00**; TSLA 12-07 415C **two**,
@@ -236,6 +265,42 @@ is left after a scalp was not finished.
   (Verified: computed over data/fills/2026-10.json)
 
 ## Count so far
+
+**Added 2026-12-08, counting 2026-12-08.** **The 2–4 day bucket has its best session and the page's open book
+falls for the first time in three.** The eight events carried out of 2026-12-07 all closed: **2–4 days** goes to
+**18** closed events, **47** contracts, **4** green, **-$5,008.20** (from **11** events, **30** contracts, **1**
+green, **-$4,634.00**), and **5+ days** to **2** events, **nine** contracts, **0** green, **-$394.00** (from
+**1**, **two** and **-$225.00**). The **0–1 DTE** bucket is unmoved at **7** October events over **22**
+contracts, green on **3**, net **-$984.00**. The page in total is **27** closed events, **78** contracts and
+**-$6,386.20**. (Verified: raw/2026-12-07.json, raw/2026-12-08.json)
+
+**The session added -$374.20 over 17 contracts to a bucket that had been losing -$154.47 a contract.** The 2–4
+day bucket's average goes from **-$154.47** to **-$106.56** a contract, and its green count from **1** of 11 to
+**4** of 18. One session has not reversed the bucket, but it is the first evidence in it that a 2–4 day carry
+can come back: **-$22.01** a contract on this book against **-$199.17** on 2026-12-04's.
+(Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**The open book against 2026-12-09 is $3,686.00 over 17 contracts — down from the record $4,338.00 over 24.**
+**Five** events: **three** at **2–4** days over **12** contracts (**$2,423.00**) and **two** at **5+** days over
+**five** (**$1,263.00**). **Fifteen** of the **17** were bought before noon and **none** after the last sale, so
+the entry-timing restriction this page proposed would have permitted **$3,436.00** of the **$3,686.00**. The
+basis is the **third**-largest the journal records and the contract count the **fourth**.
+(Verified: computed over raw/2026-12-08.json)
+
+**What this session does to the previous reading's finding.** That reading concluded the tenor split was no
+longer where the loss sat and that entry timing was. This session carries both cuts the same way for the first
+time: the carry it closed was later-dated **and** largely bought late, and it lost **15.1%** of basis; the carry
+it opened is later-dated **and** bought early. **Neither cut is yet separated from the other, and the next
+closed carry is the test** — if this book comes back whole, the two readings agree and nothing distinguishes
+them. (Verified: computed over raw/2026-12-07.json, raw/2026-12-08.json)
+
+**Four contracts of November basis are still open in the ledger and are not part of this.** NVDA 11-18 180C
+(**two**), QQQ 11-18 695C (**one**) and SPCX 11-20 150C (**one**), **$640.00** in all, were bought on compiled
+days and never sold; their expiries have passed, so they are expired lots rather than a carry, and the carry
+figures above exclude them, as they did at the previous two readings.
+(Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**Superseded below.** The readings that follow were computed through 2026-12-07.
 
 **Added 2026-12-07, counting 2026-12-07.** **The 2–4 day bucket has its worst reading and the page's open book
 is at a record.** The five events carried out of 2026-12-04 all closed: **2–4 days** goes to **11** closed

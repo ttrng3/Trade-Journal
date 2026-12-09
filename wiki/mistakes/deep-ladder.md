@@ -14,6 +14,28 @@ more than the exit does.
 
 ## Evidence
 
+- **2026-12-08: no deep strike at all, the first session since 2026-12-03 to add none, and the shallow four made
+  +$493.00.** The session closed **four** strikes in equal size and the deepest reached **five** open: AAPL
+  12-09 350C (**+$396.00**, five deep), AAPL 12-11 352.5C (**-$17.00**, five), SPY 12-08 723C (**+$109.00**,
+  four) and SPY 12-11 730C (**+$5.00**, four). **Three of four green, no exception on the shallow side for a
+  sixth consecutive session.** (Verified: raw/2026-12-08.json)
+
+  **The session is the page's first clean test of the reading it was forced into on 2026-12-07 — and it passes
+  by absence.** That reading said every corner involving depth now loses and both shallow corners make money.
+  Here a session traded **104** fills across **16** strikes and never let one past five open, and it lost
+  **-$182.00** in total while its four closed strikes made **+$493.00**. Depth is not the only thing that can go
+  wrong — five dumps took **-$913.00** — but nothing was lost to the ladder, and the bands below are untouched
+  for it. See [[mistakes/dump-below-the-ladder]] and [[days/2026-12-08]].
+  (Verified: computed over raw/2026-12-08.json)
+
+  **What the strike that was re-entered shows.** AAPL 12-11 352.5C sold **five** of five open at **2.76**, then
+  bought **two** back at **2.77** and **2.79** within ninety seconds and sold them at **3.35**. Peak depth stayed
+  at **five** because the position was rebuilt after the exit rather than added to before it — the same sequence
+  2026-12-04's TSLA 12-04 415C ran at **12** contracts, where it reached **eight** open twice and lost
+  **-$1,704.00**. Here it reached five, once, and made **+$114.00** on the rebuilt pair. **The depth cut and the
+  re-entry cut are not the same thing, and this session separates them.**
+  (Verified: raw/2026-12-08.json, raw/2026-12-04.json)
+
 - **2026-12-07: two deep strikes, both red, -$639.00 — and the deep-and-later corner loses its gain.** The
   session closed **five** strikes in equal size. The two that went **eight** open are SPY 12-08 729C
   (**-$271.00**) and TSLA 12-09 390C (**-$368.00**); the three that stayed at **five** or fewer are TSLA 12-11
@@ -117,6 +139,28 @@ more than the exit does.
   (Verified: raw/2026-11-25.json)
 
 ## Count so far
+
+**Added 2026-12-08, computed over every compiled raw day.** Across **44** compiled days and **170** strikes
+bought and sold in equal size:
+
+- **Five or fewer: 106 strikes, 85 green (80.2%), +$9,881.00**, averaging **+$93.22** a strike.
+- **Six exactly: 16 strikes, 6 green (37.5%), -$643.00**, averaging **-$40.19** — untouched for a sixth session.
+- **Seven or more: 48 strikes, 20 green (41.7%), -$14,207.00**, averaging **-$295.98** — untouched.
+
+Everything **six or deeper** is **64** strikes and **-$14,850.00**, unmoved. **The session added four strikes and
+all four are shallow**, the first time that has happened since 2026-12-03, and the shallow band's average result
+improves by **$1.18** a strike. Two consecutive readings have now moved nothing at six or deeper.
+(Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**The depth-by-tenor split is unchanged where it matters and both shallow corners grew.** Deep and same-day is
+**45** strikes, **33.3%** green, **-$14,481.00** (unmoved); deep and later-dated **19** strikes, **57.9%** green,
+**-$369.00** (unmoved); shallow and same-day **63** strikes, **74.6%** green, **+$3,947.00**, from **62**,
+**74.2%** and **+$3,838.00**; shallow and later-dated **43** strikes, **88.4%** green, **+$5,934.00**, from
+**40**, **90.0%** and **+$5,550.00**. The 2026-12-07 reading — that every deep corner loses and both shallow
+corners gain — survives its first session, on evidence that only adds to the shallow side.
+(Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**Superseded below.** The reading that follows was computed through 2026-12-07.
 
 **Added 2026-12-07, computed over every compiled raw day.** Across **43** compiled days and **166** strikes
 bought and sold in equal size:

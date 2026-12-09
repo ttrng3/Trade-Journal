@@ -12,6 +12,29 @@ premium of the lots it closes.
 
 ## Evidence
 
+- **2026-12-08: five instances over 30 contracts for -$913.00, and the whole of the session's realized loss and
+  then some.** The session realized **-$182.00**; the dumped legs account for **-$913.00**, so everything else
+  it did made **+$731.00**. By event: NVDA 12-11 140C **seven** of seven open at **1.50**, **9.1%** under its
+  **1.65** floor, **-$281.00**; NVDA 12-18 148C **eleven** of eleven at **1.55**, **5.5%** under **1.64**,
+  **-$252.00**; SPY 12-11 730C **four** of four at **2.95**, **7.8%** under **3.20**, **-$131.00**; AAPL 12-11
+  352.5C **five** of five at **2.76**, **4.8%** under **2.90**, **-$131.00**; SPY 12-10 730C **three** of four
+  at **2.13**, **11.6%** under **2.41**, **-$118.00**. **All five red, as all 121 have been.**
+  (Verified: computed over raw/2026-12-08.json)
+
+  **The carried-book exclusion the previous reading asked for has its first ordinary test, and it changes the
+  session's reading by a third.** **Two** of the five instances closed lots carried in from 2026-12-07 — NVDA
+  12-11 140C and NVDA 12-18 148C, **18** contracts and **-$533.00**, **58.4%** of the session's dump total.
+  Counted on ladders built and dumped inside one session the figure is **three** instances, **12** contracts and
+  **-$380.00**. Unlike 2026-12-07, neither carried instance is an expiry-day lot sold at pennies: both strikes
+  had three and ten days left and both fills were within **9.1%** of their floors, so here the test is measuring
+  a real decision rather than arithmetic. (Verified: computed over raw/2026-12-08.json)
+
+  **The dump is now the session's only failing test, and that is new.** 2026-12-04 and 2026-12-07 paired a dump
+  with a deep ladder on almost every losing strike. This session built no ladder past **five** open anywhere —
+  [[mistakes/deep-ladder]] added nothing — and still gave up **-$913.00** to one-fill exits. **Four of the five
+  blocks closed the entire open position in a single fill.** On a session with no depth to blame, the exit
+  remains. See [[days/2026-12-08]]. (Verified: computed over raw/2026-12-08.json)
+
 - **2026-12-07: thirteen instances, 55 contracts, -$4,595.00 — the page's second-worst session, and the first
   where most of the damage was not the exit's.** Only 2026-12-04's **-$10,878.00** is larger. The split matters
   more than the total: **six** instances over **16** contracts, **-$3,360.00**, are the carried book from
@@ -306,6 +329,32 @@ premium of the lots it closes.
   the floor of the ladder is what this page measures. See [[days/2026-11-12]]. (Verified: raw/2026-11-12.json)
 
 ## Count so far
+
+**Added 2026-12-08, counting 2026-12-08.** The session adds **5** instances over **30** contracts for
+**-$913.00**, taking the page to **121** instances, **661** contracts and **-$37,724.00** across **44** compiled
+days, from **116**, **631** and **-$36,811.00**. It is the mildest of the last three sessions by **5.03×**, and
+the page is still **121 of 121 red**: a green dumped leg has never been recorded.
+(Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**Carried-lot instances, counted properly this time: 14 of the 121.** The previous reading reached its
+ex-carried figure by subtracting that session's own six instances from the running total, which assumed the
+earlier readings held none. Recomputing the split over the whole base, instances whose closed lots include a lot
+carried in from an earlier session are **14** — **60** contracts, **-$5,537.00** — and ladders built and dumped
+inside one session are **107** instances, **601** contracts and **-$32,187.00**. **The ex-carried figure is
+therefore -$32,187.00, not the -$33,451.00 the 2026-12-07 reading carried**, and that reading's **110** and
+**615** should be read as **107** and **601**. The conclusion it drew is unaffected: the second figure is the one
+that measures what this page is about, and it is **85.3%** of the total.
+(Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**Seen on 23 of the 29 sessions with fills.** The six with none are unchanged — 2026-10-21, 2026-10-26,
+2026-11-12, 2026-11-23, 2026-12-01 and 2026-12-03 — so a fourth consecutive session has fired.
+(Verified: computed over raw/2026-10-07…raw/2026-12-08)
+
+**No exit-timing reading this session.** `raw/2026-12-08.json` was written with `sources.bars = missing`, so the
+thirty-minute path after each exit that 2026-12-07 could show is not computable, and the five dumps are scored
+against their floors only. (Verified: raw/2026-12-08.json, sources.bars = missing)
+
+**Superseded below.** The readings that follow were computed through 2026-12-07.
 
 **Added 2026-12-07, counting 2026-12-07.** The session adds **13** instances over **55** contracts for
 **-$4,595.00**, taking the page to **116** instances, **631** contracts and **-$36,811.00** across **43**

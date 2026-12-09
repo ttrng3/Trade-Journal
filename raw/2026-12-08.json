@@ -1,0 +1,950 @@
+{
+ "day": "2026-12-08",
+ "manual": [
+  {
+   "premium": 0.96,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261209C00380000",
+   "t": "09:30:00",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 1.65,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261211C00140000",
+   "t": "09:30:01",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 0.6,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00400000",
+   "t": "09:30:01",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 0.66,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00400000",
+   "t": "09:30:02",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 1,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261209C00380000",
+   "t": "09:30:10",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 2.35,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261209C00350000",
+   "t": "09:30:41",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2.23,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261209C00350000",
+   "t": "09:30:47",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2.14,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261209C00350000",
+   "t": "09:30:50",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2.02,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261209C00350000",
+   "t": "09:30:59",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2.5,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "09:31:00",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.97,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261209C00350000",
+   "t": "09:31:02",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00380000",
+   "t": "09:31:22",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 1.94,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00380000",
+   "t": "09:31:24",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 2,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00380000",
+   "t": "09:31:27",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 1.87,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00380000",
+   "t": "09:31:32",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 0.37,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00400000",
+   "t": "09:31:33",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 0.45,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261209C00380000",
+   "t": "09:31:37",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 1.72,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261211C00140000",
+   "t": "09:32:06",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 1.8,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261218C00148000",
+   "t": "09:32:16",
+   "underlying": "NVDA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.6,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "AAPL261209C00350000",
+   "t": "09:32:20",
+   "underlying": "AAPL"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.72,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "AAPL261209C00350000",
+   "t": "09:32:22",
+   "underlying": "AAPL"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.81,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "AAPL261209C00350000",
+   "t": "09:32:33",
+   "underlying": "AAPL"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.94,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "AAPL261209C00350000",
+   "t": "09:32:34",
+   "underlying": "AAPL"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.87,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261210C00730000",
+   "t": "09:34:04",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.91,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261210C00730000",
+   "t": "09:34:17",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 1.03,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261211C00740000",
+   "t": "09:34:23",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.46,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00380000",
+   "t": "09:34:39",
+   "underlying": "TSLA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 3.6,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "AAPL261209C00350000",
+   "t": "09:34:50",
+   "underlying": "AAPL"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.03,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261211C00735000",
+   "t": "09:35:13",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.81,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261210C00730000",
+   "t": "09:36:05",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 3.84,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "09:37:34",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.75,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261218C00148000",
+   "t": "09:40:28",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 3.75,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "09:41:07",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.78,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261218C00148000",
+   "t": "09:41:26",
+   "underlying": "NVDA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 0.58,
+   "qty": 4,
+   "side": "SELL",
+   "sym": "TSLA261209C00380000",
+   "t": "09:44:19",
+   "underlying": "TSLA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.48,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "TSLA261211C00380000",
+   "t": "09:45:00",
+   "underlying": "TSLA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 0.454,
+   "qty": 5,
+   "side": "SELL",
+   "sym": "TSLA261211C00400000",
+   "t": "09:47:26",
+   "underlying": "TSLA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 1.5,
+   "qty": 7,
+   "side": "SELL",
+   "sym": "NVDA261211C00140000",
+   "t": "09:47:31",
+   "underlying": "NVDA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 3.98,
+   "qty": 2,
+   "side": "SELL",
+   "sym": "SPY261211C00730000",
+   "t": "09:48:44",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.15,
+   "qty": 2,
+   "side": "SELL",
+   "sym": "SPY261211C00735000",
+   "t": "09:48:47",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 1.01,
+   "qty": 2,
+   "side": "SELL",
+   "sym": "SPY261211C00740000",
+   "t": "09:49:06",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.92,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261211C00135000",
+   "t": "09:58:33",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 3.59,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "09:59:29",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.7,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "09:59:45",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.6,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "09:59:59",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.7,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261218C00148000",
+   "t": "10:00:10",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 2.56,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "10:01:46",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 3.4,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "10:02:01",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.63,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261208C00723000",
+   "t": "10:03:26",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.6,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261208C00723000",
+   "t": "10:03:45",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 3.3,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "10:13:12",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.44,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261208C00723000",
+   "t": "10:13:23",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.41,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "10:13:24",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.28,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261208C00723000",
+   "t": "10:15:26",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 3.2,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "10:15:26",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 3.52,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261211C00730000",
+   "t": "10:18:46",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 1.71,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261208C00723000",
+   "t": "10:18:59",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 1.81,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261208C00723000",
+   "t": "10:19:18",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 1.76,
+   "qty": 2,
+   "side": "SELL",
+   "sym": "SPY261208C00723000",
+   "t": "10:19:41",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.67,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261210C00730000",
+   "t": "10:20:47",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 3.21,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "10:34:17",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.32,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "10:35:43",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.13,
+   "qty": 3,
+   "side": "SELL",
+   "sym": "SPY261210C00730000",
+   "t": "10:40:18",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.95,
+   "qty": 4,
+   "side": "SELL",
+   "sym": "SPY261211C00730000",
+   "t": "10:40:53",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.13,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "10:41:02",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.86,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "10:41:14",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.06,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "10:41:24",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.86,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "10:41:32",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.99,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "10:41:37",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.75,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "10:42:13",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.89,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "10:43:05",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 2.69,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261211C00730000",
+   "t": "10:43:09",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 3.15,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261211C00352500",
+   "t": "10:53:36",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 1.65,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00380000",
+   "t": "10:55:14",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 2.07,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261231C00420000",
+   "t": "10:55:20",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 3.1,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261211C00352500",
+   "t": "10:57:26",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2.88,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261211C00135000",
+   "t": "10:58:56",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 1.9,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "SPY261210C00730000",
+   "t": "10:59:27",
+   "underlying": "SPY"
+  },
+  {
+   "premium": 1.5,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261211C00380000",
+   "t": "10:59:27",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 3,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261211C00352500",
+   "t": "11:00:05",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261231C00420000",
+   "t": "11:00:24",
+   "underlying": "TSLA"
+  },
+  {
+   "premium": 2.96,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261211C00352500",
+   "t": "11:00:45",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 3.4,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261218C00140000",
+   "t": "11:01:07",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 3.3,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261218C00140000",
+   "t": "11:01:59",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 2.9,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261211C00352500",
+   "t": "11:02:45",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2.66,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261211C00135000",
+   "t": "11:04:11",
+   "underlying": "NVDA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 1.55,
+   "qty": 11,
+   "side": "SELL",
+   "sym": "NVDA261218C00148000",
+   "t": "11:19:49",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 2.52,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "NVDA261211C00135000",
+   "t": "11:21:51",
+   "underlying": "NVDA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.76,
+   "qty": 5,
+   "side": "SELL",
+   "sym": "AAPL261211C00352500",
+   "t": "11:23:24",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2.77,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261211C00352500",
+   "t": "11:23:32",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 2.79,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AAPL261211C00352500",
+   "t": "11:25:05",
+   "underlying": "AAPL"
+  },
+  {
+   "premium": 3.25,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "AMD261211C00460000",
+   "t": "11:28:38",
+   "underlying": "AMD"
+  },
+  {
+   "premium": 1.86,
+   "qty": 1,
+   "side": "BUY",
+   "sym": "TSLA261231C00420000",
+   "t": "11:44:58",
+   "underlying": "TSLA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.15,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261210C00730000",
+   "t": "11:54:19",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.2,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261210C00730000",
+   "t": "11:54:33",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 3.05,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261211C00730000",
+   "t": "11:54:33",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 3.15,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261211C00730000",
+   "t": "11:55:25",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.23,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "SPY261210C00730000",
+   "t": "11:58:01",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.24,
+   "qty": 3,
+   "side": "SELL",
+   "sym": "SPY261210C00730000",
+   "t": "12:04:50",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 3.35,
+   "qty": 2,
+   "side": "SELL",
+   "sym": "AAPL261211C00352500",
+   "t": "12:10:04",
+   "underlying": "AAPL"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 2.95,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "NVDA261211C00135000",
+   "t": "12:11:23",
+   "underlying": "NVDA"
+  },
+  {
+   "premium": 1.25,
+   "qty": 2,
+   "side": "BUY",
+   "sym": "TSLA261211C00380000",
+   "t": "12:15:07",
+   "underlying": "TSLA"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 3.01,
+   "qty": 2,
+   "side": "SELL",
+   "sym": "SPY261211C00730000",
+   "t": "12:15:57",
+   "underlying": "SPY"
+  },
+  {
+   "after": {
+    "missing": "bars missing (no bars file)"
+   },
+   "premium": 3.15,
+   "qty": 1,
+   "side": "SELL",
+   "sym": "NVDA261211C00135000",
+   "t": "12:42:01",
+   "underlying": "NVDA"
+  }
+ ],
+ "sources": {
+  "bars": "missing",
+  "webull_fills": 104
+ },
+ "written_utc": "2026-12-09T04:09:51Z"
+}
