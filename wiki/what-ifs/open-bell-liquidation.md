@@ -11,6 +11,30 @@ would have returned at that strike's own best fill of the session.
 
 ## Evidence
 
+- **2026-12-09: the carried book was not liquidated into the open, so the pattern this page tracks did not
+  occur — and that is the finding.** The session had **17** carried contracts across **five** strikes to sell
+  and bars were present, the first time both conditions have held since the page was written. Only **two**
+  strikes and **five** contracts left before 09:45 (NVDA 12-11 135C at 09:36:27 and 09:38:53, NVDA 12-18 140C
+  at 09:44:26); the rest went at 10:03:56, 10:43:01 and 14:17:37, the last **four hours thirty-four minutes**
+  after the bell. **There is no open-bell liquidation to score.**
+  (Verified: computed over raw/2026-12-09.json)
+
+  **What the spread measure does say, on a book sold across the session instead of into the open: $65.00 given
+  up on $3,461.00, 1.9%.** Against each strike's own best fill of the session, AMD 12-11 460C gave up
+  **$45.00** (sold **4.20** at 10:03:56 against a **4.65** best fill) and NVDA 12-11 135C **$20.00** (**4.10**
+  and **4.00** against a **4.10** best); the other three strikes left in one fill apiece, so their best fill
+  *is* the liquidation fill and their spread is **$0.00**. The book still returned **93.9%** of basis, the best
+  figure the journal records. See [[mistakes/overnight-0-1-dte]].
+  (Verified: computed over raw/2026-12-09.json)
+
+  **The under-$50.00 streak the page noticed has ended, at $65.00, and the reading it supported is stronger for
+  it.** Across 2026-11-24, 2026-12-07, 2026-12-08 and now 2026-12-09 the carried books gave up **$41.00**,
+  **$20.00**, **$40.00** and **$65.00** against their own best fills — on **one**, **18**, **24** and **17**
+  contracts. **Four liquidations, none of which cost more than $65.00, on 60 contracts in total.** Holding the
+  book longer is where this journal loses money (**-$225.00** on this one before any exit was timed, and
+  **-$543.20** on the last); when exactly the contracts leave has never cost more than a rounding error.
+  (Verified: computed over raw/2026-11-24.json, raw/2026-12-07.json, raw/2026-12-08.json, raw/2026-12-09.json)
+
 - **2026-12-08: a second whole carried book liquidated into the open, recorded here and again not scorable —
   but this time the measure that does resolve says the exit was close to optimal.** **Sixteen** of the **24**
   contracts carried out of 2026-12-07 — **$4,338.00** of basis across **eight** strikes — were sold between
@@ -113,6 +137,25 @@ would have returned at that strike's own best fill of the session.
   (Verified: raw/2026-11-23.json)
 
 ## Count so far
+
+**Added 2026-12-09.** Still **two** scorable sessions. 2026-12-09 had a carried book, had bars, and **did not
+liquidate it into the open**: two of five strikes and five of 17 contracts left before 09:45 and the last went
+at 14:17:37, so the session is recorded above and **not scored** — the gap-up precondition the page is about
+never applied. Three of the five strikes left in a single fill apiece. The measure that does resolve returns
+**$65.00** on **$3,461.00** (**1.9%**) across two strikes. The measure therefore stands unchanged at **6**
+strikes, **24** contracts, **20** fills, **$19,697.00** against **$23,398.00**, **$3,701.00** and **15.8%**.
+(Verified: raw/2026-12-09.json; cumulative with the 2026-12-01 reading)
+
+**Four consecutive recorded-but-unscored sessions, and the page should now say what that means.** 2026-11-24
+and 2026-12-07 were excluded for having no spread between fills; 2026-12-08 for that and for missing bars;
+2026-12-09 for the plainest reason of all — **the behaviour stopped**. A page that has gone four sessions
+without being able to score anything is either measuring something that no longer happens or measuring it
+wrongly, and the Friday tune should decide which. The bars limit named in the previous reading is fixed: this
+session had them. (Verified: computed over raw/2026-11-24.json, raw/2026-12-07.json, raw/2026-12-08.json,
+raw/2026-12-09.json)
+
+**Superseded below.** The reading that follows was computed through 2026-12-08.
+
 
 **Added 2026-12-08.** Still **two** scorable sessions. 2026-12-08 liquidated **24** carried contracts across
 **eight** strikes, **16** of them before 10:00, and is recorded above but **not scored**: bars are missing so the

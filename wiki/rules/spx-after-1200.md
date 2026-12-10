@@ -8,6 +8,29 @@ the rule would have caught, session by session, so the review has evidence rathe
 
 ## Evidence
 
+- **2026-12-09: 35 flagged entries, the most of any session since the rule was written, and the rule would
+  have blocked the cheaper mistake while permitting the dearer one.** SPXW traded **55** fills across **four**
+  strikes for **-$535.00** of realized P&L, **39** of them entries: **35** at or after 12:00 over **35**
+  contracts for **$4,515.00** spent, and **four** before noon over **four** contracts. Attributed per contract,
+  the **35** flagged entries lost **-$228.33** (**-$6.52** a contract) and the **four** unflagged entries lost
+  **-$306.67** (**-$76.67** a contract). **The flagged bucket is 11.8× better per contract than the one the
+  rule permits.** (Verified: computed over raw/2026-12-09.json)
+
+  **By strike, with every entry time.** SPXW 12-09 7350C — **nine** entries 11:37:08–14:00:33, **four** before
+  noon and **five** after, **-$690.00**, the only strike the rule splits. SPXW 12-09 7325C — **two** entries
+  12:39:49 and 12:59:58, **-$315.00**. SPXW 12-09 7275C — **18** entries 14:13:19–15:13:15, **+$455.00**, the
+  session's most-worked strike and its best SPX result. SPXW 12-09 7260C — **10** entries 14:52:50–15:15:50,
+  **+$15.00**. **The two strikes entered entirely after 14:00 are the two that made money; the two whose entries began
+  before 13:00 lost -$1,005.00 between them.** (Verified: raw/2026-12-09.json)
+
+  **This is the first session where the rule has a large flagged sample and a same-session control, and it
+  fails on both.** 2026-12-01's **18** flagged entries were positive with no unflagged comparison worth the
+  name; here the same session supplies both buckets, four hours apart, and the later bucket is the better one.
+  **Across the two post-trial sessions with flagged entries the flagged bucket is +$761.67 over 53 entries and
+  the unflagged bucket on those same two sessions is +$648.33 over 22** — the two buckets are within
+  **$113.34** of each other, on evidence the rule predicted would be lopsided. See [[mistakes/dump-below-the-ladder]] for what the two
+  losing strikes actually did. (Verified: computed over raw/2026-12-01.json, raw/2026-12-09.json)
+
 - **2026-12-04: 66 entries, all unflagged, -$3,475.00 — the worst SPX session recorded, and the rule would again
   have changed nothing.** Four strikes, every entry before noon and the last at 11:28:03: SPXW 12-04 7420C
   **20** entries 09:34:32–09:45:04 for **-$3,585.00**, SPXW 12-04 7400C **18** entries 09:47:29–10:05:57 for
@@ -82,6 +105,36 @@ the rule would have caught, session by session, so the review has evidence rathe
   (Verified: work/261024-personal-rules/spec.md; raw/2026-10-22.json, raw/2026-10-23.json)
 
 ## Count so far
+
+**Added 2026-12-09, counting 2026-12-09.** The trial window closed **6 Nov**, so this session is counted
+outside it, per-contract as the rows below:
+
+| Session | Flagged (entry ≥ 12:00) | Unflagged (entry < 12:00) |
+| --- | --- | --- |
+| 2026-12-04 | none (**Verified: raw/2026-12-04.json**) | 66 entries, 4 strikes, **-$3,475.00** (**-$52.65**/contract) (**Verified: raw/2026-12-04.json**) |
+| 2026-12-09 | 35 entries, 4 strikes, **-$228.33** (**-$6.52**/contract) (**Verified: raw/2026-12-09.json**) | 4 entries, 1 strike, **-$306.67** (**-$76.67**/contract) (**Verified: raw/2026-12-09.json**) |
+
+**Post-trial totals: 53 flagged entries for +$761.67, 113 unflagged for -$4,086.67.** The flagged bucket is
+still the only one anywhere near positive, now across two sessions rather than one, and it is **+$14.37** a
+contract against **-$36.17** for the unflagged bucket. **The post-trial evidence continues to run the opposite
+way to the rule it was written for**, and 2026-12-09 is the first session to put both buckets in the same day.
+(Verified: computed over raw/2026-12-01…raw/2026-12-09; cumulative with the 2026-12-04 reading)
+
+**The SPX book across all 11 sessions that traded it is -$5,380.00**, from **-$4,845.00**. 2026-12-04 remains
+the worst SPX session recorded at **-$3,475.00** and 2026-12-01 the best at **+$1,945.00**; 2026-12-09's
+**-$535.00** is the fifth worst. **64.6%** of the book's whole loss is still the single morning of 2026-12-04,
+and **every entry in that morning was unflagged.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**The review this page has now asked for three times is overdue, and this session is the one to review it on.**
+The rule has never been reviewed. On the post-trial evidence a morning-only restriction leaves both record
+losses untouched and would have blocked **35** entries that lost **$6.52** a contract while permitting **four**
+that lost **$76.67**. **The page's recommendation is unchanged and now carries a same-session control: the
+restriction as written is not supported by the evidence collected for it.**
+(Verified: computed over raw/2026-12-01…raw/2026-12-09)
+
+**Superseded below.** The reading that follows was computed through 2026-12-04.
+
 
 **Added 2026-12-04, counting 2026-12-04.** The trial window closed **6 Nov**, so this session is counted outside
 it, per-contract as the rows below:

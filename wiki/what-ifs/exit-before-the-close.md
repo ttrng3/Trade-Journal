@@ -7,6 +7,29 @@ normally carries. Only the settlement price shows the cost.
 
 ## Evidence
 
+- **2026-12-09: thirteen same-day strikes with a settlement price — the page's largest single-session intake,
+  after two sessions that gave it almost nothing — and exiting beat holding by $9,031.00.** The thirteen sold
+  for **$11,479.00**; at settlement the same contracts were worth **$2,448.00**. **SPY closed at 724.64, TSLA
+  at 349.02, QQQ at 653.84, NVDA at 132.91 and SPXW at 7246.40.** Eleven of the thirteen settled worthless, so
+  **eleven exits were right by the full proceeds**: TSLA 360C **$1,980.00**, SPXW 7275C **$2,910.00**, SPXW
+  7260C **$1,335.00**, TSLA 357.5C **$990.00**, QQQ 657C **$980.00**, SPY 727C **$726.00**, NVDA 133C
+  **$479.00**, SPXW 7350C **$225.00**, TSLA 355C **$174.00**, QQQ 655C **$153.00**, SPXW 7325C **$100.00**.
+  (Verified: raw/2026-12-09.json)
+
+  **SPY 12-09 719C is the largest miss the page has recorded: exiting cost $1,003.00.** Four contracts bought
+  14:15:52–14:36:19 at **2.10**, **1.76**, **1.59** and **1.50** were scaled out at **3.15**, **3.18**, **3.84**
+  and **2.36** 14:38:13–15:00:34 for **$1,253.00** — a **+$558.00** winner, closed well. SPY then closed at
+  **724.64**, **5.64** above the strike, so the four contracts settled at **$2,256.00**. **The exit was right
+  on every candle it can be judged by and wrong by a thousand dollars at the bell.** SPY 12-09 724C is the
+  session's second miss and a trivial one: **$174.00** taken against **$192.00** at settlement, **-$18.00**.
+  (Verified: raw/2026-12-09.json)
+
+  **Both misses are in-the-money strikes, and both are SPY.** The session's eleven right calls are all
+  worthless settlements and the two misses are the only two strikes that finished in the money — **the page's
+  central property holds again without a single exception**, on the largest sample it has ever taken in one
+  day. Every TSLA, QQQ, NVDA and SPXW same-day strike expired out of the money while SPY
+  closed **5.64** through 719. (Verified: computed over raw/2026-12-09.json)
+
 - **2026-12-07: one same-day strike with a settlement price, and exiting took all of it.** TSLA 12-07 370C,
   **three** contracts, sold at **1.70**, **1.88** and **1.71** 11:37:12–11:47:26 for **$529.00**. TSLA closed at
   **368.07**, **1.93** below the strike, so the calls settled worthless and holding would have returned
@@ -345,6 +368,31 @@ normally carries. Only the settlement price shows the cost.
   **$378.00**. One rule, two opposite outcomes, one day. (Verified: raw/2026-10-16.json)
 
 ## Count so far
+
+**Added 2026-12-09, counting 2026-12-09, cumulative with the 2026-12-07 reading.** The ledger goes to **112
+same-day strikes** with a settlement price, seen on **26** compiled days: the previous reading's **99** plus
+this session's **13**. Exiting beat holding on **85** and cost money on **27**, so the count series reads
+57.1%, 66.7%, 71.8%, 73.2%, 75.0%, 72.0%, 75.9%, 77.6%, 78.9%, 78.4%, 79.2%, 76.5%, 74.7%, 74.7%, 74.5%,
+74.7%, **75.9%** — seventeen readings inside **22.1** points and the last five inside **1.4**. The net is
+**+$45,388.00**, moved **+$9,031.00** by the thirteen new strikes — **the largest single-session move the net
+has ever taken** — while the count rate moved **1.2** of a point. **The page's standing reading survives its
+largest test by a wide margin: the count is the series and the net is noise.**
+(Verified: raw/2026-12-09.json; cumulative with the 2026-12-07 reading)
+
+**Twenty-seven misses, and the in-the-money property still holds without exception.** Eleven of the thirteen
+new strikes settled worthless, so the worthless tail goes to **72 of 72** right by construction; the two that
+finished in the money are both misses, so the in-the-money tail is **13 of 40**, **32.5%**, down from **13 of
+38** and **34.2%**. **No miss has ever sat outside that tail across 112 strikes.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**The three-session drought broke all at once.** 2026-12-04 had **29** exits and no bars, so none could be
+scored; 2026-12-07 gave **one** strike and 2026-12-08 **none**. This session gave **13** — more than the
+previous four sessions combined and **11.6%** of the whole ledger in one day — because it traded same-day
+strikes on five underlyings and had bars for all of them.
+(Verified: raw/2026-12-04.json, raw/2026-12-07.json, raw/2026-12-08.json, raw/2026-12-09.json)
+
+**Superseded below.** The reading that follows was computed through 2026-12-07.
+
 
 **Added 2026-12-07, counting 2026-12-07.** The ledger goes to **99 same-day strikes** with a settlement price,
 seen on **25** compiled days: the 2026-12-03 reading's **98** plus this session's one. Exiting beat holding on

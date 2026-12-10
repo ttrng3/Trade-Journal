@@ -7,6 +7,31 @@ is left after a scalp was not finished.
 
 ## Evidence
 
+- **2026-12-09: the 2026-12-08 carry closed for -$225.00 — 93.9% of basis returned, the best figure the page
+  records, and its second consecutive near-whole recovery.** All **17** contracts and all **five** events
+  closed: **$3,686.00** of basis returned **$3,461.00**, against **87.5%** one session earlier and **24.5%**
+  two. By event — NVDA 12-11 135C **three** contracts **+$404.00**, AMD 12-11 460C **one** **+$95.00**, NVDA
+  12-18 140C **two** **+$120.00**, TSLA 12-31 420C **three** **-$200.00**, TSLA 12-11 380C **eight**
+  **-$644.00**. **Three of the five events are green**, the best event ratio the page has recorded, and the one
+  large loss is the one strike that was dumped **15.6%** below its own floor.
+  See [[mistakes/dump-below-the-ladder]]. (Verified: raw/2026-12-09.json, raw/2026-12-08.json)
+
+  **The carry was not liquidated into the open this time, and it made no difference.** Only **two** strikes and
+  **five** contracts left before 09:45; the rest went at 09:44:26, 10:03:56, 10:43:01 and 14:17:37, the last of
+  them nearly five hours after the bell. The book still returned **93.9%**, and measured against each strike's
+  own best fill of the session it gave up **$65.00** — **1.9%**. **Two sessions running, the exits have not
+  been the problem on this page.** See [[what-ifs/open-bell-liquidation]].
+  (Verified: computed over raw/2026-12-09.json)
+
+  **The new open book is the page's smallest in a month, and the first assembled in the last hour of a session.**
+  **Eight** contracts, **$1,337.00**, **two** events, both at **two** days out: NVDA 12-11 140C **four**
+  (**$576.00**) and TSLA 12-11 365C **four** (**$761.00**). The basis is down **63.7%** from **$3,686.00** and
+  **69.2%** from the record **$4,338.00**. **But seven of the eight contracts were bought at or after 14:00 and
+  five at or after 15:00**, against **15** of **17** bought before noon one session earlier — so the
+  entry-timing restriction this page has proposed would have permitted **$168.00** of the **$1,337.00**, the
+  single contract bought before noon. The one behaviour that improved on 2026-12-08 has fully reversed.
+  (Verified: computed over raw/2026-12-09.json)
+
 - **2026-12-08: the 2026-12-07 carry closed for -$543.20 — 87.5% of basis returned, against 24.5% one session
   earlier, and the page's first carry that came back nearly whole.** All **24** contracts and all **eight**
   events closed: **$4,338.00** of basis returned **$3,794.80**. **Sixteen** of the **24** went before 10:00 and
@@ -265,6 +290,32 @@ is left after a scalp was not finished.
   (Verified: computed over data/fills/2026-10.json)
 
 ## Count so far
+
+**Added 2026-12-09, counting 2026-12-09, cumulative with the 2026-12-08 reading.** **The second consecutive
+near-whole recovery, and the 2–4 day bucket's second improvement running.** The five events carried out of
+2026-12-08 all closed: **2–4 days** goes to **21** closed events, **59** contracts, **6** green,
+**-$5,153.20** (from **18** events, **47** contracts, **4** green, **-$5,008.20**), and **5+ days** to **4**
+events, **14** contracts, **1** green, **-$474.00** (from **2**, **nine**, **0** and **-$394.00**). The **0–1
+DTE** bucket is unmoved at **7** October events over **22** contracts, green on **3**, net **-$984.00**. The
+page in total is **32** closed events, **95** contracts and **-$6,611.20**.
+(Verified: raw/2026-12-08.json, raw/2026-12-09.json; cumulative with the 2026-12-08 reading)
+
+**The session added -$225.00 over 17 contracts, -$13.24 a contract — the mildest carry the page has closed.**
+The 2–4 day bucket's average goes from **-$106.56** to **-$87.34** a contract and its green count from **4** of
+18 to **6** of 21; the 5+ bucket takes its first green event. Against **-$199.17** a contract on 2026-12-04's
+book and **-$22.01** on 2026-12-08's, **the trend across three closings is unambiguous even though the bucket is
+still red overall**. (Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**The open book against the next session is $1,337.00 over eight contracts — the smallest basis since
+2026-11-24 and down 69.2% from the record.** **Two** events, both at **2–4** days, nothing at 0–1 and nothing
+at 5+. **Seven** of the **eight** contracts were bought at or after 14:00 and **five** at or after 15:00, so the
+entry-timing restriction this page proposed would have permitted **$168.00** of the **$1,337.00** — **12.6%**,
+against **93.2%** of the previous book. **The book got smaller and later at the same time**, and the page now
+has two separate things to watch rather than one.
+(Verified: computed over raw/2026-12-09.json)
+
+**Superseded below.** The reading that follows was computed through 2026-12-08.
+
 
 **Added 2026-12-08, counting 2026-12-08.** **The 2–4 day bucket has its best session and the page's open book
 falls for the first time in three.** The eight events carried out of 2026-12-07 all closed: **2–4 days** goes to

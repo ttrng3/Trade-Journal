@@ -12,6 +12,48 @@ premium of the lots it closes.
 
 ## Evidence
 
+- **2026-12-09: 19 instances over 120 contracts for -$8,230.00 — the most instances ever recorded in one
+  session, and 194% of the session's realized loss.** The session realized **-$4,238.00**; the dumped legs
+  account for **-$8,230.00**, so everything else it did made **+$3,992.00**. The previous instance high was
+  **16** on 2026-11-02; the worst dollar session is still 2026-12-04 at **-$10,878.00**. By size: TSLA 12-11
+  380C **15** of 15 open at **0.81**, **15.6%** under **0.96**, **-$941.00**; TSLA 12-09 360C **20** of 20 at
+  **0.99**, **23.8%** under **1.30**, **-$1,530.00**; QQQ 12-09 657C **10** of 10 at **0.98**, **18.3%** under
+  **1.20**, **-$728.00**; SPXW 12-09 7350C **nine** of nine at **0.25**, **50.0%** under **0.50**,
+  **-$690.00**; TSLA 12-09 357.5C **10** of 10 at **0.99**, **26.1%** under **1.34**, **-$683.00**; SPY 12-10
+  730C **four** of four at **0.83**, **52.6%** under **1.75**, **-$430.00**; TSLA 12-31 420C **eight** of eight
+  at **1.31**, **12.1%** under **1.49**, **-$390.00**; TSLA 12-18 390C **five** of five at **1.65**, **17.5%**
+  under **2.00**, **-$360.00**; SPY 12-09 724C **three** of three at **0.58**, **51.3%** under **1.19**,
+  **-$342.00**; SPXW 12-09 7325C **two** of two at **0.50**, **72.2%** under **1.80**, **-$315.00**; QQQ 12-09
+  655C **three** of three at **0.51**, **64.8%** under **1.45**, **-$291.00**; TSLA 12-09 355C **two** of two at
+  **0.87**, **56.9%** under **2.02**, **-$231.00**; then seven smaller — TSLA 12-11 375C (**-$234.00**), SPXW
+  12-09 7275C twice (**-$420.00**, **-$100.00**), SPXW 12-09 7260C twice (**-$310.00**, **-$160.00**), TSLA
+  12-11 380C again (**-$60.00**) and NVDA 12-09 133C (**-$15.00**). **All 19 red, as all 140 have been.**
+  (Verified: computed over raw/2026-12-09.json)
+
+  **Eight of the nineteen fired inside seven minutes, and that cluster is a new shape for this page.** Between
+  14:10:59 and 14:17:47 the session closed **36** contracts across **eight** different strikes for
+  **$3,031.00** of proceeds and **-$3,049.00** of P&L — SPXW 7350C, SPXW 7325C, SPY 724C, SPY 730C, QQQ 655C,
+  TSLA 355C, TSLA 420C and TSLA 390C, in that order, each one a dump by this page's test. Every previous
+  session recorded its dumps spread across hours. **This is the page's first whole-book abandonment inside one
+  decision window**, and it was followed by re-entry rather than by stopping: the session then traded SPXW and
+  SPY same-day calls until the close and the afternoon made **+$3,271.00** of cash.
+  (Verified: computed over raw/2026-12-09.json)
+
+  **Dumps far below the floor are four times as common here as in the whole prior base.** **Seven** of the
+  nineteen sold at **50%** or more below the cheapest contract in the lot, topping out at **72.2%** on SPXW
+  12-09 7325C — **36.8%** of the session's instances, against **11** of **121** (**9.1%**) across every earlier
+  compiled day. The prior base does hold worse single readings, up to **99.2%**, so the severity is not new; the
+  frequency is. These are not slippage on a block exit, they are positions abandoned after the premium had
+  already gone: **six** of the seven are same-day expiry and **five** were first bought at or after 12:00.
+  See [[rules/spx-after-1200]] and [[mistakes/deep-ladder]].
+  (Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+  **Carried lots are a small part of this one: 2 of the 19 instances, 23 contracts, -$1,331.00.** TSLA 12-11
+  380C's 15-contract dump closed **eight** carried contracts (**-$644.00** of its **-$941.00**) and TSLA 12-31
+  420C's closed **three** (**-$200.00** of **-$390.00**). The other **17** instances, **97** contracts and
+  **-$6,899.00**, were built and abandoned inside the session — **83.8%** of the session's dump total, against
+  **58.4%** carried one session earlier. (Verified: computed over raw/2026-12-09.json)
+
 - **2026-12-08: five instances over 30 contracts for -$913.00, and the whole of the session's realized loss and
   then some.** The session realized **-$182.00**; the dumped legs account for **-$913.00**, so everything else
   it did made **+$731.00**. By event: NVDA 12-11 140C **seven** of seven open at **1.50**, **9.1%** under its
@@ -329,6 +371,26 @@ premium of the lots it closes.
   the floor of the ladder is what this page measures. See [[days/2026-11-12]]. (Verified: raw/2026-11-12.json)
 
 ## Count so far
+
+**Added 2026-12-09, counting 2026-12-09.** The session adds **19** instances over **120** contracts for
+**-$8,230.00**, taking the page to **140** instances, **781** contracts and **-$45,954.00** across **45**
+compiled days, from **121**, **661** and **-$37,724.00**. **It is the page's worst single session by instance
+count and its second worst by dollars**, after 2026-12-04's **-$10,878.00**, and the page is still **140 of 140
+red**: a green dumped leg has never been recorded.
+(Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**Carried-lot split: 16 of the 140.** Instances whose closed lots include a lot carried in from an earlier
+session are **16** — **83** contracts, **-$6,868.00** — and ladders built and dumped inside one session are
+**124** instances, **698** contracts and **-$39,086.00**. The single-session figure is **85.1%** of the total,
+within a fifth of a point of the **85.3%** the previous reading recorded, so one extreme session has not changed
+what this page is mostly about. (Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**Seen on 24 of the 30 sessions with fills.** The six with none are unchanged — 2026-10-21, 2026-10-26,
+2026-11-12, 2026-11-23, 2026-12-01 and 2026-12-03 — so a fifth consecutive session has fired.
+(Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**Superseded below.** The reading that follows was computed through 2026-12-08.
+
 
 **Added 2026-12-08, counting 2026-12-08.** The session adds **5** instances over **30** contracts for
 **-$913.00**, taking the page to **121** instances, **661** contracts and **-$37,724.00** across **44** compiled

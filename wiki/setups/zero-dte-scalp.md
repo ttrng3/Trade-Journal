@@ -6,6 +6,30 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Evidence
 
+- **2026-12-09: thirteen same-day strikes, 98 contracts, five green, -$3,609.00 — the page's heaviest
+  expiry-day book and its second-worst session.** After two consecutive sessions of a single strike under five
+  contracts, the session traded same-day calls on SPXW, SPY, TSLA, QQQ and NVDA. By result: SPY 719C
+  **+$558.00**, SPXW 7275C **+$455.00**, SPY 727C **+$101.00**, NVDA 133C **+$72.00**, SPXW 7260C **+$15.00**,
+  TSLA 355C **-$231.00**, QQQ 655C **-$291.00**, SPXW 7325C **-$315.00**, SPY 724C **-$342.00**, TSLA 357.5C
+  **-$683.00**, SPXW 7350C **-$690.00**, QQQ 657C **-$728.00**, TSLA 360C **-$1,530.00**. Only 2026-12-04's
+  **-$8,620.00** is worse. (Verified: computed over raw/2026-12-09.json)
+
+  **The split is depth again, and it accounts for the whole book.** Four of the thirteen reached six or more
+  open (TSLA 360C **20**, TSLA 357.5C **10**, QQQ 657C **10**, SPXW 7350C **nine**) and together lost
+  **-$3,631.00** — **more than the whole same-day book**, so the other nine strikes made **+$22.00** between
+  them. See [[mistakes/deep-ladder]]. (Verified: computed over raw/2026-12-09.json)
+
+  **QQQ had its worst same-day session of the ten it has traded, and its first at ten contracts deep.** QQQ
+  12-09 657C took ten single-contract buys 10:55:57–11:56:59 from **2.15** to **1.20** and was dumped at
+  **0.98** for **-$728.00**; QQQ 12-09 655C added **-$291.00**. **QQQ cash of -$1,019.00 is the worst of its
+  ten compiled sessions bar 2026-11-13's -$1,882.00**, and every prior QQQ session stayed at one to three
+  strikes and well under six open. (Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+  **Every one of the thirteen has a settlement price, and eleven settled worthless.** The exits returned
+  **$11,479.00** against **$2,448.00** at settlement, so exiting beat holding by **$9,031.00** overall — but
+  SPY 12-09 719C gave up **$1,003.00** by exiting, the largest miss the settlement ledger records.
+  See [[what-ifs/exit-before-the-close]]. (Verified: raw/2026-12-09.json)
+
 - **2026-12-08: one same-day strike, four contracts, green, +$109.00 — the page's third-lightest expiry-day book
   and its second in a row under five contracts.** SPY 12-08 723C was bought **four** times 10:03:26–10:15:26 at
   **1.63**, **1.60**, **1.44** and **1.28** and sold **four** times 10:18:59–10:19:41 at **1.71**, **1.81** and
@@ -365,6 +389,29 @@ decided by entry timing and by how many times a losing strike is re-entered.
   offer no comparison yet. (Verified: raw/2026-10-07.json)
 
 ## Count so far
+
+**Added 2026-12-09, counting 2026-12-09.** Same-day strikes bought and sold in equal size stand at **121
+strikes, 959 contracts, 67 green, -$14,143.00**, seen on **29** of **45** compiled days. The session adds
+**13** strikes and **98** contracts for **-$3,609.00**, **five** green, and the green rate goes **57.4% →
+55.4%**, its lowest reading bar the page's first and its eighteenth overall: 52.0%, 58.3%, 60.5%, 63.4%, 66.7%, 58.5%,
+55.7%, 58.2%, 58.6%, 57.9%, 57.5%, 58.1%, 60.0%, 59.8%, 56.6%, 57.0%, 57.4%, **55.4%**.
+(Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**Two improving sessions were undone in one, and then some.** The net goes **-$10,534.00 → -$14,143.00**, past
+the **-$10,643.00** low the 2026-12-04 session set, so **the page is now at its worst level ever**. The
+**$166.00** recovered over the previous two sessions was erased **21.7×** over. The honest reading the previous
+entry gave — that the net moves one way fast and the other slowly — has been confirmed in the direction nobody
+wanted. (Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**The depth split remains the page's finding and this session is its strongest evidence yet.** Deep same-day is
+**50** strikes, **32.0%** green, **-$17,657.00**, from **45**, **33.3%** and **-$14,481.00** — the first move
+in three sessions, and **all five new deep strikes across the whole journal landed in this corner**; shallow
+same-day **71** strikes, **71.8%** green, **+$3,514.00**, from **63**, **74.6%** and **+$3,947.00**.
+**Sixteen of the 45 compiled days have no same-day entry at all.** See [[mistakes/deep-ladder]].
+(Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**Superseded below.** The reading that follows was computed through 2026-12-08.
+
 
 **Added 2026-12-08, counting 2026-12-08.** Same-day strikes bought and sold in equal size stand at **108
 strikes, 861 contracts, 62 green, -$10,534.00**, seen on **28** of **44** compiled days. The session adds

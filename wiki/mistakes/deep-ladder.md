@@ -14,6 +14,27 @@ more than the exit does.
 
 ## Evidence
 
+- **2026-12-09: the deep ladder returns at record depth — five strikes, 67 contracts, one green,
+  -$3,176.00, and a 20-contract ladder that ties the deepest the journal records.** After a session that added
+  none at all, **five** of the **18** strikes bought and sold in equal size reached six or more open. By depth:
+  TSLA 12-09 360C **20** open, **-$1,530.00**; TSLA 12-09 357.5C **10**, **-$683.00**; QQQ 12-09 657C **10**,
+  **-$728.00**; SPXW 12-09 7350C **nine**, **-$690.00**; SPXW 12-09 7275C **eight**, **+$455.00**. **All five
+  are same-day expiry**, and the one green is the strike that was unwound in ten fills rather than one.
+  (Verified: computed over raw/2026-12-09.json)
+
+  **The TSLA 12-09 360C ladder is the page's cleanest single exhibit.** Twenty single-contract buys
+  09:43:23–11:21:27 walked the price from **2.65** to **1.30** with no sell at any point in one hour
+  thirty-eight minutes, and the whole position left at **0.99** at 11:32:23. The strike never sold a contract
+  while it was being built, so the depth is not an artefact of turnover: it is twenty decisions to add.
+  It ties 2026-12-04's **20** for the deepest ladder recorded. (Verified: raw/2026-12-09.json)
+
+  **The shallow band lost money on a session that added to it, for the first time.** The **13** shallow strikes
+  this session added **53** contracts and **-$470.00**, taking the band's net down from **+$9,881.00** to
+  **+$9,411.00**. Every prior reading had the shallow band gaining whenever it grew; six of the thirteen were
+  green. The band is still **+$79.08** a strike against **-$261.25** at six or deeper, so the page's finding
+  stands — but it is no longer true that shallow is safe, only that it is cheaper.
+  (Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
 - **2026-12-08: no deep strike at all, the first session since 2026-12-03 to add none, and the shallow four made
   +$493.00.** The session closed **four** strikes in equal size and the deepest reached **five** open: AAPL
   12-09 350C (**+$396.00**, five deep), AAPL 12-11 352.5C (**-$17.00**, five), SPY 12-08 723C (**+$109.00**,
@@ -139,6 +160,29 @@ more than the exit does.
   (Verified: raw/2026-11-25.json)
 
 ## Count so far
+
+**Added 2026-12-09, computed over every compiled raw day.** Across **45** compiled days and **188** strikes
+bought and sold in equal size:
+
+- **Five or fewer: 119 strikes, 91 green (76.5%), +$9,411.00**, averaging **+$79.08** a strike.
+- **Six exactly: 16 strikes, 6 green (37.5%), -$643.00**, averaging **-$40.19** — untouched for a seventh session.
+- **Seven or more: 53 strikes, 21 green (39.6%), -$17,383.00**, averaging **-$327.98**.
+
+Everything **six or deeper** is **69** strikes and **-$18,026.00**, from **64** and **-$14,850.00**: **the
+first movement at depth in three readings, and it is the largest single-session move the band has taken since
+2026-12-04**. The shallow band grew by **13** strikes and *fell* by **$470.00**, so both bands lost on the same
+session. (Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**The depth-by-tenor split holds, and the damage is all in one corner.** Deep and same-day is **50** strikes,
+**32.0%** green, **-$17,657.00**, from **45**, **33.3%** and **-$14,481.00** — **all five new deep strikes
+landed here**; deep and later-dated **19** strikes, **57.9%** green, **-$369.00** (unmoved for a third
+session); shallow and same-day **71** strikes, **71.8%** green, **+$3,514.00**, from **63**, **74.6%** and
+**+$3,947.00**; shallow and later-dated **48** strikes, **83.3%** green, **+$5,897.00**, from **43**, **88.4%**
+and **+$5,934.00**. **Deep-and-same-day now holds 97.9% of the page's entire loss.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-09)
+
+**Superseded below.** The reading that follows was computed through 2026-12-08.
+
 
 **Added 2026-12-08, computed over every compiled raw day.** Across **44** compiled days and **170** strikes
 bought and sold in equal size:
