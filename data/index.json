@@ -1,6 +1,6 @@
 {
- "generatedUtc": "2026-12-09T04:08:42Z",
- "snapshotAt": "2026-12-09T04:08:42.240Z",
+ "generatedUtc": "2026-12-10T04:09:17Z",
+ "snapshotAt": "2026-12-10T04:09:17.608Z",
  "shards": [
   "2020-12",
   "2021-01",
@@ -313,16 +313,25 @@
   },
   {
    "id": "2026-12",
-   "fills": 674,
-   "bytes": 192551
+   "fills": 858,
+   "bytes": 245112
   }
  ],
- "totalFills": 27242,
+ "totalFills": 27426,
  "notes": {},
  "meta": {
   "feeC": 0,
   "feeS": 0,
   "imports": [
+   {
+    "at": "2026-12-10T04:09:17.490Z",
+    "dup": 3,
+    "first": "2026-12-08T12:11:23",
+    "fresh": 184,
+    "last": "2026-12-09T16:00:34",
+    "name": "Webull_Orders_Records_Options copy 13.csv",
+    "seen": 187
+   },
    {
     "at": "2026-12-09T04:08:42.065Z",
     "dup": 75,
@@ -701,7 +710,7 @@
    "Reversal",
    "Scalp"
   ],
-  "snapshotAt": "2026-12-09T04:08:42.240Z"
+  "snapshotAt": "2026-12-10T04:09:17.608Z"
  },
  "pages": "https://ttrng3.github.io/Trade-Journal/",
  "repo": "https://github.com/ttrng3/Trade-Journal"
