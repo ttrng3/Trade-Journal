@@ -14,6 +14,33 @@ more than the exit does.
 
 ## Evidence
 
+- **2026-12-10: three deep strikes, 24 contracts, none green, -$2,860.00 — and two nine-deep ladders built
+  from nothing in one session.** Of the **ten** strikes bought and sold in equal size, **three** reached six or
+  more open: SPXW 12-10 7310C **nine**, **-$2,000.00**; SPXW 12-10 7300C **nine**, **-$635.00**; NVDA 12-11
+  135C **six**, **-$225.00**. **The two nine-deep ladders are the first pair of equally deep ladders the page
+  has recorded in a single session**, and unlike 2026-12-09's record depth neither carried a contract in: both
+  were assembled and abandoned inside the hour the session lasted.
+  (Verified: computed over raw/2026-12-10.json)
+
+  **The SPXW 7310C ladder is the fastest the page holds.** **Nine** single-contract buys ran 09:57:08 to
+  10:01:21 — **four minutes thirteen seconds**, a buy every **32** seconds — walking **4.40** to **2.65** with
+  no sell at any point, and the whole position left at **1.35** at 10:02:42. 2026-12-09's twenty-deep TSLA
+  ladder took one hour thirty-eight minutes to build; this one took four minutes. **Depth is not a function of
+  how long a session runs.** (Verified: raw/2026-12-10.json)
+
+  **The shallow band lost money for a second consecutive session, which is now a pattern rather than a first.**
+  The **seven** shallow strikes added **26** contracts and **-$825.00**, taking the band's net from
+  **+$9,411.00** to **+$8,586.00** — a larger fall than 2026-12-09's **-$470.00**, and **one** of the seven was
+  green against six of thirteen. The band's average is down to **+$68.14** a strike from **+$79.08**, against
+  **-$290.08** at six or deeper. **The page's finding still holds in rank order, and the shallow band has now
+  given back $1,295.00 across two sessions.**
+  (Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+- **2026-12-10 also puts a later-dated strike back in the deep band, the first in three sessions.** NVDA 12-11
+  135C reached **six** open — **six** single-contract buys 09:37:42–09:49:46 from **1.45** to **1.10** — and
+  lost **-$225.00**. The later-dated deep band had been frozen at **19** strikes and **-$369.00** since
+  2026-12-07. (Verified: raw/2026-12-10.json)
+
 - **2026-12-09: the deep ladder returns at record depth — five strikes, 67 contracts, one green,
   -$3,176.00, and a 20-contract ladder that ties the deepest the journal records.** After a session that added
   none at all, **five** of the **18** strikes bought and sold in equal size reached six or more open. By depth:
@@ -160,6 +187,30 @@ more than the exit does.
   (Verified: raw/2026-11-25.json)
 
 ## Count so far
+
+**Added 2026-12-10, computed over every compiled raw day.** Across **46** compiled days and **198** strikes
+bought and sold in equal size:
+
+- **Five or fewer: 126 strikes, 92 green (73.0%), +$8,586.00**, averaging **+$68.14** a strike.
+- **Six exactly: 17 strikes, 6 green (35.3%), -$868.00**, averaging **-$51.06** — its first move in eight sessions.
+- **Seven or more: 55 strikes, 21 green (38.2%), -$20,018.00**, averaging **-$363.96**.
+
+Everything **six or deeper** is **72** strikes and **-$20,886.00**, from **69** and **-$18,026.00**: **a second
+consecutive session of movement at depth**, and the **-$2,860.00** added is the band's second-largest
+single-session loss after 2026-12-04. The shallow band grew by **seven** strikes and *fell* by **$825.00**, so
+**both bands have now lost on two consecutive sessions**. (Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**The depth-by-tenor split holds and the one corner keeps taking the money.** Deep and same-day is **52**
+strikes, **30.8%** green, **-$20,292.00**, from **50**, **32.0%** and **-$17,657.00** — **both new nine-deep
+ladders landed here**; deep and later-dated **20** strikes, **55.0%** green, **-$594.00**, from **19**,
+**57.9%** and **-$369.00**, its first movement in three sessions; shallow and same-day **73** strikes,
+**69.9%** green, **+$3,077.00**, from **71**, **71.8%** and **+$3,514.00**; shallow and later-dated **53**
+strikes, **77.4%** green, **+$5,509.00**, from **48**, **83.3%** and **+$5,897.00**. **Deep-and-same-day holds
+97.2% of the page's entire loss**, and **every one of the four buckets lost money this session** — the first
+reading in which that is true. (Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**Superseded below.** The reading that follows was computed through 2026-12-09.
+
 
 **Added 2026-12-09, computed over every compiled raw day.** Across **45** compiled days and **188** strikes
 bought and sold in equal size:

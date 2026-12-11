@@ -6,6 +6,25 @@ for a while, so the result turns on the move rather than on entry timing within 
 
 ## Evidence
 
+- **2026-12-10: six later-dated strikes, 23 contracts, one green, -$613.00 — the side's second-worst session
+  ever, after 2026-11-13's -$1,925.00, and it still lost a fifth of what the same-day book did.** The green one is TSLA 12-18 380C,
+  **+$180.00**: two contracts at **2.65** and **2.55** 09:30:00–09:31:42, both out at **3.50** at 09:48:23,
+  eight days to expiry and eighteen minutes held — **the session's first trade and its best per-contract
+  result**. The five red are NVDA 12-18 145C (**-$227.00**), SPY 12-11 724C (**-$158.00**), NVDA 12-11 130C
+  (**-$150.00**), NVDA 12-11 135C (**-$225.00**) and SPY 12-11 730C (**-$33.00**).
+  (Verified: computed over raw/2026-12-10.json)
+
+  **Five of the six were dumped, which is what separates this session from the side's usual shape.** Every
+  strike except TSLA 12-18 380C ended in a single fill below its own cheapest lot, four of them inside 32
+  seconds at 10:06:12–10:10:28. **The later-dated book was traded like the same-day one** — laddered down and
+  abandoned within the hour — rather than carried, and the one strike that was held to a target is the one that
+  made money. See [[mistakes/dump-below-the-ladder]]. (Verified: computed over raw/2026-12-10.json)
+
+  **A later-dated strike reached six deep for the first time in three sessions.** NVDA 12-11 135C was built
+  **six** times 09:37:42–09:49:46 from **1.45** to **1.10**, sold one at **1.51** and dumped the other five at
+  **0.80**. The later-dated deep band had been frozen at **19** strikes since 2026-12-07.
+  See [[mistakes/deep-ladder]]. (Verified: raw/2026-12-10.json)
+
 - **2026-12-09: five later-dated strikes closed for -$37.00, and the side held flat through the journal's
   second-worst session.** **22** contracts, **two** green: SPY 12-11 730C **+$902.00**, AAPL 12-11 352.5C
   **+$35.00**, TSLA 12-11 375C **-$234.00**, TSLA 12-18 390C **-$360.00**, SPY 12-10 730C **-$380.00**. The
@@ -307,6 +326,29 @@ for a while, so the result turns on the move rather than on entry timing within 
   (Verified: computed over raw/2026-10-07…2026-10-09)
 
 ## Count so far
+
+**Added 2026-12-10, counting 2026-12-10.** The intraday later-dated book goes to **73 strikes, 463 contracts,
+52 green, +$4,915.00**. The **six** new strikes add **23** contracts and **-$613.00** — **the side's second-largest
+single-session loss, after 2026-11-13's -$1,925.00** — and the green rate goes **76.1% → 71.2%**, a new low for the series,
+on **one** green and **five** red.
+(Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**The tenor spread is at a record $22,130.00, and for the first time in three readings both sides of it
+lost.** Later-dated intraday **+$4,915.00** against same-day **-$17,215.00**, out from **$19,671.00** at the
+2026-12-09 reading — **a widening of $2,459.00**, of which the same-day book is **$3,072.00** and this side
+gave back **$613.00**. **The spread is widening because the same-day book is falling faster, not because this
+side is working.** See [[setups/zero-dte-scalp]]. (Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**Depth still favours this side of the book, and its deep half has moved for the first time in three
+sessions.** Later-dated strikes at six or deeper are **20** strikes, **55.0%** green, **-$594.00**, from
+**19**, **57.9%** and **-$369.00**; shallow and later-dated is **53** strikes, **77.4%** green,
+**+$5,509.00**, from **48**, **83.3%** and **+$5,897.00**. Five of this session's six strikes were shallow,
+peaking at **five**, **four**, **three**, **two** and **two**, and the sixth reached **six**. **Both halves
+lost, and the shallow half has now lost on two consecutive sessions.** See [[mistakes/deep-ladder]].
+(Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**Superseded below.** The reading that follows was computed through 2026-12-09.
+
 
 **Added 2026-12-09, counting 2026-12-09.** The intraday later-dated book goes to **67 strikes, 440 contracts,
 51 green, +$5,528.00**. The **five** new strikes add **22** contracts and **-$37.00** — the side is

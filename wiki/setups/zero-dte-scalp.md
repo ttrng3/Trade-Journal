@@ -6,6 +6,25 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Evidence
 
+- **2026-12-10: four same-day strikes, 33 contracts, none green, -$3,072.00 — 84.7% of the session's loss on
+  46.6% of its fills.** The strikes were SPXW 12-10 7310C (**nine** contracts, **-$2,000.00**), SPXW 12-10
+  7300C (**15**, **-$635.00**), SPXW 12-10 7270C (**three**, **-$295.00**) and SPY 12-10 725C (**six**,
+  **-$142.00**). **A clean sweep of red is only the page's second** — after 2026-11-13's four strikes and
+  **-$1,003.00** — and this one is three times its size. (Verified: computed over raw/2026-12-10.json)
+
+  **Re-entry is the mechanism, and here it is visible as a chain down the strikes.** The three SPX strikes were
+  opened in descending order, each after the previous was abandoned: 7310C 09:57:08, dumped 10:02:42; 7300C
+  opened **sixteen seconds** later, dumped at 10:18:25, added to twice more and dumped again at 10:30:40;
+  7270C opened 48 seconds after that first 7300C dump and sold at 10:31:04. **The session did not re-enter the
+  same strike so much as walk the ladder down to the next one** — three attempts at one trade, all of them in
+  calls while SPX fell to **7034.20**. See [[mistakes/dump-below-the-ladder]].
+  (Verified: raw/2026-12-10.json)
+
+  **Every same-day exit was right and the book still lost -$3,072.00.** All four strikes settled worthless, so
+  the **$4,039.00** taken for them beat holding by the whole of it. **The loss is entirely in what the entries
+  cost — $7,111.00 of premium for contracts that were always going to be worth nothing.** See
+  [[what-ifs/exit-before-the-close]]. (Verified: raw/2026-12-10.json)
+
 - **2026-12-09: thirteen same-day strikes, 98 contracts, five green, -$3,609.00 — the page's heaviest
   expiry-day book and its second-worst session.** After two consecutive sessions of a single strike under five
   contracts, the session traded same-day calls on SPXW, SPY, TSLA, QQQ and NVDA. By result: SPY 719C
@@ -389,6 +408,29 @@ decided by entry timing and by how many times a losing strike is re-entered.
   offer no comparison yet. (Verified: raw/2026-10-07.json)
 
 ## Count so far
+
+**Added 2026-12-10, counting 2026-12-10.** Same-day strikes bought and sold in equal size stand at **125
+strikes, 992 contracts, 67 green, -$17,215.00**, seen on **30** of **46** compiled days. The session adds
+**four** strikes and **33** contracts for **-$3,072.00**, **none** green, and the green rate goes **55.4% →
+53.6%**, its lowest reading bar the page's first and its nineteenth overall: 52.0%, 58.3%, 60.5%, 63.4%, 66.7%,
+58.5%, 55.7%, 58.2%, 58.6%, 57.9%, 57.5%, 58.1%, 60.0%, 59.8%, 56.6%, 57.0%, 57.4%, 55.4%, **53.6%**.
+(Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**The net has set a new worst level for a second consecutive session.** It goes **-$14,143.00 →
+-$17,215.00**, and the two sessions together have taken **-$6,681.00** out of this side of the book, though
+2026-12-04 remains the worst single session at **-$8,620.00**. **Two sessions, both all-call, both
+into falling markets, are now 38.8% of everything this page has lost.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**The depth split remains the page's finding and all four of this session's strikes sit on the wrong side of
+it.** Deep same-day is **52** strikes, **30.8%** green, **-$20,292.00**, from **50**, **32.0%** and
+**-$17,657.00** — **both new deep strikes are the session's two nine-deep SPX ladders**; shallow same-day **73**
+strikes, **69.9%** green, **+$3,077.00**, from **71**, **71.8%** and **+$3,514.00**, **the shallow band's
+second consecutive loss**. **Sixteen of the 46 compiled days have no same-day entry at all.** See
+[[mistakes/deep-ladder]]. (Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**Superseded below.** The reading that follows was computed through 2026-12-09.
+
 
 **Added 2026-12-09, counting 2026-12-09.** Same-day strikes bought and sold in equal size stand at **121
 strikes, 959 contracts, 67 green, -$14,143.00**, seen on **29** of **45** compiled days. The session adds

@@ -7,6 +7,27 @@ is left after a scalp was not finished.
 
 ## Evidence
 
+- **2026-12-10: the 2026-12-09 carry closed for -$262.00 — 80.4% of basis returned, and the book that
+  replaced it is empty.** Both **events** and all **eight** contracts closed: **$1,337.00** of basis returned
+  **$1,075.00**, against **93.9%** one session earlier and **87.5%** before that, so **the run of improving
+  recoveries has broken at two**. The two events split sharply: TSLA 12-11 365C returned **$915.00** on
+  **$761.00**, **120.2%** and **+$154.00** — the 2–4 day bucket's **seventh** green event in **23** — while NVDA 12-11 140C returned **$160.00** on **$576.00**, **27.8%** and **-$416.00**, **the
+  worst recovery any event on this page has produced**.
+  (Verified: raw/2026-12-09.json, raw/2026-12-10.json)
+
+  **The two events were handled in opposite ways and the results follow the handling, not the underlying.**
+  The TSLA four were scaled out in four fills 09:40:43–09:41:04 at **2.27**, **2.27**, **2.28** and **2.33**,
+  part of a seven-fill unwind that ran to **2.56**; the NVDA four were sold with four contracts bought that
+  morning in **one** fill of eight at **0.40** at 09:35:06, **23.1%** under the cheapest lot in it. **The
+  carried leg that was sold piece by piece made money and the one that left in a block lost 72.2% of its
+  basis.** See [[mistakes/dump-below-the-ladder]]. (Verified: raw/2026-12-10.json)
+
+  **The open book against the next session is nothing — zero contracts, $0.00 — for the first time since
+  2026-12-02.** The session closed a carried book and opened none, so the entry-timing restriction this page
+  proposed has nothing to permit or block, and the basis series over five closings reads **$4,749.00**,
+  **$4,338.00**, **$3,686.00**, **$1,337.00**, **$0.00**. **This page's subject has, for now, stopped
+  happening.** (Verified: computed over raw/2026-12-04…raw/2026-12-10)
+
 - **2026-12-09: the 2026-12-08 carry closed for -$225.00 — 93.9% of basis returned, the best figure the page
   records, and its second consecutive near-whole recovery.** All **17** contracts and all **five** events
   closed: **$3,686.00** of basis returned **$3,461.00**, against **87.5%** one session earlier and **24.5%**
@@ -290,6 +311,31 @@ is left after a scalp was not finished.
   (Verified: computed over data/fills/2026-10.json)
 
 ## Count so far
+
+**Added 2026-12-10, counting 2026-12-10, cumulative with the 2026-12-09 reading.** The two events carried out
+of 2026-12-09 both closed: **2–4 days** goes to **23** closed events, **67** contracts, **7** green,
+**-$5,415.20** (from **21** events, **59** contracts, **6** green, **-$5,153.20**). The **0–1 DTE** bucket is
+unmoved at **7** October events over **22** contracts, green on **3**, net **-$984.00**, and **5+ days** is
+unmoved at **4** events, **14** contracts, **1** green, **-$474.00**. The page in total is **34** closed
+events, **103** contracts and **-$6,873.20**.
+(Verified: raw/2026-12-09.json, raw/2026-12-10.json; cumulative with the 2026-12-09 reading)
+
+**The session added -$262.00 over eight contracts, -$32.75 a contract — the page's third-mildest closing.**
+The 2–4 day bucket's average goes from **-$87.34** to **-$80.82** a contract and its green count from **6** of
+21 to **7** of 23. Against **-$199.17** a contract on 2026-12-04's book, **-$22.01** on 2026-12-08's and
+**-$13.24** on 2026-12-09's, **the three-session improvement has reversed by one step**, and the four
+closings the page can score per contract now read **-$199.17**, **-$22.01**, **-$13.24** and **-$32.75**.
+(Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**The open book against the next session is $0.00 over zero contracts, and that is the reading that matters
+more than the averages.** Nothing was carried out of 2026-12-10 — no event at 0–1 days, none at 2–4, none at
+5+ — the first empty book since 2026-12-02 and the end of a run of **four** consecutive sessions that carried
+something — 2026-12-04, 2026-12-07, 2026-12-08 and 2026-12-09. **The page should be re-read in a week rather than extended: on this evidence the behaviour has
+stopped, and one empty session is not proof that it has.**
+(Verified: computed over raw/2026-12-01…raw/2026-12-10)
+
+**Superseded below.** The reading that follows was computed through 2026-12-09.
+
 
 **Added 2026-12-09, counting 2026-12-09, cumulative with the 2026-12-08 reading.** **The second consecutive
 near-whole recovery, and the 2–4 day bucket's second improvement running.** The five events carried out of

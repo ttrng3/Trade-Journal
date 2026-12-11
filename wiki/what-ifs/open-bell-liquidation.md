@@ -11,6 +11,30 @@ would have returned at that strike's own best fill of the session.
 
 ## Evidence
 
+- **2026-12-10: the carried book did go out into the open bell — all eight contracts before 09:42 — but the
+  session was not a gap-up, so it is recorded and not scored.** Both carried strikes left early: NVDA 12-11
+  140C's four went inside a single eight-contract fill at **0.40** at 09:35:06, and TSLA 12-11 365C's four at
+  **2.27**, **2.27**, **2.28** and **2.33** 09:40:43–09:41:04. **The precondition fails on direction**: SPY
+  opened near its prior close of **724.64** and fell to **703.42**, and NVDA came in under its **132.91**
+  close. Only TSLA gapped up, from **349.02** to the **356.47** it traded at the first carried exit.
+  (Verified: raw/2026-12-09.json, raw/2026-12-10.json)
+
+  **The measure that does resolve returns $109.00 on $1,075.00 — 10.1%, five times the worst rate the page had
+  recorded.** Against each strike's own best fill of the session, the carried eight would have returned
+  **$1,184.00**. All of the shortfall is TSLA: its four left at an average **2.29** while the same strike
+  filled at **2.56** at 09:46:23, five minutes later — **$109.00** given up. NVDA gave up **$0.00**, for the
+  blunt reason that its single fill of the morning was the only price it traded. The two previous resolving
+  readings were **1.9%** and **1.0%**. (Verified: computed over raw/2026-12-10.json)
+
+  **Five consecutive recorded-but-unscored sessions, and this one fails the precondition for a new reason.**
+  2026-11-24 and 2026-12-07 were excluded for no spread between fills, 2026-12-08 for that and missing bars,
+  2026-12-09 because the book was not liquidated into the open at all — and this session liquidated it on time,
+  with bars present and a spread to measure, into a market that was **falling**. **The page has now been
+  unable to score a session since 2026-12-01 for four different reasons, which is the strongest argument yet
+  that the gap-up condition is too narrow to be worth a page.**
+  (Verified: computed over raw/2026-11-24.json, raw/2026-12-07.json, raw/2026-12-08.json, raw/2026-12-09.json,
+  raw/2026-12-10.json)
+
 - **2026-12-09: the carried book was not liquidated into the open, so the pattern this page tracks did not
   occur — and that is the finding.** The session had **17** carried contracts across **five** strikes to sell
   and bars were present, the first time both conditions have held since the page was written. Only **two**
@@ -137,6 +161,29 @@ would have returned at that strike's own best fill of the session.
   (Verified: raw/2026-11-23.json)
 
 ## Count so far
+
+**Added 2026-12-10.** Still **two** scorable sessions. 2026-12-10 liquidated its whole carried book — **eight**
+contracts across **two** strikes, all before 09:42 — with bars present and a measurable spread, and is recorded
+above but **not scored**: the session fell rather than gapped up, so the precondition the page is built on did
+not apply. The measure that does resolve returns **$109.00** on **$1,075.00** (**10.1%**) across two strikes,
+**the worst rate the resolving measure has produced**, against **1.9%** and **1.0%**. The scored measure
+therefore stands unchanged at **6** strikes, **24** contracts, **20** fills, **$19,697.00** against
+**$23,398.00**, **$3,701.00** and **15.8%**.
+(Verified: raw/2026-12-10.json; cumulative with the 2026-12-09 reading)
+
+**Five consecutive sessions recorded and none scorable, for four different reasons, and the page should be
+retired or rewritten at the Friday tune.** The previous reading asked whether the page was measuring something
+that no longer happens or measuring it wrongly. This session answers it: **the behaviour happened, on time,
+with everything needed to measure it — and the page still could not score it, because it also requires the
+market to have gapped up.** The resolving measure works on every session with a carried book and a spread; the
+gap-up condition is what keeps failing. **The recommendation is to drop the gap-up precondition and score the
+give-up against each strike's own best fill on any session that liquidates a carried book early** — which would
+have scored this session — one of the last five — instead of none. Proposal only; Ty decides.
+(Verified: computed over raw/2026-11-24.json, raw/2026-12-07.json, raw/2026-12-08.json, raw/2026-12-09.json,
+raw/2026-12-10.json)
+
+**Superseded below.** The reading that follows was computed through 2026-12-09.
+
 
 **Added 2026-12-09.** Still **two** scorable sessions. 2026-12-09 had a carried book, had bars, and **did not
 liquidate it into the open**: two of five strikes and five of 17 contracts left before 09:45 and the last went

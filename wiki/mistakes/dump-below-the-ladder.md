@@ -12,6 +12,37 @@ premium of the lots it closes.
 
 ## Evidence
 
+- **2026-12-10: 12 instances over 57 contracts for -$4,570.00 — 126% of the session's realized loss, and
+  eleven of the twelve strikes traded ended in one.** The session realized **-$3,626.00**; the dumped legs account for
+  **-$4,570.00**, so everything else it did made **+$944.00**. **That share of a session's book — 91.7% — is the
+  highest the page records**, against **81.8%** on 2026-10-07 and **64.0%** (sixteen of twenty-five strikes)
+  on 2026-12-09. By size: SPXW
+  12-10 7310C **nine** of nine at **1.35**, **49.1%** under **2.65**, **-$2,000.00**; SPXW 12-10 7300C **nine**
+  of nine at **1.05**, **19.2%** under **1.30**, **-$525.00**, then **four** of four at **0.70**, **26.3%**
+  under **0.95**, **-$130.00**; NVDA 12-11 140C **eight** of eight at **0.40**, **23.1%** under **0.52**,
+  **-$491.00**; SPXW 12-10 7270C **three** of three at **1.35**, **38.6%** under **2.20**, **-$295.00**; NVDA
+  12-11 135C **five** of five at **0.80**, **27.3%** under **1.10**, **-$231.00**; NVDA 12-18 145C **five** of
+  five at **1.07**, **22.5%** under **1.38**, **-$227.00**; SPY 12-10 725C **three** of three at **0.64**,
+  **47.5%** under **1.22**, **-$225.00**; SPY 12-11 724C **three** of three at **1.14**, **29.6%** under
+  **1.62**, **-$158.00**; NVDA 12-11 130C **four** of four at **1.96**, **10.9%** under **2.20**,
+  **-$150.00**; TSLA 12-11 365C **two** of two at **1.26**, **17.6%** under **1.53**, **-$82.00**; SPY 12-11
+  730C **two** of two at **0.72**, **8.9%** under **0.79**, **-$56.00**. **All 12 red, as all 152 have been.**
+  (Verified: computed over raw/2026-12-10.json)
+
+  **The session's three SPX ladders were dumped in sequence, each one begun after the last was abandoned.**
+  The 7310C went at 10:02:42; the 7300C was opened **sixteen seconds** later at 10:02:58, dumped at 10:18:25,
+  added to twice more and dumped again at 10:30:40; the 7270C was opened at 10:19:13, **48 seconds** after the
+  7300C's first dump, and went at 10:31:04. **Three strikes, four dumps, -$2,950.00, inside 34 minutes, each
+  re-entry made at a lower strike than the one just abandoned.** Where 2026-12-09 recorded one whole-book
+  abandonment inside seven minutes, this is a chain: the dump is not the end of the decision but the start of
+  the next one. (Verified: raw/2026-12-10.json)
+
+  **Five of the twelve fired inside 32 seconds, and four of those were the session's non-SPX book.** Between
+  10:06:12 and 10:10:28 the SPY 12-11 730C, NVDA 12-11 135C, NVDA 12-18 145C and NVDA 12-11 130C all went —
+  **16** contracts across four strikes and two underlyings for **-$664.00** — with the SPY 12-10 725C dumped
+  101 seconds earlier at 10:04:31. **Every NVDA strike the session held was dumped, and so was every SPY
+  strike.** (Verified: computed over raw/2026-12-10.json)
+
 - **2026-12-09: 19 instances over 120 contracts for -$8,230.00 — the most instances ever recorded in one
   session, and 194% of the session's realized loss.** The session realized **-$4,238.00**; the dumped legs
   account for **-$8,230.00**, so everything else it did made **+$3,992.00**. The previous instance high was
@@ -371,6 +402,35 @@ premium of the lots it closes.
   the floor of the ladder is what this page measures. See [[days/2026-11-12]]. (Verified: raw/2026-11-12.json)
 
 ## Count so far
+
+**Added 2026-12-10, counting 2026-12-10.** The session adds **12** instances over **57** contracts for
+**-$4,570.00**, taking the page to **152** instances, **823** contracts and **-$50,524.00** across **46**
+compiled days. **It is the page's fourth-worst session by dollars** — after 2026-12-04's **-$10,878.00**,
+2026-12-09's **-$8,230.00** and 2026-12-07's **-$4,595.00** — and the page is still **152 of 152 red**: a green
+dumped leg has never been recorded.
+(Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**Two corrections to the base, both found by recomputing the whole series rather than adding to the running
+total.** The contract base through 2026-12-09 is **766**, not the **781** the 2026-12-09 reading carried; every
+per-session instance count and dollar figure in that reading reproduces exactly, so the error is in the
+cumulative contract tally alone and the page's dollars are unaffected. And the run of consecutive firing
+sessions through 2026-12-09 was **four**, not five: counting back from 2026-12-10 the unbroken run is
+**five** — 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09 and 2026-12-10 — because 2026-12-03 recorded none.
+(Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**Carried-lot split: 17 of the 152.** Instances whose closed lots include a lot carried in from an earlier
+session are **17** — **91** contracts, **-$7,359.00** — and ladders built and dumped inside one session are
+**135** instances, **732** contracts and **-$43,165.00**. The single-session share is **85.4%** of the
+dollars, within a third of a point of the **85.1%** the previous reading recorded across three very different
+sessions. **What this page is mostly about has not moved in four readings.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**Seen on 25 of the 31 sessions with fills.** The six with none are unchanged — 2026-10-21, 2026-10-26,
+2026-11-12, 2026-11-23, 2026-12-01 and 2026-12-03.
+(Verified: computed over raw/2026-10-07…raw/2026-12-10)
+
+**Superseded below.** The reading that follows was computed through 2026-12-09.
+
 
 **Added 2026-12-09, counting 2026-12-09.** The session adds **19** instances over **120** contracts for
 **-$8,230.00**, taking the page to **140** instances, **781** contracts and **-$45,954.00** across **45**
