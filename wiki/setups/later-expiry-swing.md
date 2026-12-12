@@ -6,6 +6,19 @@ for a while, so the result turns on the move rather than on entry timing within 
 
 ## Evidence
 
+
+- **2026-12-11: one later-dated strike, four contracts, green, +$102.00 — the session's only green strike, and
+  the same strike that was the only green one a session earlier.** TSLA 12-18 380C was bought **four** times
+  09:40:35–10:19:00 at **1.47**, **1.27**, **1.23** and **1.23** and sold at **1.34** at 10:27:08 and **1.49**,
+  **1.61** and **1.78** 13:36:25–13:42:40 — **every sell above every buy**, peak depth **four**, seven days to
+  expiry. **It is now green on two consecutive sessions for +$282.00 over six contracts**, after **+$180.00**
+  on 2026-12-10. (Verified: raw/2026-12-11.json, raw/2026-12-10.json)
+
+  **This is the cleanest demonstration the page has of its own thesis, because the session held nothing else.**
+  The same book, the same underlying and the same direction produced **-$461.00** on three same-day strikes and
+  **+$102.00** on this one. **The three best fills of the session are this strike's last three, and they came
+  after a 189-minute pause that no same-day position could have survived** — the 0DTE strikes were all closed
+  by 10:23:00. See [[setups/zero-dte-scalp]]. (Verified: computed over raw/2026-12-11.json)
 - **2026-12-10: six later-dated strikes, 23 contracts, one green, -$613.00 — the side's second-worst session
   ever, after 2026-11-13's -$1,925.00, and it still lost a fifth of what the same-day book did.** The green one is TSLA 12-18 380C,
   **+$180.00**: two contracts at **2.65** and **2.55** 09:30:00–09:31:42, both out at **3.50** at 09:48:23,
@@ -326,6 +339,24 @@ for a while, so the result turns on the move rather than on entry timing within 
   (Verified: computed over raw/2026-10-07…2026-10-09)
 
 ## Count so far
+
+
+**Added 2026-12-11, counting 2026-12-11.** The intraday later-dated book goes to **74 strikes, 467 contracts,
+53 green, +$5,017.00**. The **one** new strike adds **four** contracts and **+$102.00**, and the green rate goes
+**71.2% → 71.6%**, its first rise in three readings.
+(Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**The tenor spread is at a record $22,693.00, and this time it widened from both sides.** Later-dated intraday
+**+$5,017.00** against same-day **-$17,676.00**, out from **$22,130.00** at the 2026-12-10 reading — **a
+widening of $563.00**, of which the same-day book is **$461.00** and this side added **$102.00**. **After three
+readings in which the spread grew only because the other side was falling, this one grew with this side
+green.** See [[setups/zero-dte-scalp]]. (Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**Depth is unmoved at 20 strikes, 55.0% green, -$594.00**, because this session's strike peaked at **four**.
+**The later-dated book has not built a six-deep ladder in three sessions**, while the same-day book built two
+in this one. See [[mistakes/deep-ladder]]. (Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**Superseded below.** The reading that follows was computed through 2026-12-10.
 
 **Added 2026-12-10, counting 2026-12-10.** The intraday later-dated book goes to **73 strikes, 463 contracts,
 52 green, +$4,915.00**. The **six** new strikes add **23** contracts and **-$613.00** — **the side's second-largest

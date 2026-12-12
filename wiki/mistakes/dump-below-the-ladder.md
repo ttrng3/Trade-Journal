@@ -12,6 +12,29 @@ premium of the lots it closes.
 
 ## Evidence
 
+
+- **2026-12-11: three instances over 15 contracts for -$460.00 — 128% of the session's realized loss, and
+  three of the four strikes traded ended in one.** The session realized **-$359.00**; the dumped legs account
+  for **-$460.00**, so everything else it did made **+$101.00**. **This is the second consecutive session in
+  which the dumped legs exceed the whole loss**, after **126%** on 2026-12-10, and the share of the book is
+  **75.0%** against that session's **91.7%**. All three closed the **entire** open position: TSLA 12-11 352.5C
+  **six** of six at **0.60**, **25.9%** under **0.81**, **-$214.00**; TSLA 12-11 350C **six** of six at
+  **0.82**, **9.9%** under **0.91**, **-$173.00**; TSLA 12-11 347.5C **three** of three at **1.18**, **10.6%**
+  under **1.32**, **-$73.00**. **All 3 red, as all 155 have been.**
+  (Verified: computed over raw/2026-12-11.json)
+
+  **The chain is here too, at one tenth the size.** The 347.5C was dumped at 10:21:10 and re-entered **six
+  seconds** later at **1.18** — the same price the three had just been abandoned at — then sold at **1.40** at
+  10:23:00 for **+$22.00**, the session's only profitable same-day sell. Where 2026-12-10 recorded three SPX
+  ladders dumped in sequence at successively lower strikes, this session dumped three strikes walking **down**
+  in strike too: 352.5 at 09:58:33, 350 at 10:18:49, 347.5 at 10:21:10. **The three dumps fit inside 22
+  minutes 37 seconds and they are the whole loss.** (Verified: raw/2026-12-11.json)
+
+  **It is the page's mildest firing session since 2026-10-30 and its mildest of December, on a session with a
+  single underlying and a four-strike book.** **-$460.00** against **-$470.00** on 2026-10-30 and
+  **-$4,570.00** one session earlier. **The pattern held through a nine-fold drop in fill rate**, which is the
+  strongest evidence the page has that it is not a function of how busy the session is. See
+  [[mistakes/deep-ladder]]. (Verified: computed over raw/2026-10-07…raw/2026-12-11)
 - **2026-12-10: 12 instances over 57 contracts for -$4,570.00 — 126% of the session's realized loss, and
   eleven of the twelve strikes traded ended in one.** The session realized **-$3,626.00**; the dumped legs account for
   **-$4,570.00**, so everything else it did made **+$944.00**. **That share of a session's book — 91.7% — is the
@@ -402,6 +425,36 @@ premium of the lots it closes.
   the floor of the ladder is what this page measures. See [[days/2026-11-12]]. (Verified: raw/2026-11-12.json)
 
 ## Count so far
+
+
+**Added 2026-12-11, counting 2026-12-11.** The session adds **3** instances over **15** contracts for
+**-$460.00**, taking the page to **155** instances and **-$50,984.00** across **47** compiled days, and the
+page is still **155 of 155 red**: a green dumped leg has never been recorded. **It is the page's seventh-mildest
+firing session by dollars** and its sixth consecutive firing session — 2026-12-04, 12-07, 12-08, 12-09, 12-10
+and 12-11 — **the longest unbroken run it records**.
+(Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**The contract base is still unsettled, and this reading does not adopt the 2026-12-10 correction.**
+Recomputing the whole series gives **853** contracts through 2026-12-11 and **838** through 2026-12-10, where
+the 2026-12-10 reading carried **823**. The same recomputation reproduces **152** instances and
+**-$50,524.00** through 2026-12-10, and **12** instances, **57** contracts and **-$4,570.00** for that session,
+exactly. So the disagreement is confined to the cumulative contract tally, it is **15** contracts, and it is
+the same **15** that reading moved when it restated the base through 2026-12-09 from **781** to **766** — a
+restatement this recomputation does not reproduce, since it returns **781**. **Instances and dollars are
+solid at every level; treat the contract base as 853 ± 15 until a third reading settles it.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**Carried-lot split: 17 of the 155, unmoved.** All three new instances closed lots opened in the same session,
+so the carried side stays at **17** instances, **91** contracts and **-$7,359.00**, and ladders built and
+dumped inside one session go to **138** instances, **762** contracts and **-$43,625.00** — **85.6%** of the
+dollars, from **85.4%**. **Five readings and this share has not left a one-point band.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**Seen on 26 of the 32 sessions with fills.** The six with none are unchanged — 2026-10-21, 2026-10-26,
+2026-11-12, 2026-11-23, 2026-12-01 and 2026-12-03.
+(Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**Superseded below.** The reading that follows was computed through 2026-12-10.
 
 **Added 2026-12-10, counting 2026-12-10.** The session adds **12** instances over **57** contracts for
 **-$4,570.00**, taking the page to **152** instances, **823** contracts and **-$50,524.00** across **46**

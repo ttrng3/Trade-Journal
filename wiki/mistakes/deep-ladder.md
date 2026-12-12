@@ -14,6 +14,20 @@ more than the exit does.
 
 ## Evidence
 
+
+- **2026-12-11: two six-deep ladders, both red, -$410.00 — and the two strikes that stayed shallow were the
+  session's least-red and its only green.** Four strikes were bought and sold in equal size. TSLA 12-11 352.5C
+  reached **six** open across seven single-contract buys and lost **-$236.00**; TSLA 12-11 350C reached **six**
+  across ten and lost **-$174.00**. Against them, TSLA 12-11 347.5C peaked at **three** for **-$51.00** and
+  TSLA 12-18 380C at **four** for **+$102.00**. **The ordering by depth is the ordering by result, with no
+  exception, on a session where every strike shared one underlying and one direction.**
+  (Verified: computed over raw/2026-12-11.json)
+
+  **Both ladders were built from nothing inside this session, and both were then dumped in a single fill.**
+  The 352.5C walked **1.47** down to **0.81** in **15 minutes 49 seconds** and left at **0.60**; the 350C
+  walked **1.71** down to **0.91** in **24 minutes 51 seconds**, was scaled out of four times, and the
+  remaining **six** left at **0.82**. **Depth of six was reached on both before either produced a sell above
+  its own average.** See [[mistakes/dump-below-the-ladder]]. (Verified: raw/2026-12-11.json)
 - **2026-12-10: three deep strikes, 24 contracts, none green, -$2,860.00 — and two nine-deep ladders built
   from nothing in one session.** Of the **ten** strikes bought and sold in equal size, **three** reached six or
   more open: SPXW 12-10 7310C **nine**, **-$2,000.00**; SPXW 12-10 7300C **nine**, **-$635.00**; NVDA 12-11
@@ -187,6 +201,29 @@ more than the exit does.
   (Verified: raw/2026-11-25.json)
 
 ## Count so far
+
+
+**Added 2026-12-11, computed over every compiled raw day.** Across **47** compiled days and **202** strikes
+bought and sold in equal size:
+
+- **Five or fewer: 128 strikes, 93 green (72.7%), +$8,637.00**, averaging **+$67.48** a strike.
+- **Six exactly: 19 strikes, 6 green (31.6%), -$1,278.00**, averaging **-$67.26** — a second consecutive move.
+- **Seven or more: 55 strikes, 21 green (38.2%), -$20,018.00**, averaging **-$363.96**, unmoved.
+
+Everything **six or deeper** is **74** strikes and **-$21,296.00**, from **72** and **-$20,886.00**: **a third
+consecutive session of movement at depth**, though at **-$410.00** this is much the smallest of the three. The
+shallow band grew by **two** strikes and *rose* by **$51.00**, breaking its two-session slide, while its average
+slipped **+$68.14 → +$67.48**. **The six-exactly bucket has now lost on two consecutive sessions and its green
+rate has fallen 35.3% → 31.6%.** (Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**The depth-by-tenor split holds and the same corner took all of it.** Deep and same-day is **54** strikes,
+**29.6%** green, **-$20,702.00**, from **52**, **30.8%** and **-$20,292.00** — **the green rate has fallen for
+a second consecutive session and is at a new low**. Deep and later-dated is unmoved at **20** strikes,
+**55.0%** green, **-$594.00**, because this session's later-dated strike stayed at **four**. **The two
+six-deep ladders this session added were both same-day, as 50 of the 54 in that corner have been.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**Superseded below.** The reading that follows was computed through 2026-12-10.
 
 **Added 2026-12-10, computed over every compiled raw day.** Across **46** compiled days and **198** strikes
 bought and sold in equal size:

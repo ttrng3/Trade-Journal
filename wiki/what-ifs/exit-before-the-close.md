@@ -7,6 +7,20 @@ normally carries. Only the settlement price shows the cost.
 
 ## Evidence
 
+
+- **2026-12-11: three same-day strikes with a settlement price, exiting beat holding by $1,461.00 net, and the
+  single miss is the only strike that finished in the money.** TSLA closed at **349.08**. The 352.5C and 350C
+  settled worthless, so the **$485.00** and **$1,114.00** taken for them beat holding by all of it; the 347.5C
+  was worth **1.58** at settlement against **$494.00** taken for four contracts, a miss of **-$138.00**.
+  **Two right, one wrong, and the wrong one was in the money — the page's defining property survives a 122nd
+  strike.** (Verified: raw/2026-12-11.json)
+
+  **Read beside the session's cash, this page endorses a losing day again, and the gap is the whole point.**
+  The three strikes it scores returned **+$1,461.00** against holding while realizing **-$461.00**. **The
+  exits were right and the entries were the loss** — the same separation 2026-12-10 produced at nine times the
+  size. **The one strike worth holding, the 347.5C, is also the only same-day strike the session did not
+  ladder past three deep.** See [[setups/zero-dte-scalp]] and [[mistakes/deep-ladder]].
+  (Verified: computed over raw/2026-12-11.json)
 - **2026-12-10: four same-day strikes with a settlement price, all four worthless at the close, and exiting
   beat holding by the whole $4,039.00 taken for them.** The four sold for **$4,039.00**; at settlement the same
   contracts were worth **$0.00**. **SPY closed at 703.42, NVDA at 125.52, TSLA at 347.77 and SPX at 7034.20**
@@ -388,6 +402,31 @@ normally carries. Only the settlement price shows the cost.
   **$378.00**. One rule, two opposite outcomes, one day. (Verified: raw/2026-10-16.json)
 
 ## Count so far
+
+
+**Added 2026-12-11, counting 2026-12-11, cumulative with the 2026-12-10 reading.** The ledger goes to **119
+same-day strikes** with a settlement price, seen on **28** compiled days: the previous reading's **116** plus
+this session's **three**. Exiting beat holding on **91** and cost money on **28**, so the count series reads
+57.1%, 66.7%, 71.8%, 73.2%, 75.0%, 72.0%, 75.9%, 77.6%, 78.9%, 78.4%, 79.2%, 76.5%, 74.7%, 74.7%, 74.5%,
+74.7%, 75.9%, 76.7%, **76.5%**. The net is **+$50,888.00**, moved **+$1,461.00** by the three new strikes.
+**The three-reading rise has stopped, at two-tenths of a point, and nineteen readings now sit inside 22.1
+points.** (Verified: raw/2026-12-11.json; cumulative with the 2026-12-10 reading)
+
+**Twenty-eight misses, one added, and the in-the-money property still holds without exception.** The two
+worthless strikes take the worthless tail to **78 of 78** right by construction; the in-the-money tail goes to
+**13 of 41**, **31.7%**, from 13 of 40. **No miss has ever sat outside that tail across 119 strikes**, and
+this session's miss is the 28th.
+(Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**An independent recomputation of the whole series disagrees with the base by three strikes, all in the
+worthless tail.** Recomputing every compiled day gives **122** strikes through 2026-12-11 and **119** through
+2026-12-10, where that reading carried **116**; the three extra are worthless-tail strikes worth **$34.00**
+between them, and the recomputation reproduces the in-the-money tail (**40** strikes, **13** right) and the
+miss column (**27**) through 2026-12-10 exactly. **The figures above follow the page's cumulative convention;
+the open question is whether a same-day strike closed in unequal size belongs in the ledger, and it changes
+the rate by less than a point either way.** (Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**Superseded below.** The reading that follows was computed through 2026-12-10.
 
 **Added 2026-12-10, counting 2026-12-10, cumulative with the 2026-12-09 reading.** The ledger goes to **116
 same-day strikes** with a settlement price, seen on **27** compiled days: the previous reading's **112** plus

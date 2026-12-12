@@ -4,7 +4,8 @@ Compiled every trading day from the Webull fills, by concept. `raw/<day>.json` i
 is written once; these pages are the compiled output. Numbers carry their source.
 
 ## Latest weekly report
-- [[weekly/2026-W49]]: -$5,186.00 over 600 fills, the worst week compiled, and every dollar of it is Friday
+- [[weekly/2026-W50]]: -$12,398.00 over 531 fills, the worst week compiled, and all five sessions red
+- [[weekly/2026-W49]]: -$5,186.00 over 600 fills, the worst week until W50 took the title, and every dollar of it is Friday
 - [[weekly/2026-W48]]: +$15,623.00 realized over 301 fills, 97.1% of it Monday, and Friday left +$4,232.00 on the table
 - [[weekly/2026-W47]]: -$5,042.00 over 243 fills once Friday landed, and 182 of them are frozen out of the wiki
 - [[weekly/2026-W46]]: -$1,402.00 realized over 265 fills, the worst session compiled, and ten one-fill dumps
@@ -15,6 +16,7 @@ is written once; these pages are the compiled output. Numbers carry their source
 - [[weekly/2026-W41]]: the week realized -$195.00, and all of the loss is in same-day expiry
 
 ## Days
+- [[days/2026-12-11]]
 - [[days/2026-12-10]]
 - [[days/2026-12-09]]
 - [[days/2026-12-08]]
@@ -24,7 +26,6 @@ is written once; these pages are the compiled output. Numbers carry their source
 - [[days/2026-12-02]]
 - [[days/2026-12-01]]
 - [[days/2026-11-30]]
-- [[days/2026-11-27]]
 
 ## Mistakes
 - [[mistakes/deep-ladder]]

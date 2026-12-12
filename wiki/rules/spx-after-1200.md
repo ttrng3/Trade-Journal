@@ -8,6 +8,13 @@ the rule would have caught, session by session, so the review has evidence rathe
 
 ## Evidence
 
+
+- **2026-12-11: no SPX traded, so the rule had nothing to flag or permit.** The session's **38** fills were all
+  TSLA across **four** strikes; SPXW and SPX appear **nowhere**. The book has gone a single session without
+  SPX — 2026-12-10 traded **31** SPXW fills — and **35** of the **47** compiled sessions have no SPX at all, so
+  an absence is the page's normal case rather than a signal. **Recorded to keep the session-by-session
+  collector complete; it moves no bucket.** (Verified: raw/2026-12-11.json; computed over
+  raw/2026-10-07…raw/2026-12-11)
 - **2026-12-10: no flagged entry at all, and the unflagged book lost -$2,930.00 — the rule's worst evidence to
   date.** SPXW traded **31** fills across **three** strikes and **every entry was before noon**: **25** buy
   fills over **27** contracts, 09:57:08 to 10:19:26, with the last sell at 10:31:04. **The rule would have
@@ -125,6 +132,15 @@ the rule would have caught, session by session, so the review has evidence rathe
   (Verified: work/261024-personal-rules/spec.md; raw/2026-10-22.json, raw/2026-10-23.json)
 
 ## Count so far
+
+
+**Added 2026-12-11: unmoved.** The session traded no SPX, so both buckets stand exactly where the 2026-12-10
+reading left them — **53** flagged entries for **+$761.67** and **140** unflagged for **-$7,016.67**
+post-trial. **The rule still has no post-trial session in which a 12:00 line would have blocked anything, and
+now a session with nothing to block.**
+(Verified: raw/2026-12-11.json; cumulative with the 2026-12-10 reading)
+
+**Superseded below.** The reading that follows was computed through 2026-12-10.
 
 **Added 2026-12-10, counting 2026-12-10.** The trial window closed **6 Nov**, so this session is counted
 outside it, per-contract as the rows below:

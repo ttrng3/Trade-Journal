@@ -6,6 +6,20 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Evidence
 
+
+- **2026-12-11: three same-day strikes, 21 contracts, none green, -$461.00 — the page's third clean sweep of
+  red and its second in two sessions.** The strikes were TSLA 12-11 352.5C (**seven** contracts,
+  **-$236.00**), TSLA 12-11 350C (**ten**, **-$174.00**) and TSLA 12-11 347.5C (**four**, **-$51.00**). The
+  sweeps now read 2026-11-13 (**four** strikes, **-$1,003.00**), 2026-12-10 (**four**, **-$3,072.00**) and this
+  one — **a seventh the size of the last, and consecutive**. **This side was 128% of the session's loss while
+  the later-dated side made +$102.00.** (Verified: computed over raw/2026-12-11.json)
+
+  **Every one of the three was re-entered on the way down, and the two that went six-deep lost nine-tenths of
+  the money.** The 352.5C took **seven** single-contract entries 09:39:54–09:55:43 at falling prices, the 350C
+  **ten** 09:53:16–10:18:07, the 347.5C **four** inside **two minutes**. **Depth of six or more accounts for
+  -$410.00 of the -$461.00.** All three settled against a TSLA close of **349.08**: the 352.5C and 350C
+  worthless, the 347.5C **1.58** in the money. See [[mistakes/deep-ladder]] and
+  [[what-ifs/exit-before-the-close]]. (Verified: raw/2026-12-11.json)
 - **2026-12-10: four same-day strikes, 33 contracts, none green, -$3,072.00 — 84.7% of the session's loss on
   46.6% of its fills.** The strikes were SPXW 12-10 7310C (**nine** contracts, **-$2,000.00**), SPXW 12-10
   7300C (**15**, **-$635.00**), SPXW 12-10 7270C (**three**, **-$295.00**) and SPY 12-10 725C (**six**,
@@ -408,6 +422,23 @@ decided by entry timing and by how many times a losing strike is re-entered.
   offer no comparison yet. (Verified: raw/2026-10-07.json)
 
 ## Count so far
+
+
+**Added 2026-12-11, counting 2026-12-11.** Same-day strikes bought and sold in equal size stand at **128
+strikes, 1,013 contracts, 67 green, -$17,676.00**, seen on **31** of **47** compiled days. The session adds
+**three** strikes and **21** contracts for **-$461.00**, **none** green, and the green rate goes **53.6% →
+52.3%** — **its lowest reading bar the page's first, which it now sits three-tenths of a point above**:
+52.0%, 58.3%, 60.5%, 63.4%, 66.7%, 58.5%, 55.7%, 58.2%, 58.6%, 57.9%, 57.5%, 58.1%, 60.0%, 59.8%,
+56.6%, 57.0%, 57.4%, 55.4%, 53.6%, **52.3%**.
+(Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**The net has set a new worst level for a third consecutive session, and the book passed a thousand
+contracts.** It goes **-$17,215.00 → -$17,676.00**; the three sessions together have taken **-$7,142.00** out
+of this side, and 2026-12-04 remains the worst single session at **-$8,620.00**. **The all-call run is now 11 sessions long — every
+session since 2026-11-30 — and its last three alone are 40.4% of everything this page has lost.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-11)
+
+**Superseded below.** The reading that follows was computed through 2026-12-10.
 
 **Added 2026-12-10, counting 2026-12-10.** Same-day strikes bought and sold in equal size stand at **125
 strikes, 992 contracts, 67 green, -$17,215.00**, seen on **30** of **46** compiled days. The session adds

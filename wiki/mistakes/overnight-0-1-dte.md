@@ -7,6 +7,14 @@ is left after a scalp was not finished.
 
 ## Evidence
 
+
+- **2026-12-11: nothing carried in, nothing carried out, and the page is unmoved for the first time since
+  2026-12-01.** The book opened flat, the session's **25** contracts were bought and sold inside it, and it
+  closed flat — **the second consecutive session to end with no open position**. Realized and cash were both
+  **-$359.00**, with no gap between them, which is what a flat-to-flat session looks like on this page.
+  **The 2026-12-10 reading asked that this page stop leading the day pages once the carry went to zero; this
+  is the first session where there was nothing here to report at all.**
+  (Verified: raw/2026-12-11.json, raw/2026-12-10.json)
 - **2026-12-10: the 2026-12-09 carry closed for -$262.00 — 80.4% of basis returned, and the book that
   replaced it is empty.** Both **events** and all **eight** contracts closed: **$1,337.00** of basis returned
   **$1,075.00**, against **93.9%** one session earlier and **87.5%** before that, so **the run of improving
@@ -311,6 +319,17 @@ is left after a scalp was not finished.
   (Verified: computed over data/fills/2026-10.json)
 
 ## Count so far
+
+
+**Added 2026-12-11: unmoved.** No event opened or closed, so the page stands exactly where the 2026-12-10
+reading left it — **2–4 days** at **23** closed events, **67** contracts, **7** green, **-$5,415.20**; **0–1
+DTE** at **7** October events over **22** contracts, **3** green, **-$984.00**; **5+ days** at **4** events,
+**14** contracts, **1** green, **-$474.00**; **34** closed events, **103** contracts and **-$6,873.20** in
+total. **The open book is zero contracts and $0.00 for a second consecutive session**, so there is nothing
+unscored going into 2026-12-14.
+(Verified: raw/2026-12-11.json; cumulative with the 2026-12-10 reading)
+
+**Superseded below.** The reading that follows was computed through 2026-12-10.
 
 **Added 2026-12-10, counting 2026-12-10, cumulative with the 2026-12-09 reading.** The two events carried out
 of 2026-12-09 both closed: **2–4 days** goes to **23** closed events, **67** contracts, **7** green,
