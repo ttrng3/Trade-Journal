@@ -8,6 +8,19 @@ is left after a scalp was not finished.
 ## Evidence
 
 
+- **2026-12-16: a third frozen session, and the page still has nothing open to lose.** The book has carried
+  **zero** contracts since it closed flat on 2026-12-11, so none of the three frozen pages costs a settlement
+  outcome. **The November freeze cost three; this one costs none, and the only difference is what the book was
+  carrying when the export stopped.** 2026-12-17 is deferred and the book is still flat going into it.
+  (Verified: net open contracts computed over data/fills/*.json; raw/2026-12-16.json)
+- **2026-12-15: second blank session of the gap, and its first compile is already `--final`.** No deferral run
+  reached it, because no run fired on 2026-12-16 or 2026-12-17. Nothing was at expiry, so the page is unmoved.
+  (Verified: git log of main, read 2026-12-18; net open contracts computed over data/fills/*.json)
+- **2026-12-14: unmoved, and the flat book is now four compiled sessions old.** The 2026-12-11 reading closed
+  with "nothing unscored going into 2026-12-14"; this page confirms it — **0** fills, **0** open contracts,
+  **$0.00** of basis. **The flat-to-flat state that began on 2026-12-10 has survived the whole export gap,
+  which is the one thing that makes this freeze cheap.**
+  (Verified: raw/2026-12-14.json; net open contracts computed over data/fills/*.json)
 - **2026-12-11: nothing carried in, nothing carried out, and the page is unmoved for the first time since
   2026-12-01.** The book opened flat, the session's **25** contracts were bought and sold inside it, and it
   closed flat — **the second consecutive session to end with no open position**. Realized and cash were both
@@ -320,6 +333,18 @@ is left after a scalp was not finished.
 
 ## Count so far
 
+
+**Added 2026-12-14 → 2026-12-16: unmoved, across three sessions at once.** No event opened or closed in any of
+the three, so the page stands exactly where the 2026-12-11 reading left it — **2–4 days** at **23** closed
+events, **67** contracts, **7** green, **-$5,415.20**; **0–1 DTE** at **7** October events over **22**
+contracts, **3** green, **-$984.00**; **5+ days** at **4** events, **14** contracts, **1** green,
+**-$474.00**; **34** closed events, **103** contracts and **-$6,873.20** in total. **The open book is zero
+contracts and $0.00 for a fifth consecutive compiled session.** The three sessions are frozen blank for want of
+an export, not known to be flat, so this reading is what the record holds rather than what the account did.
+(Verified: raw/2026-12-14.json, raw/2026-12-15.json, raw/2026-12-16.json; net open contracts computed over
+data/fills/*.json; cumulative with the 2026-12-11 reading)
+
+**Superseded below.** The reading that follows was computed through 2026-12-11.
 
 **Added 2026-12-11: unmoved.** No event opened or closed, so the page stands exactly where the 2026-12-10
 reading left it — **2–4 days** at **23** closed events, **67** contracts, **7** green, **-$5,415.20**; **0–1
