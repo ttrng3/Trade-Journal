@@ -16,6 +16,8 @@ is written once; these pages are the compiled output. Numbers carry their source
 - [[weekly/2026-W41]]: the week realized -$195.00, and all of the loss is in same-day expiry
 
 ## Days
+- [[days/2026-12-18]]
+- [[days/2026-12-17]]
 - [[days/2026-12-16]]
 - [[days/2026-12-15]]
 - [[days/2026-12-14]]
@@ -24,8 +26,6 @@ is written once; these pages are the compiled output. Numbers carry their source
 - [[days/2026-12-09]]
 - [[days/2026-12-08]]
 - [[days/2026-12-07]]
-- [[days/2026-12-04]]
-- [[days/2026-12-03]]
 
 ## Mistakes
 - [[mistakes/deep-ladder]]
