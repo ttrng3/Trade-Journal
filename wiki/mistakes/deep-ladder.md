@@ -15,6 +15,24 @@ more than the exit does.
 ## Evidence
 
 
+
+- **2026-12-28: one strike, peak four, green — the shallow band's first green of December's second half.** SPY
+  12-28 736C reached **four** open and made **+$127.00**. **The session never built a ladder at all by this
+  page's test**, and it is the only traded session since 2026-12-03 with no strike at six or deeper.
+  (Verified: computed over raw/2026-12-28.json)
+
+- **2026-12-24: three six-deep-or-worse ladders, all red, -$1,244.00 — and the one strike that stopped at five
+  was the session's smallest loss.** Four strikes were bought and sold in equal size. TSLA 12-24 395C reached
+  **nine** open and lost **-$566.00**; TSLA 12-24 397.5C reached **eight** twice over and lost **-$403.00**;
+  TSLA 12-24 400C reached **six** and lost **-$275.00**; TSLA 12-24 392.5C stopped at **five** and lost
+  **-$349.00**. **The ordering by depth is the ordering by loss for the three deep strikes, and the shallow one
+  breaks out of it.** All four were same-day. (Verified: computed over raw/2026-12-24.json)
+
+  **The nine-deep strike reached nine twice** — 09:35:23–10:10:52 and again 10:29:24–10:33:00 — and was
+  dumped at the bottom of both builds. It is not near the page's deepest: **20** is the record, set on
+  2026-12-04 and matched on 2026-12-09. See [[mistakes/dump-below-the-ladder]].
+  (Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
 - **2026-12-11: two six-deep ladders, both red, -$410.00 — and the two strikes that stayed shallow were the
   session's least-red and its only green.** Four strikes were bought and sold in equal size. TSLA 12-11 352.5C
   reached **six** open across seven single-contract buys and lost **-$236.00**; TSLA 12-11 350C reached **six**
@@ -202,6 +220,36 @@ more than the exit does.
 
 ## Count so far
 
+
+
+**Added 2026-12-28, computed over every compiled raw day.** Across **57** compiled days and **207** strikes
+bought and sold in equal size:
+
+- **Five or fewer: 130 strikes, 94 green (72.3%), +$8,415.00**, averaging **+$64.73** a strike.
+- **Six exactly: 20 strikes, 6 green (30.0%), -$1,553.00**, averaging **-$77.65** — a third consecutive move.
+- **Seven or more: 57 strikes, 21 green (36.8%), -$20,987.00**, averaging **-$368.19**.
+
+Everything **six or deeper** is **77** strikes and **-$22,540.00**, from **74** and **-$21,296.00**: **a fourth
+consecutive session of movement at depth**, and the **-$1,244.00** added is larger than 2026-12-11's
+**-$410.00**. The shallow band grew by **two** strikes and *fell* by **$222.00** — the 392.5C's **-$349.00**
+against the 736C's **+$127.00** — and its average slipped **+$67.48 → +$64.73**. **The six-exactly bucket has
+now lost on three consecutive sessions and its green rate has fallen 35.3% → 31.6% → 30.0%.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**The depth-by-tenor split holds and the same corner took all of it again.** Deep and same-day is **57**
+strikes, **28.1%** green, **-$21,946.00**, from **54**, **29.6%** and **-$20,702.00** — **the green rate has
+fallen for a third consecutive session and is at a new low**. Deep and later-dated is unmoved at **20**
+strikes, **55.0%** green, **-$594.00**: **neither new session traded a later-dated strike at all**, and the
+later-dated book has now gone four traded sessions without a six-deep ladder. **All three deep ladders added
+this reading were same-day, as 53 of the 57 in that corner have been.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**This reading reproduces the carried base exactly.** Recomputing the whole series returns **202** strikes
+through 2026-12-11 with **128** shallow, **93** green and **+$8,637.00** — the 2026-12-11 reading's figures to
+the dollar. **The page's base is sound; the divergence flagged on [[mistakes/dump-below-the-ladder]] does not
+affect this one.** (Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**Superseded below.** The reading that follows was computed through 2026-12-11.
 
 **Added 2026-12-11, computed over every compiled raw day.** Across **47** compiled days and **202** strikes
 bought and sold in equal size:

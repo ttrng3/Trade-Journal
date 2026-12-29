@@ -7,6 +7,24 @@ decided by entry timing and by how many times a losing strike is re-entered.
 ## Evidence
 
 
+
+- **2026-12-28: one same-day strike, six contracts, green, +$127.00 — the page's first green session since
+  2026-12-03.** SPY 12-28 736C, peak depth **four**, two complete round trips inside **28** minutes. **It is
+  the smallest same-day position the page records bar 2026-10-21's four contracts**, and the only one of the
+  last eight sessions on this side of the book to finish green.
+  (Verified: computed over raw/2026-12-28.json)
+
+- **2026-12-24: four same-day strikes, 54 contracts, none green, -$1,593.00 — the page's fourth clean sweep of
+  red.** The strikes were TSLA 12-24 395C (**22** contracts, **-$566.00**, peak **nine**), 397.5C (**16**,
+  **-$403.00**, peak **eight**), 392.5C (**8**, **-$349.00**, peak **five**) and 400C (**8**, **-$275.00**,
+  peak **six**). **Every fill the session made was a same-day call on one underlying**, so this page carries
+  the whole session and [[setups/later-expiry-swing]] carries none of it.
+  (Verified: computed over raw/2026-12-24.json)
+
+  **Fifty-four contracts into a falling underlying.** TSLA opened the post-exit record at **398.69** and closed
+  at **392.83**, and all four strikes were struck at or above **392.50**. **Three of the four settled
+  worthless.** See [[what-ifs/exit-before-the-close]]. (Verified: raw/2026-12-24.json)
+
 - **2026-12-11: three same-day strikes, 21 contracts, none green, -$461.00 — the page's third clean sweep of
   red and its second in two sessions.** The strikes were TSLA 12-11 352.5C (**seven** contracts,
   **-$236.00**), TSLA 12-11 350C (**ten**, **-$174.00**) and TSLA 12-11 347.5C (**four**, **-$51.00**). The
@@ -423,6 +441,35 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 ## Count so far
 
+
+
+**Added 2026-12-28, counting 2026-12-24 and 2026-12-28.** Same-day strikes bought and sold in equal size stand
+at **133 strikes, 1,073 contracts, 68 green, -$19,142.00**, seen on **33** of **57** compiled days. The two
+sessions add **five** strikes and **60** contracts for **-$1,466.00**, **one** green, and the green rate goes
+**52.3% → 51.1%** — **a new low for the series, below the page's first reading of 52.0% for the first time**:
+52.0%, 58.3%, 60.5%, 63.4%, 66.7%, 58.5%, 55.7%, 58.2%, 58.6%, 57.9%, 57.5%, 58.1%, 60.0%, 59.8%, 56.6%,
+57.0%, 57.4%, 55.4%, 53.6%, 52.3%, **51.1%**.
+(Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**The net has set a new worst level for a fourth consecutive reading, and 2026-12-28 is the first session to
+push back.** It goes **-$17,676.00 → -$19,142.00**; 2026-12-24 took **-$1,593.00** out of this side and
+2026-12-28 returned **+$127.00**, the page's first positive session since 2026-12-03. 2026-12-04 remains the
+worst single session at **-$8,620.00**. **The all-call run is now 13 sessions long — every session since
+2026-11-27 — and the page still holds no put after 2026-11-25.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**The depth split remains the page's finding, and the two new sessions sit on opposite sides of it.** Deep
+same-day is **57** strikes, **28.1%** green, **-$21,946.00**, from **54**, **29.6%** and **-$20,702.00** — all
+three new deep strikes are 2026-12-24's; shallow same-day is **76** strikes, **68.4%** green, **+$2,804.00**,
+from **74**, **68.9%** and **+$3,026.00**, **the shallow band's third consecutive loss** even though its only
+green strike this reading is 2026-12-28's. **Twenty-four of the 57 compiled days have no same-day entry at
+all.** See [[mistakes/deep-ladder]]. (Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**This reading reproduces the carried base exactly**: recomputing the series returns **128** strikes,
+**1,013** contracts, **67** green and **-$17,676.00** through 2026-12-11.
+(Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**Superseded below.** The reading that follows was computed through 2026-12-11.
 
 **Added 2026-12-11, counting 2026-12-11.** Same-day strikes bought and sold in equal size stand at **128
 strikes, 1,013 contracts, 67 green, -$17,676.00**, seen on **31** of **47** compiled days. The session adds

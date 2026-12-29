@@ -8,6 +8,33 @@ normally carries. Only the settlement price shows the cost.
 ## Evidence
 
 
+
+- **2026-12-28: one same-day strike, and exiting cost $884.00 — the session's whole result was a sixth of what
+  holding would have paid.** SPY closed at **738.65** and the 736C settled **2.65** in the money. **Six**
+  contracts cost **$579.00** and fetched **$706.00**, realizing **+$127.00**; held to settlement they were
+  worth **$1,590.00**, for **+$1,011.00**. The miss is **-$884.00**, the **13th-largest of the 29** the page
+  records. **This is the first session in the ledger whose only strike is a miss.**
+  (Verified: raw/2026-12-28.json; computed over raw/2026-10-07…raw/2026-12-28)
+
+  **The post-exit candles do not excuse it, which is unusual for this page.** The page normally covers exits
+  the next half hour agreed with; here **737.69** is the high of the following thirty minutes on **all six**
+  paths, the underlying never traded back below **735.35** after the first exit, and it finished **+2.96**
+  above the price at that exit. **Every one of the six sells was followed by a move against it.**
+  (Verified: `after.candles` of all six sells, raw/2026-12-28.json)
+
+- **2026-12-24: four same-day strikes with a settlement price, exiting beat holding by $4,716.00 net, and for
+  once it beat it on every strike.** TSLA closed at **392.83**. The 400C, 397.5C and 395C all settled
+  worthless, so the **$476.00**, **$824.00** and **$2,125.00** taken for them beat holding by all of it; the
+  392.5C settled **0.33** in the money, worth **$264.00** against the **$1,904.00** paid, and holding would
+  have cost a further **-$1,291.00**. **The in-the-money strike is a beat here, which is the exception to the
+  page's own property.** (Verified: raw/2026-12-24.json)
+
+  **It is the sixth-largest session margin the ledger holds and the third-largest clean sweep.** Twelve of the
+  **30** sessions in the ledger had every same-day strike beat holding; only **four** of those ran four strikes
+  or more — 2026-11-02 (**8** strikes, **+$10,499.00**), 2026-10-22 (**6**, **+$9,035.00**), this session
+  (**4**, **+$4,716.00**) and 2026-12-10 (**4**, **+$4,039.00**).
+  (Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
 - **2026-12-11: three same-day strikes with a settlement price, exiting beat holding by $1,461.00 net, and the
   single miss is the only strike that finished in the money.** TSLA closed at **349.08**. The 352.5C and 350C
   settled worthless, so the **$485.00** and **$1,114.00** taken for them beat holding by all of it; the 347.5C
@@ -403,6 +430,32 @@ normally carries. Only the settlement price shows the cost.
 
 ## Count so far
 
+
+
+**Added 2026-12-28, recomputed over every compiled raw day.** The ledger stands at **117 same-day strikes**
+with a settlement price, seen on **30** compiled days. Exiting beat holding on **88** and cost money on **29**,
+a count rate of **75.2%**; the net is **+$52,554.00**. The two new sessions move it **+$3,832.00** — 2026-12-24
+**+$4,716.00** on four beats, 2026-12-28 **-$884.00** on its single miss.
+(Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**Twenty-nine misses, one added, and the in-the-money property has its first exception.** The worthless tail
+goes to **74 of 74** right by construction, taking 2026-12-24's three worthless strikes. The in-the-money tail
+is **43** strikes, **14** right, **32.6%** — and it now contains **both** a beat and a miss from this reading:
+2026-12-24's 392.5C settled **0.33** in the money and exiting still beat holding by **$1,291.00**, while
+2026-12-28's 736C settled **2.65** in the money and exiting cost **$884.00**. **Every miss the page records
+still sits in the in-the-money tail, across all 117 strikes; what is new is that depth in the money is what
+separates a beat from a miss inside it.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**This reading is a clean recomputation and it sits below the carried base.** Recomputing the whole series
+gives **112** strikes through 2026-12-11 against the **119** that reading carried, with **84** beats and
+**28** misses against **91** and **28**, and a net of **+$48,722.00** against **+$50,888.00**. The 2026-12-11
+reading already recorded a recomputation at **122** and flagged the open question — whether a same-day strike
+closed in unequal size belongs in the ledger — and this pass excludes them, which is the likely source of the
+gap in both directions. **The miss column is stable across all three passes at 28–29; the strike count is
+not.** (Verified: computed over raw/2026-10-07…raw/2026-12-28; the 2026-12-11 reading below)
+
+**Superseded below.** The reading that follows was computed through 2026-12-11.
 
 **Added 2026-12-11, counting 2026-12-11, cumulative with the 2026-12-10 reading.** The ledger goes to **119
 same-day strikes** with a settlement price, seen on **28** compiled days: the previous reading's **116** plus

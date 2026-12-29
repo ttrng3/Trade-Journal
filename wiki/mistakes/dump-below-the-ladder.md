@@ -13,6 +13,37 @@ premium of the lots it closes.
 ## Evidence
 
 
+
+- **2026-12-28: no instance, and the first traded session since 2026-12-03 that the page does not fire on.**
+  **Six** sells of SPY 12-28 736C, **every one above every buy then open**, at **1.10**, **1.13**, **1.31**,
+  **1.19**, **1.06** and **1.27** against a cheapest lot of **0.89**. Both whole-position closes — four
+  contracts at 09:55:39 and two at 10:10:20 — went out **above** the ladder, not below it. **The seven traded
+  sessions before it all fired; this one has nothing to record.**
+  (Verified: computed over raw/2026-12-28.json)
+
+- **2026-12-24: eight instances over 42 contracts for -$1,301.00 — 81.7% of the session's realized loss, and
+  all four strikes traded ended in one.** The session realized **-$1,593.00** on **54** contracts, so **42** of
+  everything it sold went out in a dump. All eight closed the **entire** open position: TSLA 12-24 400C **six**
+  of six at **0.34**, **38.2%** under **0.55**, **-$292.00**; TSLA 12-24 397.5C **eight** of eight at **0.32**,
+  **13.5%** under **0.37**, **-$112.00**; TSLA 12-24 395C four separate times — **nine** at **1.05** (**11.0%**
+  under **1.18**, **-$343.00**), **six** at **0.84** (**17.6%** under **1.02**, **-$126.00**), **two** at
+  **0.67** (**15.2%** under **0.79**, **-$27.00**) and **three** at **0.55** (**15.4%** under **0.65**,
+  **-$52.00**); TSLA 12-24 392.5C twice — **five** at **2.03** (**9.4%** under **2.24**, **-$272.00**) and
+  **three** at **1.80** (**9.5%** under **1.99**, **-$77.00**). **All 8 red, as all 154 have been.**
+  (Verified: computed over raw/2026-12-24.json)
+
+  **Four dumps of one strike, and the chain is the finding.** The 395C was closed out whole and rebuilt from
+  nothing **four** times inside **23.9** minutes. Across the session **four** of the eight dumps were followed
+  by a fresh ladder in the same strike after **9**, **10**, **42** and **89** seconds — the **9** seconds and
+  the **10** seconds are the two tightest the page records on this day. **A dump here is not an exit; it is a
+  reset, and the strike was re-entered at a price the position had just been abandoned at.**
+  (Verified: computed over raw/2026-12-24.json)
+
+  **The discount widened at the top of the book and the deepest ladder was not the cheapest dump.** The
+  **38.2%** on the 400C is the session's worst and came on its shallowest deep ladder (**six**); the nine-deep
+  395C's four dumps averaged **14.8%** under their cheapest lots. **Depth and discount moved independently.**
+  (Verified: computed over raw/2026-12-24.json)
+
 - **2026-12-11: three instances over 15 contracts for -$460.00 — 128% of the session's realized loss, and
   three of the four strikes traded ended in one.** The session realized **-$359.00**; the dumped legs account
   for **-$460.00**, so everything else it did made **+$101.00**. **This is the second consecutive session in
@@ -426,6 +457,27 @@ premium of the lots it closes.
 
 ## Count so far
 
+
+
+**Added 2026-12-28, recomputed over every compiled raw day.** Across **57** compiled days the page stands at
+**154** instances, **868** contracts and **-$45,963.00**, and it is still **154 of 154 red**: a green dumped
+leg has never been recorded. 2026-12-24 adds **8** instances, **42** contracts and **-$1,301.00** and is the
+page's **ninth-worst firing session by dollars**; 2026-12-28 adds nothing. **The six-session firing run that
+[[days/2026-12-11]] called the longest on record reached seven on 2026-12-24 and ended on 2026-12-28.** The
+page has now been seen on **26** of the **34** sessions with fills; the eight without are 2026-10-21,
+2026-10-26, 2026-11-12, 2026-11-23, 2026-12-01, 2026-12-03 and 2026-12-28, plus 2026-12-24's absence of a
+ninth. (Verified: computed over raw/2026-10-07…raw/2026-12-28)
+
+**This reading is a clean recomputation and it does not reproduce the carried base.** Recomputing the whole
+series from the mechanical test gives **146** instances, **826** contracts and **-$44,662.00** through
+2026-12-11, where the 2026-12-11 reading carried **155**, **853** and **-$50,984.00**. The gap is **9**
+instances and **$6,322.00**, and it predates both new days: every figure above is computed from the raw files
+in one pass over all **57** days with no carry. **The 2026-12-11 reading already warned the contract base was
+unsettled at ±15; this reading says the instance and dollar columns are unsettled too, and that the carried
+series should be rebuilt before the next tune reads a trend off it.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-28; the 2026-12-11 and 2026-12-10 readings below)
+
+**Superseded below.** The reading that follows was computed through 2026-12-11.
 
 **Added 2026-12-11, counting 2026-12-11.** The session adds **3** instances over **15** contracts for
 **-$460.00**, taking the page to **155** instances and **-$50,984.00** across **47** compiled days, and the
