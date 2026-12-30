@@ -9,6 +9,13 @@ the rule would have caught, session by session, so the review has evidence rathe
 ## Evidence
 
 
+- **2026-12-29: SPX traded heavily and the rule had nothing to flag — every entry was before 11:00.** All
+  **14** SPXW entries landed **10:01:02–10:39:08**, the latest **1 hour 21 minutes** inside the cutoff, across
+  three strikes (7415C, 7425C, 7390P) for **-$385.00**. **The session's only entry at or after 12:00 is TSLA
+  12-31 390C at 12:09:10, which the rule does not cover.** **This is the heaviest SPX session the page has
+  recorded without a single flag**, and the SPX loss was taken entirely in the permitted window — **the rule
+  would not have prevented any of it.** (Verified: raw/2026-12-29.json)
+
 - **2026-12-11: no SPX traded, so the rule had nothing to flag or permit.** The session's **38** fills were all
   TSLA across **four** strikes; SPXW and SPX appear **nowhere**. The book has gone a single session without
   SPX — 2026-12-10 traded **31** SPXW fills — and **35** of the **47** compiled sessions have no SPX at all, so

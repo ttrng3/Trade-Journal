@@ -8,6 +8,15 @@ is left after a scalp was not finished.
 ## Evidence
 
 
+- **2026-12-29: the book carried two contracts overnight for the first time since 2026-12-11, and neither is
+  0–1 DTE yet.** **TSLA 12-31 390C** (**2.35**) and **TSLA 01-04 395C** (**2.60**) were bought and not sold,
+  **$495.00** of cost. By this page's test — expiring that day or the next — **neither fires**: the next session
+  is 2026-12-30 and the nearer strike expires 12-31, **two** sessions out. **It fires at the 2026-12-30 close if
+  the 390C is still open**, which is the first time the page has had a position to watch in **12** compiled
+  sessions. **TSLA closed 384.08, so both carried strikes are out of the money — 5.92 and 10.92 — and the
+  overnight is being taken on positions that are currently worthless at expiry.** (Verified: raw/2026-12-29.json;
+  TSLA 15:59 close 384.08 from the 2026-12-29 bars)
+
 - **2026-12-16: a third frozen session, and the page still has nothing open to lose.** The book has carried
   **zero** contracts since it closed flat on 2026-12-11, so none of the three frozen pages costs a settlement
   outcome. **The November freeze cost three; this one costs none, and the only difference is what the book was

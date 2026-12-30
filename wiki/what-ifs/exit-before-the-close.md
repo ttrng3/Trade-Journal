@@ -9,6 +9,30 @@ normally carries. Only the settlement price shows the cost.
 
 
 
+- **2026-12-29: two SPY strikes scored, exiting beat holding by $219.00 net, and the page records its first
+  worthless-tail save on a dumped ladder.** SPY closed **736.25**. The **738C** expired worthless: **four**
+  contracts cost **$418.00** and fetched **$288.00** for **-$130.00**, where holding lost the full **$418.00** —
+  **exiting beat holding by $288.00**. The **739P** settled **2.75** in the money: **$206.00** taken against
+  **$275.00** at settlement — **exiting cost $69.00**, the page's **30th** miss. **Both sit on the same
+  underlying and the same expiry, 22 minutes apart, and they land on opposite sides of the ledger.**
+  (Verified: raw/2026-12-29.json; SPY 15:59 close 736.25 from the 2026-12-29 bars)
+- **The three SPXW strikes of 2026-12-29 are recorded as UNSCORED, and the reason puts the carried SPXW entries
+  in doubt.** The bars collect **SPY**, not **SPX**, and scoring an SPX strike needs an SPX settlement print.
+  The `SPY x 10` proxy will not substitute: at 10:27 it reads **7373.10** while a **7390 put** was bought for
+  **3.50**, and a put **16.40** points in the money cannot trade at **3.50** — **SPX was above 7390 and the put
+  was out of the money.** The implied ratio is at least **10.0229**, and nearer **10.0561** on the 7425C bought
+  at **4.10**: **15 to 40 SPX points of error, against strikes 15 to 35 points away.** Scored on the proxy the
+  7390P would read as **27.50** in the money and a **$17,315.00** miss — **the single largest entry the page
+  would hold, and it is an artefact of the proxy, not a trade.** It is not recorded.
+  (Verified: raw/2026-12-29.json premiums; SPY 1-minute bars, 2026-12-29)
+- **What this means for the count below.** The carried ledger of **117** strikes was built with same-day SPXW
+  strikes scored against a proxy level, and **SPX is the book's most-traded same-day underlying**. The totals
+  are therefore left exactly as the 2026-12-28 reading set them and are **not** recomputed here: this run can
+  verify two SPY strikes from its own bars and cannot verify any SPX strike at all. **Proposed for the Friday
+  tune: collect an SPX settlement print, re-score every SPXW entry in this ledger against it, and treat the net
+  until then as unverified.** Proposals only; Ty decides. (Verified: raw/2026-12-29.json; SPY 1-minute bars,
+  2026-12-29; the 2026-12-28 reading below)
+
 - **2026-12-28: one same-day strike, and exiting cost $884.00 — the session's whole result was a sixth of what
   holding would have paid.** SPY closed at **738.65** and the 736C settled **2.65** in the money. **Six**
   contracts cost **$579.00** and fetched **$706.00**, realizing **+$127.00**; held to settlement they were

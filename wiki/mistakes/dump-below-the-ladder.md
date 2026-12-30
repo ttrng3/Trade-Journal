@@ -14,6 +14,37 @@ premium of the lots it closes.
 
 
 
+**Added 2026-12-29, recomputed over every compiled raw day.** Across **58** compiled days the page stands at
+**155** instances, **828** contracts and **-$46,528.00**, and it is still **155 of 155 red**. 2026-12-29 adds
+**6** instances, **9** contracts and **-$732.00**. The page has now fired on **24** of the **35** sessions with
+fills; the eleven without are 2026-10-16, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-26, 2026-10-30,
+2026-11-12, 2026-11-23, 2026-12-01, 2026-12-03 and [[days/2026-12-28]].
+(Verified: computed over raw/2026-10-07…raw/2026-12-29)
+
+**This reading again fails to reproduce the carried base, and the gap moved.** The 2026-12-28 reading carried
+**154** instances, **868** contracts and **-$45,963.00** through that day; recomputing the same series with
+2026-12-29 removed gives **149**, **819** and **-$45,796.00**. **The instance column is five low, the contract
+column forty-nine low and the dollar column $167.00 apart** — a different gap from the one the 2026-12-28
+reading recorded against 2026-12-11. **Two consecutive clean recomputations have now disagreed with the carried
+series in different directions, so the count columns here should be read as this run's own pass and not as a
+trend.** The per-session figures are stable; only the carried totals move.
+(Verified: computed over raw/2026-10-07…raw/2026-12-29; the 2026-12-28 reading below)
+
+- **2026-12-29: six instances across five strikes, -$732.00, and the clean session lasted exactly one.**
+  [[days/2026-12-28]] was the page's first non-firing traded session in eight; this one fires on **five of the
+  nine strikes traded**. The dumped lots cost **-$732.00**, **157%** of the session's **-$467.00** result. The
+  instances: SPY 738C, **four** contracts at **0.72** under a **0.90** floor; SPXW 7425C, **three** at **2.60**
+  under **2.80** and **one** at **1.60** under **1.80**; SPXW 7415C, **one** at **3.50** under **5.40**; SPXW
+  7390P, **three** at **2.65** under **2.90**; NVDA 142P, **one** at **1.24** under **1.31**. **The 2026-12-28
+  absence did not start a run.** (Verified: computed over raw/2026-12-29.json)
+- **The largest dump of the session is also the one that saved money, which the page's test cannot see.** SPY
+  738C went out as **four** contracts at **0.72**, the worst instance by the mechanical test, and **SPY closed
+  736.25 so the strike expired worthless**: holding the ladder cost **$418.00** against the **$130.00** the dump
+  realized. **A dump below the ladder is a bad price, not necessarily a bad decision, and this is the clearest
+  case the page records.** The test stays as written — it reads entries and one exit price, not settlement — but
+  this instance belongs beside [[what-ifs/exit-before-the-close]] rather than alone. (Verified:
+  raw/2026-12-29.json; SPY 15:59 close 736.25 from the 2026-12-29 bars)
+
 - **2026-12-28: no instance, and the first traded session since 2026-12-03 that the page does not fire on.**
   **Six** sells of SPY 12-28 736C, **every one above every buy then open**, at **1.10**, **1.13**, **1.31**,
   **1.19**, **1.06** and **1.27** against a cheapest lot of **0.89**. Both whole-position closes — four

@@ -16,6 +16,40 @@ more than the exit does.
 
 
 
+**Added 2026-12-29, computed over every compiled raw day.** Across **58** compiled days and **214** strikes
+bought and sold in equal size:
+
+- **Five or fewer: 137 strikes, 97 green (70.8%), +$7,948.00**, averaging **+$58.01** a strike.
+- **Six exactly: 20 strikes, 6 green (30.0%), -$1,553.00**, averaging **-$77.65** — unmoved.
+- **Seven or more: 57 strikes, 21 green (36.8%), -$20,987.00**, averaging **-$368.19** — unmoved.
+
+**2026-12-29 added seven strikes and all seven are shallow**, so everything **six or deeper** holds at **77**
+strikes and **-$22,540.00** for the first session since the deep buckets started moving. The shallow band took
+the whole session: **+$8,415.00 → +$7,948.00**, average **+$64.73 → +$58.01**, green rate **72.3% → 70.8%**.
+**Two consecutive sessions have now been fought entirely in the shallow band, for +$127.00 and -$467.00 — the
+depth rule is being kept and the band's average is falling.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-29)
+
+**The depth-by-tenor split is unchanged, because no new strike qualified.** Deep and same-day stays **57**
+strikes, **28.1%** green, **-$21,946.00**; deep and later-dated stays **20** strikes, **55.0%** green,
+**-$594.00**. **Across all depths the tenor split is the sharper line: 138 same-day strikes at 50.0% green and
+-$19,631.00, against 76 later-dated at 72.4% green and +$5,039.00.**
+(Verified: computed over raw/2026-10-07…raw/2026-12-29)
+
+- **2026-12-29: nine strikes, peak four, and not one deep ladder — the second consecutive session in the
+  shallow band.** The seven strikes bought and sold in equal size peaked at **four** (SPY 738C), **three**
+  (SPXW 7425C), **three** (SPXW 7390P), **three** (NVDA 142P), **two** (TSLA 387.5C), **one** (SPXW 7415C) and
+  **one** (SPY 739P). **Nothing reached six**, so the deep buckets are unmoved at **77** strikes and
+  **-$22,540.00**, and the depth-by-tenor split is unchanged at **57** same-day strikes, **28.1%** green,
+  **-$21,946.00** and **20** later-dated, **55.0%** green, **-$594.00**. (Verified: computed over
+  raw/2026-10-07…raw/2026-12-29)
+- **The shallow band absorbed a losing session and its average fell again.** Five or fewer is now **137**
+  strikes, **97** green (**70.8%**), **+$7,948.00**, averaging **+$58.01** — from **130**, **72.3%**,
+  **+$8,415.00** and **+$64.73** at the 2026-12-28 reading. **Seven shallow strikes were added and the band lost
+  $467.00**, its second consecutive fall. **Two sessions of shallow discipline have now produced +$127.00 and
+  -$467.00: the band is where the book is trading, and it is not yet where the book is making money.**
+  (Verified: computed over raw/2026-10-07…raw/2026-12-29)
+
 - **2026-12-28: one strike, peak four, green — the shallow band's first green of December's second half.** SPY
   12-28 736C reached **four** open and made **+$127.00**. **The session never built a ladder at all by this
   page's test**, and it is the only traded session since 2026-12-03 with no strike at six or deeper.

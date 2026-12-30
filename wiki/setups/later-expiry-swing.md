@@ -7,6 +7,16 @@ for a while, so the result turns on the move rather than on entry timing within 
 ## Evidence
 
 
+- **2026-12-29: one later-dated strike opened and carried, and a second 1-DTE call alongside it — the first
+  overnight the book has taken since 2026-12-11.** **TSLA 01-04 395C** was bought once at **2.60** (11:36:26),
+  six days to expiry, and not sold; **TSLA 12-31 390C** was bought at **2.35** (12:09:10) and not sold. **TSLA
+  closed 384.08**, leaving them **10.92** and **5.92** out of the money on **$495.00** of cost. The one
+  later-dated strike that *was* closed, TSLA 12-30 387.5C, made **+$8.00** on two contracts. **The page's
+  later-dated book is 76 strikes, 72.4% green and +$5,039.00 across every compiled day — the only side of the
+  journal that is ahead — but this entry is unresolved and both carried strikes are out of the money going into
+  2026-12-30.** See [[mistakes/overnight-0-1-dte]]. (Verified: raw/2026-12-29.json; TSLA 15:59 close 384.08;
+  computed over raw/2026-10-07…raw/2026-12-29)
+
 - **2026-12-11: one later-dated strike, four contracts, green, +$102.00 — the session's only green strike, and
   the same strike that was the only green one a session earlier.** TSLA 12-18 380C was bought **four** times
   09:40:35–10:19:00 at **1.47**, **1.27**, **1.23** and **1.23** and sold at **1.34** at 10:27:08 and **1.49**,

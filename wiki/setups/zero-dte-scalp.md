@@ -8,6 +8,16 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 
 
+- **2026-12-29: five same-day strikes, -$489.00, and the page's first session where exiting a same-day ladder
+  early was the right call.** SPY 738C and 739P and SPXW 7415C, 7425C and 7390P were all 12-29 expiries, traded
+  09:58:40–10:41:14 and closed inside the session. **Four of the five lost**; the 739P's **+$26.00** is the only
+  green one. **SPY closed 736.25, so the 738C — the session's deepest ladder at four contracts — expired
+  worthless and the early exit saved $288.00.** See [[what-ifs/exit-before-the-close]]. **The same-day side of
+  the book is now 138 strikes, 50.0% green and -$19,631.00 across every compiled day**, against **76**
+  later-dated strikes, **72.4%** green and **+$5,039.00**. **Every dollar the journal has lost sits on the
+  same-day side.** (Verified: raw/2026-12-29.json; SPY 15:59 close 736.25; computed over
+  raw/2026-10-07…raw/2026-12-29)
+
 - **2026-12-28: one same-day strike, six contracts, green, +$127.00 — the page's first green session since
   2026-12-03.** SPY 12-28 736C, peak depth **four**, two complete round trips inside **28** minutes. **It is
   the smallest same-day position the page records bar 2026-10-21's four contracts**, and the only one of the
