@@ -9,6 +9,21 @@ normally carries. Only the settlement price shows the cost.
 
 
 
+
+- **2026-12-30: the ledger's two tests point opposite ways in one session, and the same-day strike is the one
+  the exit saved.** **TSLA 12-30 387.5C** was dumped at **0.40** and **expired worthless at a 387.41 close —
+  0.09 below the strike — so exiting beat settlement by $200.00** on five contracts. **TSLA 12-31 390C** runs
+  the other way against the session's own prints: **five** contracts sold **10:51:33–10:52:34** at **1.84**,
+  **2.03** and **2.12** (three at once) took **$1,023.00**, and the strike's last fill of the day, at
+  **15:55:00**, printed **2.58** — **$1,290.00** for the same five, **$267.00** given up. **The post-exit
+  candles argued for the exit and the session argued against it**: TSLA fell to **384.70** over the next half
+  hour and sat at **384.85**, then closed **387.41**. **That is this page's exact shape — nothing visible went
+  wrong in the window the day page normally reads, and the cost only appears later** — but here the later price
+  is the strike's own fill rather than a settlement, because the 390C expires 12-31 and **two contracts of it
+  are still open**, so it cannot be scored at settlement at all. **The one strike this session can settle is the
+  one where exiting was right.** See [[days/2026-12-30]]. (Verified: raw/2026-12-30.json premiums and
+  `after.candles`; TSLA 2026-12-30 bars, 15:59 close 387.41)
+
 - **2026-12-29: two SPY strikes scored, exiting beat holding by $219.00 net, and the page records its first
   worthless-tail save on a dumped ladder.** SPY closed **736.25**. The **738C** expired worthless: **four**
   contracts cost **$418.00** and fetched **$288.00** for **-$130.00**, where holding lost the full **$418.00** —

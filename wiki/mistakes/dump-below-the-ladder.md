@@ -14,6 +14,21 @@ premium of the lots it closes.
 
 
 
+
+- **2026-12-30: one instance, -$160.00, and for the second session running the dump was the right trade.**
+  **TSLA 12-30 387.5C** took **five** contracts at **0.78**, **0.80**, **0.74**, **0.72** and **0.56**
+  (10:32:30–10:35:04) and left in a single fill at **0.40** (10:36:08), under the **0.56** floor and taking
+  **5 of 5** open: the test fires on size and on price. **It is the session's only instance and its only loss.**
+  **TSLA closed 387.41 and the strike expired worthless, so holding cost the whole $360.00 and the dump saved
+  $200.00.** This session adds **1** instance, **5** contracts and **-$160.00** to the **154** instances,
+  **868** contracts and **-$45,963.00** the page carried from its 2026-12-28 recomputation, and the dumped leg
+  is red for the **155th** time out of **155**. **The red streak is intact and the page's claim is now visibly
+  narrower than it reads**: the leg lost money and the decision made money, twice in two sessions — see also
+  SPY 738C on [[days/2026-12-29]]. **Both were same-day strikes dumped while already dead.** The other three
+  strikes of the session, including a 390C laddered to five contracts twice, were all taken off above their own
+  floors. See [[days/2026-12-30]]. (Verified: raw/2026-12-30.json; TSLA 15:59 close 387.41 from the 2026-12-30
+  bars; prior totals from this page's 2026-12-28 reading)
+
 **Added 2026-12-29, recomputed over every compiled raw day.** Across **58** compiled days the page stands at
 **155** instances, **828** contracts and **-$46,528.00**, and it is still **155 of 155 red**. 2026-12-29 adds
 **6** instances, **9** contracts and **-$732.00**. The page has now fired on **24** of the **35** sessions with

@@ -16,6 +16,17 @@ more than the exit does.
 
 
 
+
+- **2026-12-30: three equal-size strikes, all shallow, and the deepest is the session's only loss.** Peak depths
+  were **five** (TSLA 12-30 387.5C, **-$160.00**), **one** (TSLA 12-31 387.5C, **+$87.00**) and **one** (TSLA
+  01-04 395C, **+$51.00**): **-$22.00** across the three, **two green of three**. **No strike reached six for a
+  third consecutive session**, so nothing moves in the six-exactly or seven-or-more buckets, which stand where the
+  2026-12-28 recomputation left them at **77** strikes and **-$22,540.00**. **The five-deep strike is the whole
+  of the session's red and the two one-deep strikes are the whole of its green**, which is the shallow band's
+  usual direction at its own extremes. **TSLA 12-31 390C reached five open contracts twice and is excluded**: it
+  sold **eight** against **nine** bought, so the equal-size test does not admit it. See [[days/2026-12-30]].
+  (Verified: computed over raw/2026-12-30.json; prior totals from this page's 2026-12-28 reading)
+
 **Added 2026-12-29, computed over every compiled raw day.** Across **58** compiled days and **214** strikes
 bought and sold in equal size:
 

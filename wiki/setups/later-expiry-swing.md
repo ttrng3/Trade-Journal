@@ -7,6 +7,19 @@ for a while, so the result turns on the move rather than on entry timing within 
 ## Evidence
 
 
+
+- **2026-12-30: the swings carried the session, and one of them is still open.** Three later-dated strikes
+  traded and all three are green: **TSLA 12-31 390C +$324.00** over nine buys and eight sells, **TSLA 12-31
+  387.5C +$87.00** on one contract held **16 minutes 52 seconds**, and **TSLA 01-04 395C +$51.00** on one held
+  **4 hours 45 minutes** — **the longest hold of the session.** **Against them the one same-day strike lost
+  -$160.00**, so the later expiries are the whole of the session's **+$302.00** of net cash. **The page's own
+  premise is tested cleanly here**: the 390C was allowed to be wrong, laddered down twice, and sold above its
+  ladder both times, finishing at the session's best and last print of **2.58**. **Two contracts of the 390C
+  stay open into expiry week and the 2026-12-29 395C contract at 2.60 stays open with five sessions left** —
+  the first is 1 DTE and belongs to [[mistakes/overnight-0-1-dte]]; the second is this page's trade still
+  running. (Verified: raw/2026-12-30.json; TSLA 15:59 close 387.41; net open contracts computed over
+  data/fills/2026-12.json)
+
 - **2026-12-29: one later-dated strike opened and carried, and a second 1-DTE call alongside it — the first
   overnight the book has taken since 2026-12-11.** **TSLA 01-04 395C** was bought once at **2.60** (11:36:26),
   six days to expiry, and not sold; **TSLA 12-31 390C** was bought at **2.35** (12:09:10) and not sold. **TSLA

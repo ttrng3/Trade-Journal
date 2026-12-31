@@ -8,6 +8,19 @@ is left after a scalp was not finished.
 ## Evidence
 
 
+
+- **2026-12-30: the page fires for the first time in thirteen compiled sessions, on the position it named a day
+  in advance.** The 2026-12-29 entry below wrote that it "fires at the 2026-12-30 close if the 390C is still
+  open". **It is open: two contracts of TSLA 12-31 390C, and 12-31 is the next session — 1 DTE.** One contract
+  is 2026-12-29's **2.35** buy, carried a second night; the other is from this session's nine buys against eight
+  sells. **TSLA closed 387.41, leaving the strike 2.59 out of the money**, and **the session high of 390.50 means
+  the contracts traded through their own level intraday and were not sold there.** **TSLA 01-04 395C also stays
+  open — one contract at 2.60 from 2026-12-29, 9.59 out of the money — but at five sessions out it does not fire
+  this page**; it belongs to [[setups/later-expiry-swing]]. **The open book is three contracts against zero for
+  the five sessions before 2026-12-29**, and this is the first 0–1 DTE carry the page has recorded since its
+  October events. (Verified: raw/2026-12-30.json; TSLA 2026-12-30 bars, 15:59 close 387.41, session high 390.50;
+  net open contracts computed over data/fills/2026-12.json)
+
 - **2026-12-29: the book carried two contracts overnight for the first time since 2026-12-11, and neither is
   0–1 DTE yet.** **TSLA 12-31 390C** (**2.35**) and **TSLA 01-04 395C** (**2.60**) were bought and not sold,
   **$495.00** of cost. By this page's test — expiring that day or the next — **neither fires**: the next session

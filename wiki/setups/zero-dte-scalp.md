@@ -8,6 +8,19 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 
 
+
+- **2026-12-30: one same-day strike out of four traded, and it is the session's only loss.** **TSLA 12-30
+  387.5C** took **five** contracts in **2 minutes 34 seconds** (10:32:30–10:35:04), a **28.2%** walk down from
+  **0.78** to **0.56**, and was flat **3 minutes 38 seconds** after the first buy, at **0.40** for **-$160.00**.
+  **The other three strikes of the session expire 12-31, 12-31 and 01-04, and all three are green: +$324.00,
+  +$87.00 and +$51.00.** **The sharpest reading the page has had on expiry alone sits inside this session**: the
+  **12-30** 387.5C and the **12-31** 387.5C were bought **46 seconds** apart at the same strike, and the
+  same-day one lost **-$160.00** over five contracts while the one-day-out one made **+$87.00** on one.
+  **Entry timing cannot separate them and expiry does.** **TSLA closed 387.41, so the same-day strike expired
+  worthless by 0.09 and the exit beat settlement by $200.00** — the scalp was read correctly and still lost.
+  See [[days/2026-12-30]] and [[setups/later-expiry-swing]]. (Verified: raw/2026-12-30.json; TSLA 15:59 close
+  387.41 from the 2026-12-30 bars)
+
 - **2026-12-29: five same-day strikes, -$489.00, and the page's first session where exiting a same-day ladder
   early was the right call.** SPY 738C and 739P and SPXW 7415C, 7425C and 7390P were all 12-29 expiries, traded
   09:58:40–10:41:14 and closed inside the session. **Four of the five lost**; the 739P's **+$26.00** is the only

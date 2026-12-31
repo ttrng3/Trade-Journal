@@ -9,6 +9,14 @@ the rule would have caught, session by session, so the review has evidence rathe
 ## Evidence
 
 
+
+- **2026-12-30: nothing to catch, and for the first time the reason is that no SPX was traded at all.** All
+  **25** fills of the session are **TSLA**, across four strikes, so the `spxpm` flag and the all-day `SPXW` flag
+  both have an empty set. **Two entries did land after noon — 12:47:57 and 13:10:43, both TSLA 12-31 390C — and
+  the rule does not reach them**, which is what a single-ticker session does to this page. **It is the second
+  consecutive session the rule would have caught nothing**: 2026-12-29 had fourteen SPXW entries and every one
+  was before 10:40. See [[days/2026-12-30]]. (Verified: raw/2026-12-30.json)
+
 - **2026-12-29: SPX traded heavily and the rule had nothing to flag — every entry was before 11:00.** All
   **14** SPXW entries landed **10:01:02–10:39:08**, the latest **1 hour 21 minutes** inside the cutoff, across
   three strikes (7415C, 7425C, 7390P) for **-$385.00**. **The session's only entry at or after 12:00 is TSLA
