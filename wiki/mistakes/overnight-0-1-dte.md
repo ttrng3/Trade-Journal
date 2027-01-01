@@ -9,6 +9,19 @@ is left after a scalp was not finished.
 
 
 
+- **2026-12-31: the carry the page flagged on 2026-12-30 resolved, and it resolved in the carry's favour by
+  two seconds.** The **two TSLA 12-31 390C** left open at the 12-30 close were **0 DTE** at this open and went
+  out at **2.27** and **2.51** at **09:30:12** and **09:30:13** — **the first two fills of the session, for
+  $478.00.** **TSLA closed 389.78 and the strike settled at $0.00, 0.22 out of the money**, so **the overnight
+  risk this page exists to record was real and the entire $478.00 was recovered only because the position was
+  closed on the bell rather than held.** **The whole three-session trade, opened 2026-12-29, returned
+  +$567.00.** **The page's 2026-12-30 warning that the contracts carried "no time value to fall back on" was
+  correct on the facts — TSLA traded at or above 390 in 48 minutes of the session and still settled below it —
+  and the decision the 12-30 page proposed, a recorded decision rather than a default carry, is what the open
+  bell delivered.** **The session ended flat on all four strikes, so nothing is carried into the next one and
+  the page has nothing open to track for the first time in three sessions.** (Verified: raw/2026-12-31.json;
+  TSLA 2026-12-31 bars, session high 393.19 at 15:35, 15:59 close 389.78, 48 minutes with high ≥ 390; computed
+  over raw/2026-12-29.json, raw/2026-12-30.json; net open contracts computed over data/fills/2026-12.json)
 - **2026-12-30: the page fires for the first time in thirteen compiled sessions, on the position it named a day
   in advance.** The 2026-12-29 entry below wrote that it "fires at the 2026-12-30 close if the 390C is still
   open". **It is open: two contracts of TSLA 12-31 390C, and 12-31 is the next session — 1 DTE.** One contract

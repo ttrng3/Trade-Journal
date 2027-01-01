@@ -10,6 +10,22 @@ normally carries. Only the settlement price shows the cost.
 
 
 
+- **2026-12-31: the page does not fire on any of the session's three same-day strikes, because all three
+  settled at zero.** **SPY 12-31 728C**, **SPY 12-31 727C** and **TSLA 12-31 390C** were every same-day strike
+  traded, and **SPY closed 723.11 and TSLA 389.78**, leaving all three out of the money by **4.89**, **3.89**
+  and **0.22**. **The page needs a settlement that disagrees with the exit; here settlement agreed with all
+  three, so there is nothing to score and the session is recorded as a clean one.** **Measured against
+  settlement, selling rather than holding saved $959.00 on the 728C, $584.00 on the 727C and $478.00 on the
+  390C — $2,021.00 of premium that would otherwise have gone to nothing.**
+  **The one figure worth carrying forward is not a settlement and so is not a firing.** The **390C** was sold
+  at **2.27** and **2.51** on the opening two seconds for **$478.00**; **TSLA's session high of 393.19 at 15:35
+  gave that strike 3.19 of intrinsic, $638.00 on two contracts — $160.00 more than the exit took.** **TSLA
+  printed at or above the 390 strike in 48 of the session's 390 minutes and still settled below it.** **No
+  contract traded at that high and the strike has no fill after 09:30:13, so this is a bars figure and the page
+  records it without counting it** — the same treatment [[days/2026-12-30]] gave the 390C's 15:55 print, except
+  that there the better price was an actual fill and here it is not. See [[what-ifs/open-bell-liquidation]].
+  (Verified: raw/2026-12-31.json; SPY and TSLA 2026-12-31 bars, 15:59 closes 723.11 and 389.78, TSLA session
+  high 393.19 at 15:35, 48 minutes with high ≥ 390)
 - **2026-12-30: the ledger's two tests point opposite ways in one session, and the same-day strike is the one
   the exit saved.** **TSLA 12-30 387.5C** was dumped at **0.40** and **expired worthless at a 387.41 close —
   0.09 below the strike — so exiting beat settlement by $200.00** on five contracts. **TSLA 12-31 390C** runs

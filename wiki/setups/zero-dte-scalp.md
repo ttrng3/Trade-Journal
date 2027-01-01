@@ -9,6 +9,22 @@ decided by entry timing and by how many times a losing strike is re-entered.
 
 
 
+- **2026-12-31: three same-day strikes, +$264.00 between them, and both of this page's reads failed to
+  separate them.** The session's same-day strikes were **SPY 12-31 728C** (**-$279.00**), **SPY 12-31 727C**
+  (**+$65.00**) and **TSLA 12-31 390C** (**+$478.00**, a carry with no entry in this session). **All three
+  settled at $0.00** — SPY closed **723.11**, TSLA **389.78** — **so every same-day contract Ty held was sold
+  before it died, and the page's whole result is in the exits, not the expiries.**
+  **Entry time did not separate the two SPY strikes.** The 2026-11-02 reading below proposed the time of a
+  strike's first fill as the cut. **Both entries here are inside the first fifteen minutes and well before the
+  10:16:11 line — 09:33:01 for the loser and 09:43:59 for the winner — and they finished $344.00 apart.**
+  **Re-entry count did not separate them either: both were taken flat and re-entered exactly once**, the 728C
+  **9 seconds** after its dump and the 727C **2 minutes 19 seconds** after its exit, **and the re-entry was at a
+  lower premium than the exit in both cases.** **What did separate them is the strike: SPY was already 1.10
+  below 728 at the 728C's first buy and never traded back to it, while the 727C was bought one dollar closer to
+  the money and four minutes later.** **The page has now failed on entry time, ladder size, re-entry count and
+  underlying as reads across the compiled set; strike distance at entry is the next measurement, and it has one
+  session behind it.** (Verified: raw/2026-12-31.json; SPY 2026-12-31 bars, 09:33 close 727.33, no minute after
+  09:33 with high ≥ 728, 15:59 close 723.11; TSLA 2026-12-31 bars, 15:59 close 389.78)
 - **2026-12-30: one same-day strike out of four traded, and it is the session's only loss.** **TSLA 12-30
   387.5C** took **five** contracts in **2 minutes 34 seconds** (10:32:30–10:35:04), a **28.2%** walk down from
   **0.78** to **0.56**, and was flat **3 minutes 38 seconds** after the first buy, at **0.40** for **-$160.00**.

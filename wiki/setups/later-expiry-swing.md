@@ -8,6 +8,22 @@ for a while, so the result turns on the move rather than on entry timing within 
 
 
 
+- **2026-12-31: one later-dated strike, +$689.00, and 72.3% of the session from the page's side of the book.**
+  **TSLA 01-04 395C** was the only strike traded with time left on it. **The contract carried in from 2026-12-29
+  left at 3.85 at 09:30:26 — the strike's best print of the day** — then **one** was bought at **2.30**
+  (09:44:02) and sold at **2.69** (09:51:28), and **four** were laddered **2.20**, **2.05**, **1.91**, **1.80**
+  (10:25:58–11:21:34) and taken off **one at a time** at **2.37**, **2.32**, **2.62** and **3.30**
+  (11:38:30–11:44:40). **Every sell cleared the 1.80 floor and nothing left in a single fill, so
+  [[mistakes/dump-below-the-ladder]] does not fire on it** — the contrast with the SPY 0DTE beside it, which
+  fired twice, is the session's clearest.
+  **Its whole life, 2026-12-29 to 2026-12-31, is +$480.00 on fourteen fills across three sessions.** **None of
+  it was intrinsic: TSLA's session high of 393.19 never came within 1.81 of the 395 strike, and the strike had
+  one session left (2027-01-04) when Ty went flat**, so **the swing was paid entirely by premium and was closed
+  before the page's usual risk — the last overnight — could apply.** **This is the second consecutive session in
+  which the later-dated side carried the result** (12-30 split **-$160.00** against **+$462.00**), **but the two
+  sessions before it do not extend the run: 12-28 traded no later-dated strike at all and 12-29 lost on both
+  sides, -$489.00 and -$473.00.** (Verified: raw/2026-12-31.json; TSLA 2026-12-31 bars, session high 393.19;
+  computed over raw/2026-12-28.json…raw/2026-12-31.json)
 - **2026-12-30: the swings carried the session, and one of them is still open.** Three later-dated strikes
   traded and all three are green: **TSLA 12-31 390C +$324.00** over nine buys and eight sells, **TSLA 12-31
   387.5C +$87.00** on one contract held **16 minutes 52 seconds**, and **TSLA 01-04 395C +$51.00** on one held

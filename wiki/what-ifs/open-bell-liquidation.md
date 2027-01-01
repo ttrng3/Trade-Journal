@@ -11,6 +11,22 @@ would have returned at that strike's own best fill of the session.
 
 ## Evidence
 
+- **2026-12-31: the whole carried book went out in the first 26 seconds, and on both strikes the open-bell
+  price was the best price the session offered.** **This was not a gap-up — TSLA opened 387.44 against a 387.41
+  close, +0.03 — so, as on 2026-12-10, it is recorded rather than scored as the page's named pattern; the
+  proceeds test below still applies.** **Three carried contracts**
+  — **two TSLA 12-31 390C** and **one TSLA 01-04 395C** — left at **2.27** and **2.51** (09:30:12–09:30:13) and
+  at **3.85** (09:30:26), for **$863.00**. **Scored the page's way, on each strike's own best fill of the
+  session: 2.51 is the higher of the 390C's only two sells, and 3.85 is the highest of the six the 395C took
+  all day** — the next best that strike managed was **3.30** at **11:44:40**, **0.55 lower.** **The
+  liquidation therefore gave up nothing measurable by fills on either strike.**
+  **Only the 395C is scorable by this page's rule — it had days left and no settlement.** **The 390C expired
+  that afternoon and belongs to [[what-ifs/exit-before-the-close]]**, which scores it against a settlement of
+  **$0.00**. **One qualifier, recorded so the page does not overclaim: TSLA's session high of 393.19 at 15:35
+  put 3.19 of intrinsic in the 390C, $160.00 more than the open bell took on two contracts — but no contract
+  traded there and the strike has no fill after 09:30:13, so it is a bars figure and outside the test.**
+  (Verified: raw/2026-12-31.json; TSLA 2026-12-31 bars, session high 393.19 at 15:35, 15:59 close 389.78; net
+  open contracts at the 2026-12-30 close computed over data/fills/2026-12.json)
 - **2026-12-10: the carried book did go out into the open bell — all eight contracts before 09:42 — but the
   session was not a gap-up, so it is recorded and not scored.** Both carried strikes left early: NVDA 12-11
   140C's four went inside a single eight-contract fill at **0.40** at 09:35:06, and TSLA 12-11 365C's four at

@@ -17,6 +17,19 @@ more than the exit does.
 
 
 
+- **2026-12-31: four strikes, all shallow, and for a fourth consecutive session nothing reached six.** Peak
+  open depth was **2** on **TSLA 12-31 390C**, **4** on **TSLA 01-04 395C**, **5** on **SPY 12-31 728C** and
+  **2** on **SPY 12-31 727C**. **The five-deep one is the session's only loss, -$279.00, and the two-deep SPY
+  strike beside it made +$65.00** — the same ordering the last three sessions produced, **and still a
+  correlation rather than a test.**
+  **Two of the four depths need their opening position stated, which the mechanical test as written does not
+  read.** **The 390C's peak of 2 is the carry it began the session with and sold in the opening second; it was
+  never bought here at all.** **The 395C opened at +1 and peaked at 4 — counted from zero its walk reads 3, so
+  the carried contract is the difference between a three-deep and a four-deep reading.** **Neither changes the
+  six threshold, but the page's test says "a strike bought and sold in equal size within one session", and on a
+  session that opens with a book those two strikes do not qualify on a strict reading.** **The only two strikes
+  that qualify cleanly are the SPY pair, at 5 and 2.** (Verified: computed over raw/2026-12-31.json; opening
+  position computed over data/fills/2026-12.json)
 - **2026-12-30: three equal-size strikes, all shallow, and the deepest is the session's only loss.** Peak depths
   were **five** (TSLA 12-30 387.5C, **-$160.00**), **one** (TSLA 12-31 387.5C, **+$87.00**) and **one** (TSLA
   01-04 395C, **+$51.00**): **-$22.00** across the three, **two green of three**. **No strike reached six for a

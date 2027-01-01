@@ -10,6 +10,13 @@ the rule would have caught, session by session, so the review has evidence rathe
 
 
 
+- **2026-12-31: nothing to catch, and nothing was eligible on either half of the test.** **No SPX or SPXW fill
+  exists in the session**, and **no fill of any kind landed at or after 12:00** — the last of the **31** is
+  **11:44:40**, and the whole session ran **09:30:12–11:44:40**, **2 hours 14 minutes 28 seconds** end to end.
+  **The 12-30 entry below could still count two post-noon entries in another underlying; this one cannot, so it
+  is the first session since the rule was set where neither the instrument nor the clock gives the rule
+  anything to read.** **Second consecutive session with no SPX fill; 2026-12-29 had 24.** (Verified:
+  raw/2026-12-29.json, raw/2026-12-31.json)
 - **2026-12-30: nothing to catch, and for the first time the reason is that no SPX was traded at all.** All
   **25** fills of the session are **TSLA**, across four strikes, so the `spxpm` flag and the all-day `SPXW` flag
   both have an empty set. **Two entries did land after noon — 12:47:57 and 13:10:43, both TSLA 12-31 390C — and

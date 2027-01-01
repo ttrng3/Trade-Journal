@@ -15,6 +15,23 @@ premium of the lots it closes.
 
 
 
+- **2026-12-31: two instances inside one strike, -$279.00, and for the third session running the dump beat
+  settlement.** **SPY 12-31 728C** is the only strike that fires and it fires twice. The first ladder took
+  **five** contracts at **1.74**, **1.70**, **1.59**, **1.46** and **1.33** (09:33:01–09:36:12) and left in a
+  single fill at **1.20** (09:39:17), under the **1.33** floor, for **-$182.00** on **$782.00** of premium.
+  **Nine seconds later the same strike was re-entered** at **1.19**, **1.16**, **1.14** and **1.07**
+  (09:39:26–09:41:00) and those **four** also left in one fill, at **0.8975** (09:45:10), under the **1.07**
+  floor, for **-$97.00** on **$456.00**. **Both fills took the whole open position, so the test fires on the
+  maximum.** **SPY closed 723.11 and the strike settled at $0.00 — it never traded at or above 728 again after
+  09:33 — so holding either ladder would have lost all of it: the dumps saved $600.00 and $359.00 against
+  settlement.** **This is the third consecutive session in which the mechanical test has marked a
+  loss-limiting decision on a dead same-day strike as a mistake**, after 2026-12-29's SPY 738C and 2026-12-30's
+  TSLA 387.5C. **What the test cannot see here is the re-entry: the second ladder was opened below the price
+  the first had just sold at, and it is the only reason the strike lost more than $182.00.** The session's other
+  three strikes do not fire — **SPY 727C** sold **two** of two at **1.44** over a **1.30** floor and the rest in
+  single pieces above it, **TSLA 01-04 395C** came off one contract at a time over a **1.80** floor, and
+  **TSLA 12-31 390C** has no buy in the session to floor. (Verified: raw/2026-12-31.json; SPY 2026-12-31 bars,
+  09:33 close 727.33, 15:59 close 723.11, no minute after 09:33 with high ≥ 728)
 - **2026-12-30: one instance, -$160.00, and for the second session running the dump was the right trade.**
   **TSLA 12-30 387.5C** took **five** contracts at **0.78**, **0.80**, **0.74**, **0.72** and **0.56**
   (10:32:30–10:35:04) and left in a single fill at **0.40** (10:36:08), under the **0.56** floor and taking
@@ -504,6 +521,28 @@ trend.** The per-session figures are stable; only the carried totals move.
 ## Count so far
 
 
+
+**Added 2026-12-31, recomputed over every compiled raw day in one pass.** Across **60** compiled days the page
+stands at **162** instances, **850** contracts and **-$47,131.00**, and it is still **162 of 162 red**: a green
+dumped leg has never been recorded, now over **37** sessions with fills. 2026-12-31 adds **2** instances, **9**
+contracts and **-$279.00** and ranks **23rd of the 29 firing sessions by dollars** — one of the mildest
+firings on the page. **The page has now fired on three consecutive sessions** (2026-12-29, 2026-12-30,
+2026-12-31) and has been seen on **29** of the **37** sessions with fills; the eight without are 2026-10-21,
+2026-10-26, 2026-10-30, 2026-11-12, 2026-11-23, 2026-12-01, 2026-12-03 and 2026-12-28.
+(Verified: computed over raw/2026-10-07…raw/2026-12-31)
+
+**This pass still does not reproduce the carried base, and the gap has moved to the contract column alone.**
+Running the same mechanical test through 2026-12-28 gives **153** instances, **823** contracts and
+**-$45,960.00**, where the 2026-12-28 reading below carried **154**, **868** and **-$45,963.00**. **Dollars now
+agree to $3.00 and instances to one, but contracts are 45 apart** — the opposite of the 2026-12-11 reading,
+where the dollar column was the one that broke. **Three consecutive readings have disagreed with their
+predecessor on the contract base, so the rebuild the 2026-12-28 reading asked for has not happened and no tune
+should read a contract trend off this page until it does.** The sessions added since that reading — **6/13/-$732.00**,
+**1/5/-$160.00** and **2/9/-$279.00** — are each reproducible on their own day page.
+(Verified: computed over raw/2026-10-07…raw/2026-12-31 and raw/2026-10-07…raw/2026-12-28 in the same pass;
+the 2026-12-28 and 2026-12-11 readings below)
+
+**Superseded below.** The reading that follows was computed through 2026-12-28.
 
 **Added 2026-12-28, recomputed over every compiled raw day.** Across **57** compiled days the page stands at
 **154** instances, **868** contracts and **-$45,963.00**, and it is still **154 of 154 red**: a green dumped
