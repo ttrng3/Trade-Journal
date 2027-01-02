@@ -4,6 +4,7 @@ Compiled every trading day from the Webull fills, by concept. `raw/<day>.json` i
 is written once; these pages are the compiled output. Numbers carry their source.
 
 ## Latest weekly report
+- [[weekly/2026-W53]]: +$420.00 over 112 fills, the first green week since W48, and the book finished flat
 - [[weekly/2026-W50]]: -$12,398.00 over 531 fills, the worst week compiled, and all five sessions red
 - [[weekly/2026-W49]]: -$5,186.00 over 600 fills, the worst week until W50 took the title, and every dollar of it is Friday
 - [[weekly/2026-W48]]: +$15,623.00 realized over 301 fills, 97.1% of it Monday, and Friday left +$4,232.00 on the table
